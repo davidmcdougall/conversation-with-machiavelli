@@ -12,8 +12,9 @@ status: supported
 
 # Pairing map — Guicciardini's *Considerazioni* → Machiavelli's *Discorsi*
 
-The *Considerazioni* survive as 39 replies, unrevised working notes; whether
-Guicciardini meant to answer more is not known (DEC-013). 28 units address
+The *Considerazioni* are 39 replies: unrevised working notes, and
+unfinished. The autograph sets out twenty more chapter numbers with blank
+pages after them (Palmarocchi 1933, Nota pp. 339–340; DEC-013 point 3). 28 units address
 Book I, eight address Book II (including its proem), three address Book III. No unit in either inspected witness is headed as
 responding jointly to more than one *Discorsi* chapter.
 

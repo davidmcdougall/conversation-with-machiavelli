@@ -17,7 +17,7 @@ general:
   headings: "editorial. The bracketed Discorsi chapter titles over each reply are Palmarocchi's, supplied (as Canestrini had done) from the Mazzoni-Casella edition of the Discorsi; they are not in the autograph (Nota p. 340). Records of class `heading` report these."
   author_variants: "Nota A.III (pp. 341-342) lists Guicciardini's own cancelled first readings in the autograph. This edition does not report them."
   dating: "Palmarocchi dates the work between the end of 1529 and the first months of 1530, from the reference to the prince of Orange (Nota p. 339; our FG-CONS.1.10). Consistent with the edition's dating (DEC-013, Cutinelli-Rendina 2014); not used as a second dating."
-  completeness: "Palmarocchi reports that the autograph lays out further chapters Guicciardini meant to answer, numbered, each followed by blank pages: Book I 17, 18, 35, 36; Book II 2, 4, 16, 17, 18, 21, 32; Book III 6, 13, 21, 22, 27, 34, 36, 37, 38 (Nota pp. 339-340). Not yet reflected in the edition; raised with David in review pass 2."
+  completeness: "Palmarocchi reports that the autograph lays out further chapters Guicciardini meant to answer, numbered, each followed by blank pages: Book I 17, 18, 35, 36; Book II 2, 4, 16, 17, 18, 21, 32; Book III 6, 13, 21, 22, 27, 34, 36, 37, 38 (Nota pp. 339-340). Adopted by David 2026-11-26 (DEC-013 point 3, amended)."
 
 # Nota A.II (p. 340): loci where Palmarocchi names Canestrini's reading as an
 # error against the autograph. `autograph` is the reading he gives for it.
@@ -101,7 +101,7 @@ canestrini_errors_named_by_1933:
     nota_page_1933: 50
     canestrini: "siano"
     autograph: "furno"
-    in_this_edition: "Canestrini kept (D38); 1933 in the variant note"
+    in_this_edition: "Canestrini kept (D38); our Canestrini already prints the Nota's autograph reading, see anomaly"
     anomaly: "The Nota gives Canestrini `siano` and the autograph `furno`; both our readers read Canestrini `furno`, and the 1933 text itself prints `siano`. The Nota's entry is the reverse of both books as printed. Not resolved; Canestrini stands (D38)."
   - record: FG-CONS-II12-D001
     nota_page_1933: 52
@@ -127,7 +127,7 @@ canestrini_errors_named_by_1933:
     nota_page_1933: 64
     canestrini: "decemvirale"
     autograph: "decennale"
-    in_this_edition: "followed (emended)"
+    in_this_edition: "Canestrini kept provisionally (O50)"
     bears_on: "O50 (open). The 1933 edition states the autograph reads `decennale`."
 
 # Every record where the established text does not simply stand on Canestrini's

@@ -49,7 +49,7 @@ The disagreement is conducted in a shared vocabulary, and the English makes one 
 
 ## What he answered
 
-Thirty-nine replies survive. Guicciardini answered every chapter of Book I from the first to the twelfth. After that he answered sixteen of the remaining forty-eight in Book I; in Book II, the proem and seven of thirty-three chapters; in Book III, three of forty-nine. The last answers III.24. Whether he meant to answer more is not known; he never says why he chose what he chose, and this edition does not guess.
+He answered every chapter of Book I from the first to the twelfth. After that he answered sixteen of the remaining forty-eight in Book I; in Book II, the proem and seven of thirty-three chapters; in Book III, three of forty-nine: thirty-nine replies, the last on III.24. His manuscript lists twenty more chapter numbers, the pages after them left blank. He never says why he chose these, and this edition does not guess.
 
 The pattern can be described without being explained. The opening run covers Rome's founding, its mixed government, the tribunes, the tumults, accusations and calumnies, the founders of states and of tyrannies, and religion. After it the replies come in clusters: on a people newly free (I.16, I.25, I.26); on ingratitude to those who serve (I.28, I.29, I.30, I.32); on the judgment of the multitude (I.47, I.58); in Book II, on money, war and weak states (II.10, II.12–15) and on fortresses (II.24); in Book III, on whom to trust with office and how to govern men (III.17, III.19). Even the clusters have gaps, and length does not follow importance in any obvious way. The longest reply of all, on I.16, is the one in which Florence and its liberty come most directly into the argument.
 

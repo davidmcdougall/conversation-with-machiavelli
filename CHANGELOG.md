@@ -44,6 +44,15 @@ dates. Per-unit text versions are in each unit's front matter.
   JSON-LD describing each column's licence, and a licence line in every
   footer.
 
+### Follow-up to pass 2 (2026-11-26)
+
+- The *Considerazioni* are now described as unfinished. The autograph sets
+  out twenty more chapters with blank pages after them, as the 1933 edition
+  reports (DEC-013 point 3, amended).
+- D38 is reopened as O51, for the fifteen places where our text keeps a
+  Canestrini reading that the 1933 edition calls an error against the
+  autograph.
+
 ## 0.3 — 2026
 
 Released as `v0.3.0`: 38 of 39 pairs published (76 of 78 units). III.24 is

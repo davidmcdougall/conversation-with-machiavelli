@@ -74,10 +74,12 @@ privately, after a draft is finished, as a calibration check only.
 
 ## 2. Corpus inventory — 39 pairs, 78 units
 
-The *Considerazioni* are unrevised working notes, and 39 replies survive,
-answering chapters as late as III.24. Whether Guicciardini meant to answer
-more, and why he answered these, is not known; the edition does not guess
-(DEC-013). The 39 are not a selection we are making: they are what survives,
+The *Considerazioni* are unrevised working notes, and they are unfinished.
+Guicciardini wrote 39 replies, answering chapters as late as III.24. His
+autograph sets out twenty more chapter numbers, each followed by blank pages
+he never filled (Palmarocchi 1933, Nota pp. 339–340; DEC-013 point 3, as
+amended). Why he chose these chapters, and why he left the rest, is not
+known; the edition does not guess. The 39 are not a selection we are making: they are what survives,
 and they are v1 and the whole of the paired edition.
 
 **This table is generated, never hand-edited.** `scripts/state` walks
@@ -248,9 +250,9 @@ v1.0 ships when every row below is done. The table is written by
 | Criterion | Done | State |
 |---|---|---|
 | All 39 pairs published | ✓ | 39 of 39 |
-| No open items | — | 3 open (O48, O49, O50) |
+| No open items | — | 4 open (O48, O49, O50, O51) |
 | Sample read of the English | — | 0 of 8 read |
-| Introduction (1,500–2,500 words) | ✓ | 2,498 words |
+| Introduction (1,500–2,500 words) | ✓ | 2,499 words |
 | PDF and EPUB | — | not built |
 | Zenodo DOI | — | none |
 | Bibliography, further reading, secondary literature | — | not written |
