@@ -11,7 +11,7 @@ paragraph_divisions: editorial  # inherited from the source unit; see SCOPE §3
 rubric_en: "For what cause the Romans were less ungrateful to their citizens than the Athenians."
 translated: 2026-10-17
 open_for_david: none
-model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Discourses I.28
@@ -118,4 +118,4 @@ Of which a most true conjecture can be made, through what occurred after the exp
 
 **`E per non avere a tornare più sopra questa materia della ingratitudine`.** "And so as not to have to return any more to this matter of ingratitude": `avere a` after "so as" is "have to" (D222, D261).
 
-**`ne dirò quello ne occorrerà nel seguente capitolo`.** "I will say of it what will occur [to me] of it in the following chapter": the first `ne` is "of it", the matter; the second stands where a relative is wanted, with the relative understood. The 1554 edition reads `quello che occorrerà`, "what will occur"; the 1824 was read by one reader, construes as an elliptical relative and is kept (D297; NM-DISC-I28-D003). `occorrere`, occur (D01). The following chapter is I.29, `Quale sia più ingrato, o un Popolo, o un Principe`.
+**`ne dirò quello ne occorrerà nel seguente capitolo`.** "I will say of it what will occur [to me] of it in the following chapter": the first `ne` is "of it", the matter; the second stands where a relative is wanted, with the relative understood. The 1554 edition reads `quello che occorrerà`, "what will occur"; the 1824 construes as an elliptical relative and is kept (D297; NM-DISC-I28-D003). `occorrere`, occur (D01). The following chapter is I.29, `Quale sia più ingrato, o un Popolo, o un Principe`.

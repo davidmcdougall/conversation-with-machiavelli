@@ -14,7 +14,7 @@ rubric_source: Canestrini 1857, printed p. 68 — his setting of the chapter tit
 translated: 2026-11-22
 open_for_david: none
 standfirst: "Machiavelli holds that weak states will always be ambiguous in resolving and that slow deliberations are always harmful, since slowness helps no one and harms oneself; it comes from weakness of spirit and forces or from the malice of those who deliberate. Guicciardini finds two causes of ambiguity: weakness of prudence and mind, which he believes is what the chapter meant by weak states, though weak forces can in part add to irresolution; and, in republics alone, varied opinions, from malice or honest difference. He grants that suspension is commonly harmful, its occasional use more by chance than otherwise. But neutrality and delay can come from resolution: neutrality is then useful or harmful by the case, and deliberate delay can be laudable; delay from irresolution is always to be condemned."
-model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Consideration on chapter XV
@@ -27,7 +27,7 @@ From two causes the ambiguities of deliberations proceed: the one from weakness 
 
 ## Notes
 
-**The heading and the rubric.** Canestrini's heading, CONSIDERAZIONE SUL CAPITOLO XV, without `del libro II`, as both readers saw it; the column is headed as the page is (D443, D471). His rubric is Machiavelli's sentence (Machiavelli, rubric), `fieno` included, without the comma; the 1933 edition prints `fiano` and `diliberazioni` (FG-CONS-II15-D002). Canestrini prints no reply to chapters XVI to XVIII; his next is to chapter XIX.
+**The heading and the rubric.** Canestrini's heading, CONSIDERAZIONE SUL CAPITOLO XV, without `del libro II`; the column is headed as the page is (D443, D471). His rubric is Machiavelli's sentence (Machiavelli, rubric), `fieno` included, without the comma; the 1933 edition prints `fiano` and `diliberazioni` (FG-CONS-II15-D002). Canestrini prints no reply to chapters XVI to XVIII; his next is to chapter XIX.
 
 **`Da due cagioni procedono le ambiguità delle deliberazioni`.** "From two causes the ambiguities of deliberations proceed": the count set first, as printed, the verb in plain order (D263); `cagione`, cause (glossary); `procedere`, proceed, Machiavelli's verb for the sources of slow deliberations (Machiavelli .03), held four times in the reply; `ambiguità`, ambiguity, plural as printed; `deliberazione`, deliberation (glossary). Guicciardini opens on the first half of the rubric, ambiguity; slowness comes in the Lavinians' case and directly at the end.
 

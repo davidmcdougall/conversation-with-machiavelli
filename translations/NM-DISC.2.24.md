@@ -11,7 +11,7 @@ paragraph_divisions: editorial  # inherited from the source unit; see SCOPE §3
 rubric_en: "Fortresses generally are much more damaging than useful."
 translated: 2026-11-23
 open_for_david: none
-model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Discourses II.24
@@ -92,7 +92,7 @@ That prince, then, who has good armies, when on the coasts, at the front of his 
 
 **`E mentre che Roma visse libera, e che la seguì gli ordini suoi`.** "And while Rome lived free, and while it followed its orders": the second `che` resumes `mentre che`, so "while" is repeated; `la`, it, Rome, the pleonastic subject pronoun; `ordini`, orders (glossary); `constituzioni`, constitutions. The 1554 lacks `che la` (NM-DISC-II24-D001).
 
-**`ma salvò bene alcune delle edificate`.** "But it did save some of those built": `bene` emphatic. The 1554 reads `alcuna`, a difference at a/e, read `alcune` by both 1824 readers without doubt (NM-DISC-II24-D001; D485).
+**`ma salvò bene alcune delle edificate`.** "But it did save some of those built": `bene` emphatic. The 1554 reads `alcuna`, where the 1824 plainly prints `alcune` (NM-DISC-II24-D001; D485).
 
 **`se gli è bene edificare Fortezze, e se le fanno danno o utile`.** "Whether it is good to build fortresses, and whether they do damage or advantage": `utile` as a noun, advantage (D283), against `danno`, damage (D106); `edificare`, build (glossary). The 1554 has `o ſe`, setting the two questions as alternatives (NM-DISC-II24-D002; D485).
 
@@ -202,7 +202,7 @@ That prince, then, who has good armies, when on the coasts, at the front of his 
 
 **`nelle Terre ch'elle acquistano`.** "In the towns that they acquire": `Terre`, towns (D488); D480's "lands" stays for `Terre peregrine`.
 
-**`voglio mi basti Firenze e Pisa`.** "I wish Florence and Pisa to be enough for me": `bastare`, be enough (D205). Pass A doubted `voglio` against `voglia`; pass B reads `voglio`, and the 1554 `uoglio` (D485).
+**`voglio mi basti Firenze e Pisa`.** "I wish Florence and Pisa to be enough for me": `bastare`, be enough (D205). The 1824 reads `voglio`, not `voglia`, and the 1554 `uoglio` (D485).
 
 **`o farsela compagna, o disfarla`.** "Either to make it a companion for themselves or to unmake it": `farsi compagni` (D452, D480).
 

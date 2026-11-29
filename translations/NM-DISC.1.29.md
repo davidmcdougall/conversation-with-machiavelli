@@ -11,7 +11,7 @@ paragraph_divisions: editorial  # inherited from the source unit; see SCOPE §3
 rubric_en: "Which is more ungrateful, either a people or a prince."
 translated: 2026-10-18
 open_for_david: none
-model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Discourses I.29
@@ -126,7 +126,7 @@ Concluding, then, this discourse, I say that, this vice of ingratitude being use
 
 **`prese le parti sue, e ne venne in Italia`.** "Took his part, and came thence into Italy": Vespasian's part; `ne`, thence.
 
-**`e virtuosissimamente ruppe due eserciti Vitelliani`.** "And most virtuously broke two Vitellian armies": `virtuosissimamente`, the superlative of `virtuosamente` (.03), the adverb of *virtù*, which the English keeps in the virtue family (glossary `virtuoso`). Both readers doubted a mark after `e`, which as `e'` would be the pronoun "he"; read as the conjunction, with the 1554 `et` (D303; NM-DISC-I29-D001). Antonius won the second battle of Bedriacum, near Cremona, and took Rome in December 69.
+**`e virtuosissimamente ruppe due eserciti Vitelliani`.** "And most virtuously broke two Vitellian armies": `virtuosissimamente`, the superlative of `virtuosamente` (.03), the adverb of *virtù*, which the English keeps in the virtue family (glossary `virtuoso`). The print may show a mark after `e`, which as `e'` would be the pronoun "he"; read as the conjunction, with the 1554 `et` (D303; NM-DISC-I29-D001). Antonius won the second battle of Bedriacum, near Cremona, and took Rome in December 69.
 
 **`talché Muziano mandato da Vespasiano, trovò ... acquistato il tutto`.** "So that Mucianus, sent by Vespasian, found ... the whole acquired": Gaius Licinius Mucianus, governor of Syria, Vespasian's chief partisan, who reached Rome after its fall and took control of the government.
 
@@ -206,7 +206,7 @@ Concluding, then, this discourse, I say that, this vice of ingratitude being use
 
 **`la qual cosa spiaceva agli uomini savj, come cosa inconsueta in Roma`.** "Which thing displeased wise men, as a thing unaccustomed in Rome": `savio`, wise. Guicciardini answers it nearly word for word, `mai non dispiacquono agli uomini savii e' progressi suoi` (Guicciardini .05). The 1554 edition reads `non usata`, the same sense.
 
-**`E parve tanto straordinario il vivere suo`.** "And his living seemed so extraordinary": `vivere` as a noun, living (glossary); `straordinario`, extraordinary (glossary). Both readers saw a raised mark by `E`, which as `E'` would be the impersonal "it"; read as the conjunction, with the 1554 `Et` (D303; NM-DISC-I29-D002).
+**`E parve tanto straordinario il vivere suo`.** "And his living seemed so extraordinary": `vivere` as a noun, living (glossary); `straordinario`, extraordinary (glossary). The print shows a raised mark by `E`, which as `E'` would be the impersonal "it"; read as the conjunction, with the 1554 `Et` (D303; NM-DISC-I29-D002).
 
 **`Catone Prisco, riputato santo`.** "Cato Priscus, deemed holy": Marcus Porcius Cato, the Censor; Plutarch (*Cato Maior* 1) gives Priscus as his first cognomen; `riputare`, deem (D259). Livy (38.50-54) tells of the attacks on the Scipios in 187-184 BC, and names Cato among those who pressed them.
 

@@ -11,7 +11,7 @@ paragraph_divisions: editorial  # inherited from the source unit; see SCOPE §3
 rubric_en: "Of the religion of the Romans."
 translated: 2026-10-11
 open_for_david: none
-model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Discourses I.11
@@ -72,7 +72,7 @@ And albeit an order and a new opinion are more readily persuaded to rude men, it
 
 **`da per sé`.** "By themselves": each on his own account, against the people "all together".
 
-**`come si vede`.** Pass A marked an accent over the `i` as possible; the period's sense and the 1554 `come si uede` give `si` (D202).
+**`come si vede`.** The print may carry an accent over the `i`; the period's sense and the 1554 `come si uede` give `si` (D202).
 
 **Scipio after Cannae.** Livy 22.53: after Cannae (216 BC) young nobles led by Lucius Caecilius Metellus planned to leave Italy, and Publius Cornelius Scipio, the future Africanus, burst in with his sword drawn and made them swear not to abandon the republic. Livy has them plan to go overseas to some king; Sicily is Machiavelli's.
 

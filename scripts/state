@@ -18,7 +18,7 @@ The only derived view in the project (SCOPE §7). Every cell comes from a file:
   WEB                      site/pairs/<pair>.html
   version                  SCOPE.md "**Version.** Draft X"
   v1.0 checklist           the above, plus apparatus/decision-log.md (open items),
-                           docs/sample-reads.md, apparatus/introduction.md,
+                           docs/sample-reads.md, apparatus/introduction.md (status: rewritten),
                            site/downloads/, CITATION.cff (doi) — DEC-012;
                            apparatus/bibliography.md (catalogue checks) — DEC-013
 If a fact about a unit is not in that unit's file, it does not exist.
@@ -157,10 +157,14 @@ def v1_checklist(pub_pairs, n_pairs):
     row("Sample read of the English", reads and len(done) == len(reads),
         f"{len(done)} of {len(reads)} read" + (f", {len(failed)} with errors fixed" if failed else ""))
 
+    # DEC-012 item 4: drafted by Claude, rewritten by David. Done only when the
+    # front matter says `status: rewritten` and the length is in range.
     intro = ROOT / "apparatus/introduction.md"
     words = len(intro.read_text(encoding="utf-8").split()) if intro.exists() else 0
-    row("Introduction (1,500–2,500 words)", 1500 <= words <= 2500,
-        f"{words:,} words" if intro.exists() else "not written")
+    istatus = (front_matter(intro) or {}).get("status", "none") if intro.exists() else "none"
+    row("Introduction (1,500–2,500 words, rewritten by David)",
+        istatus == "rewritten" and 1500 <= words <= 2500,
+        f"{words:,} words, status: {istatus}" if intro.exists() else "not written")
 
     dl = ROOT / "site/downloads"
     have = [f for f in ("PDF", "EPUB") if any(dl.glob(f"*.{f.lower()}"))] if dl.exists() else []

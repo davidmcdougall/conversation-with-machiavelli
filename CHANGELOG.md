@@ -53,6 +53,40 @@ dates. Per-unit text versions are in each unit's front matter.
   Canestrini reading that the 1933 edition calls an error against the
   autograph.
 
+### Review pass 3: reader apparatus (2026-11-26)
+
+- Variants are a conventional apparatus: the edition's reading, a bracket,
+  each other reading with its siglum (M, G for the *Discorsi*; C, P for the
+  *Considerazioni*), one entry per locus, with a sigla line on every page
+  and a key on the About page. Where Palmarocchi's Nota gives a reading as
+  the autograph's, the entry says so.
+- Notes are numbered and variants lettered, with markers in the Italian
+  where each lemma stands; the margin counts are gone. On a phone reading
+  the English alone, the markers close the English paragraph.
+- Transcription process is off the reader pages: passes, readers, the
+  collator, witness and record identifiers. It stays in `sources/`. 177
+  sentences of the translator's notes and one commentary note are reworded
+  to say what the print shows rather than who read it.
+- The decision log is published (`decisions.html`), and every D- and
+  O-number on a page links to its row.
+- The About page and the introduction say plainly that the commentary and
+  notes were drafted by AI and edited by David McDougall.
+- Index rows are no longer dated.
+- `scripts/validate` check 6 keeps process off reader pages.
+
+### Introduction: the 2026-11-29 critique (claude-opus-5-5)
+
+- The introduction is cut and corrected in one pass against three readings
+  (David's, a cold reviewer's, ChatGPT's): I.58, the two republics and
+  "keeps 'concur'" restored; the title given in full once; the framing cut to
+  two sentences; "unrevised" rests on the autograph, the I.10 dating on a
+  certain earliest date plus an inference; the twenty planned chapters
+  attributed to Palmarocchi. Still Claude's draft for David to rewrite.
+- The About page now lists the twenty planned chapter numbers and takes the
+  paragraph addresses, commentary kinds and cross-links from the
+  introduction.
+- `scripts/state` counts the introduction done only at `status: rewritten`.
+
 ## 0.3 — 2026
 
 Released as `v0.3.0`: 38 of 39 pairs published (76 of 78 units). III.24 is

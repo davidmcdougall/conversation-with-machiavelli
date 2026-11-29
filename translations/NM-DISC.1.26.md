@@ -11,7 +11,7 @@ paragraph_divisions: editorial  # inherited from the source unit; see SCOPE §3
 rubric_en: "A new prince, in a city or province taken by him, must make every thing new."
 translated: 2026-10-17
 open_for_david: none
-model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Discourses I.26
@@ -96,4 +96,4 @@ These ways are most cruel, and enemies of every living, not only Christian but h
 
 **`né tutti buoni, né tutti cattivi`.** "Either all good or all bad": `cattivo`, bad (D03). `tutti` agrees with `uomini` and is predicative: wholly good, wholly bad, not "all men". The thought is taken up in the rubric of I.27, `Sanno rarissime volte gli uomini essere al tutto tristi, o al tutto buoni`, with `tristi`, wicked, for `cattivi`.
 
-**`come nel presente capitolo per esempio si mostrerà`.** "As will be shown by example in the present chapter": the Italian puts the place first; plain English order (D263). `per esempio` names the means of showing, "by example"; where it introduces an instance it stays "for an example" (FG I.4). The example the clause promises, Giovampagolo Baglioni, who did not dare to seize Julius II at Perugia, is given in I.27, whose rubric takes up the clause before. The 1554 edition reads `seguente`, "following", which fits the sequence of chapters; the 1824 `presente` was read by both readers and is kept as printed (D282; NM-DISC-I26-D001). The 1824 reading may be a slip, but it is Italian and construes, and the edition does not correct a reading that construes (D38).
+**`come nel presente capitolo per esempio si mostrerà`.** "As will be shown by example in the present chapter": the Italian puts the place first; plain English order (D263). `per esempio` names the means of showing, "by example"; where it introduces an instance it stays "for an example" (FG I.4). The example the clause promises, Giovampagolo Baglioni, who did not dare to seize Julius II at Perugia, is given in I.27, whose rubric takes up the clause before. The 1554 edition reads `seguente`, "following", which fits the sequence of chapters; the 1824 `presente` is plainly printed and is kept (D282; NM-DISC-I26-D001). The 1824 reading may be a slip, but it is Italian and construes, and the edition does not correct a reading that construes (D38).

@@ -14,7 +14,7 @@ rubric_source: Canestrini 1857, printed p. 69 — his setting of the chapter tit
 translated: 2026-11-22
 open_for_david: none
 standfirst: "Machiavelli holds that acquisitions ruin republics not well ordered and not proceeding by Roman *virtù*, since one can acquire empire without forces: Venice and Florence grew weaker as they acquired. Guicciardini asks who doubts that the two would be weaker within small borders: dominion makes them harder to assail, richer, and able to hire foreign soldiers, better than no defence. He grants that a republic with its own arms is more powerful and gains more from acquiring, but will not grant that a disarmed one grows weaker the more it acquires, or that Venice would be safer without dominion. If so, he does not know why the Discourse speaks only of republics: an unarmed prince would grow weaker by acquiring, which reasons and experience show to be most false."
-model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Consideration on chapter XIX
@@ -27,7 +27,7 @@ Who doubts that the city of Florence, that the republic of Venice would be weake
 
 ## Notes
 
-**The heading and the rubric.** Canestrini's heading, CONSIDERAZIONE SUL CAPITOLO XIX, without `del libro II`, as both readers saw it; the column is headed as the page is (D443, D479). His rubric is Machiavelli's sentence (Machiavelli, rubric), `repubbliche` in lower case; the 1933 edition prints `procedano`, `ruina`, `ad esaltazione` (FG-CONS-II19-D002). Canestrini prints no reply to chapters XVI to XVIII, nor to XX to XXIII; his next is to chapter XXIV.
+**The heading and the rubric.** Canestrini's heading, CONSIDERAZIONE SUL CAPITOLO XIX, without `del libro II`; the column is headed as the page is (D443, D479). His rubric is Machiavelli's sentence (Machiavelli, rubric), `repubbliche` in lower case; the 1933 edition prints `procedano`, `ruina`, `ad esaltazione` (FG-CONS-II19-D002). Canestrini prints no reply to chapters XVI to XVIII, nor to XX to XXIII; his next is to chapter XXIV.
 
 **`Chi dubita che la città di Firenze, che la republica di Vinegia sarebbono più deboli e di minore potenza`.** "Who doubts that the city of Florence, that the republic of Venice would be weaker and of less power": a question that expects no answer: `più deboli` answers Machiavelli's `molto più deboli` of Venice and Florence (Machiavelli .08); `dubitare`, doubt (D205); the two subjects set side by side with `che ... che`, without a conjunction, as printed; `Vinegia`, Venice (names.md); `debole`, weak (D464); `potenza`, power (D06).
 
@@ -49,7 +49,7 @@ Who doubts that the city of Florence, that the republic of Venice would be weake
 
 **`da' quali essere difeso è meglio che non essere difeso da alcuno`.** "By whom to be defended is better than not to be defended by anyone": `difendere`, defend; the infinitives kept as subject and complement.
 
-**`Confesso che una republica che ha armi propri[e], è più potente e fa più capitale degli acquisti`.** "I confess that a republic that has arms of its own is more powerful and makes more capital of acquisitions": `Confesso`, I confess (D431), a narrow concession; `armi proprie`, arms of one's own (D431); `fare capitale`, make capital, Machiavelli's phrase for the spoils (Machiavelli .03), turned to the acquisitions themselves, in the editor's reading. Both readers read `proprio`, with the vowel doubted, a masculine singular that agrees with nothing; emended `propri[e]`, as the reply itself has `armi proprie` in its last period and as the 1933 edition reads (D478, FG-CONS-II19-E001).
+**`Confesso che una republica che ha armi propri[e], è più potente e fa più capitale degli acquisti`.** "I confess that a republic that has arms of its own is more powerful and makes more capital of acquisitions": `Confesso`, I confess (D431), a narrow concession; `armi proprie`, arms of one's own (D431); `fare capitale`, make capital, Machiavelli's phrase for the spoils (Machiavelli .03), turned to the acquisitions themselves, in the editor's reading. The print has `proprio`, its last vowel unclear in the print, a masculine singular that agrees with nothing; emended `propri[e]`, as the reply itself has `armi proprie` in its last period and as the 1933 edition reads (D478, FG-CONS-II19-E001).
 
 **`ma non confesserò già che una republica disarmata diventi più debole, quanto più acquista`.** "But I will not confess that a disarmed republic becomes weaker the more it acquires": `già` after a negative, not rendered (D374, D423); `disarmato`, disarmed; `quanto più`, the more. Guicciardini's general restatement of Machiavelli's Venice and Florence (Machiavelli .08), in the editor's reading: not granted, not refuted. Machiavelli does not say "disarmed".
 

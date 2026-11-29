@@ -14,7 +14,7 @@ rubric_source: Canestrini 1857, printed p. 62 — his setting of the chapter tit
 translated: 2026-11-20
 open_for_david: none
 standfirst: "Machiavelli argues that a prince with armed peoples should await a powerful war at home, and one with disarmed subjects keep it away, because his *virtù* lies in money, which war at home impedes most. Guicciardini finds the case too doubtful to resolve easily: Machiavelli's distinction, armed or disarmed subjects, is not enough; the subjects' faith, the towns' strength, revenues and the enemy's condition also matter. He judges that whoever has war at home should, given the chance, begin it in the enemy's country too; against a stronger enemy, he says, one cannot think of attacking abroad, and with even means and the forces needed he would be inclined to counsel not awaiting war at home. He is not moved by the Roman counterfactual, which he calls an impossible case."
-model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Consideration on chapter XII
@@ -31,7 +31,7 @@ There remains the resolution of the other cases, in which, proceeding by distinc
 
 ## Notes
 
-**The heading and the rubric.** Canestrini's heading, CONSIDERAZIONE SUL CAPITOLO XII, without the `del libro II` he prints over the reply to II.10; the column is headed as the page is (D443). His rubric is Machiavelli's word for word (Machiavelli, rubric); the stop after it, doubtful to both readers, is not set (D440). His two notes, on Ferdinand of Naples and on Paolo Orsini, are his commentary and are not carried.
+**The heading and the rubric.** Canestrini's heading, CONSIDERAZIONE SUL CAPITOLO XII, without the `del libro II` he prints over the reply to II.10; the column is headed as the page is (D443). His rubric is Machiavelli's word for word (Machiavelli, rubric); the stop after it, unclear in the print, is not set (D440). His two notes, on Ferdinand of Naples and on Paolo Orsini, are his commentary and are not carried.
 
 **`Se nel presente Discorso si truovano esempli assai nell'una e l'altra opinione`.** "If in the present Discourse many examples are found for the one and the other opinion": `Discorso`, Discourse, the chapter; `esempli`, examples; `assai` of number, "many" (glossary, I.7), here and at `ragioni assai`, which answers Machiavelli's `ne ho sentito addurre ragioni da ogni parte` (Machiavelli .01). `opinione`, opinion (D02).
 
@@ -45,7 +45,7 @@ There remains the resolution of the other cases, in which, proceeding by distinc
 
 **`o e' populi miei sono fedeli o e' sono inclinati alle ribellioni, o le terre sono forti, o le sono deboli`.** "Either my peoples are faithful or they are inclined to rebellions; either the towns are strong, or they are weak": `populi`, peoples (D402); `fedele`, faithful (glossary); `terre`, towns, as Machiavelli's `assai Terre` (Machiavelli .04).
 
-**`ancora che io abbia la guerra in casa che mi consumi le entrate`.** "Even though I have the war at home that consumes my revenues": `ancora che`, even though (D31); `che mi consumi`, a restrictive relative in the subjunctive, without commas; `entrate`, revenues, against Machiavelli's `rendite`, revenues (Machiavelli .05), a recorded collapse (D444). Both readers doubted the last letter of the second `entrate`; read with the 1933 edition (D439).
+**`ancora che io abbia la guerra in casa che mi consumi le entrate`.** "Even though I have the war at home that consumes my revenues": `ancora che`, even though (D31); `che mi consumi`, a restrictive relative in the subjunctive, without commas; `entrate`, revenues, against Machiavelli's `rendite`, revenues (Machiavelli .05), a recorded collapse (D444). The last letter of the second `entrate` is unclear in the print; read with the 1933 edition (D439).
 
 **`in quanto al danaio sostenerla lungamente, o io non potrei reggerla`.** "As to money sustain it long, or I could not uphold it": `danaio`, money (D431), Canestrini's form of `danaro`, as the 1933 edition prints it; `in quanto al danaio` before the verb, as printed; `lungamente`, long (D140); `sostenere` a war, sustain (D431). `reggere` here bears the war, not a people: "uphold" (D444). "Govern" (D64) stays for rule, and "bear" is `comportare`'s (FG I.39).
 
@@ -57,7 +57,7 @@ There remains the resolution of the other cases, in which, proceeding by distinc
 
 **`(e questo è lo esemplo del re Ferrando)`.** "(And this is the example of King Ferdinand)": Machiavelli's Ferdinand of Naples (Machiavelli .03), whose counsel was to await the enemy within the kingdom, and whose son sent an army into Romagna. The parenthesis names the example, not which part of it Guicciardini means, and the note does not settle that.
 
-**`È differenza`.** "There is a difference": both readers doubted the accent; only the verb construes, and the 1933 edition reads it (D439).
+**`È differenza`.** "There is a difference": the accent is unclear in the print; only the verb construes, and the 1933 edition reads it (D439).
 
 **`come fe Scipione ... come fece Agatocle ... come e' Fiorentini`.** "As Scipio did ... as Agathocles did ... as the Florentines [did]": the third verb is left to the first two, and supplied in brackets; `tante volte`, so many times; Machiavelli's Scipio and Agathocles (Machiavelli .02), now set as the case of the man who already has the war at home; the Florentines against the Visconti are Guicciardini's own, and answer Machiavelli's Florentines who assailed the duke of Milan (Machiavelli .05).
 
@@ -69,15 +69,15 @@ There remains the resolution of the other cases, in which, proceeding by distinc
 
 **`disordina`.** "It disorders": `disordinare`, disorder (glossary), as `disordinargli le entrate` below.
 
-**`con tutto [o] con parte delle forze sue`.** "With all or with part of his forces": the first letter of p. 64 is broken, both readers taking it for an a; emended from the 1933 edition (FG-CONS-II12-D002, D442). The 1933 edition also reads `tutte` (FG-CONS-II12-D004).
+**`con tutto [o] con parte delle forze sue`.** "With all or with part of his forces": the first letter of p. 64 is broken and looks like an a; emended from the 1933 edition (FG-CONS-II12-D002, D442). The 1933 edition also reads `tutte` (FG-CONS-II12-D004).
 
 **`remedio potente`.** "A powerful remedy": `potente`, powerful (D06).
 
-**`interviene come de' remedii che usano questi fisici`.** "It befalls as with the remedies that these physicians use": `intervenire`, befall (D298); `rimedio`, `remedio`, remedy (glossary), which returns at `co' quali remedii` (.02); `infermità`, sickness (glossary). `diversione`, diversion, both readers doubting its article, read `la` with the 1933 edition (D439).
+**`interviene come de' remedii che usano questi fisici`.** "It befalls as with the remedies that these physicians use": `intervenire`, befall (D298); `rimedio`, `remedio`, remedy (glossary), which returns at `co' quali remedii` (.02); `infermità`, sickness (glossary). `diversione`, diversion, its article unclear in the print, read `la` with the 1933 edition (D439).
 
 **`Resta la resoluzione degli altri casi, ne' quali procedendo per distinzione, dico`.** "There remains the resolution of the other cases, in which, proceeding by distinction, I say": `dico`, I say, Guicciardini's own resolution, and `per distinzione`, his method against the one distinction he has found not enough by itself.
 
-**`quando lo inimico da chi tu [temi] la guerra`.** "When the enemy from whom you fear the war": Canestrini prints `tenti`, which gives the clause no sense; the whole word emended from the 1933 edition (FG-CONS-II12-D001, D441). The case is the rubric's, `temendo di essere assaltato`. Both readers doubted `lo`; read with the 1933 edition (D439).
+**`quando lo inimico da chi tu [temi] la guerra`.** "When the enemy from whom you fear the war": Canestrini prints `tenti`, which gives the clause no sense; the whole word emended from the 1933 edition (FG-CONS-II12-D001, D441). The case is the rubric's, `temendo di essere assaltato`. `lo` is unclear in the print; read with the 1933 edition (D439).
 
 **`che tu non puoi pensare di fargli la guerra in casa`.** "That you cannot think of making the war on him at home": `che` resumes `dico che` after the `quando` clause, and the English keeps the second "that". The period is complete: the case is stated, then its reason (`perché bisognano`). The second case is built the same way (`Ma quando ..., io sarei inclinato`).
 
@@ -97,13 +97,13 @@ There remains the resolution of the other cases, in which, proceeding by distinc
 
 **`perché vincendo, il premio è maggiore ... perdendo, il danno è minore`.** "Because, winning, the reward is greater ... losing, the damage is less": `premio`, reward (glossary); `danno`, damage (D106). The two gerunds are kept as the Italian sets them; `vincere` without an object, win (D431); with an object, vanquish (D313), as `etiam vincendoti`. `facilmente`, readily (D27), here and at `facilmente si potessi disordinargli`, `più facilmente ... rotti`.
 
-**`come potette fare Annibale a Canne, come a' tempi moderni Paolo Orsino a Ladislao, il duca Giovanni al re Ferrando`.** "As Hannibal could do at Cannae, as in modern times Paolo Orsini [did] to Ladislaus, Duke John to King Ferdinand": The second and third members leave the verb to the first, `potette fare`, "could do": the examples are of what the victor was in a position to do, and the English supplies nothing. `Canne`, both readers doubting the last letter, read with the 1933 edition (D439). `Paolo Orsino` as printed (names.md); the identifications are in the commentary as the editor's.
+**`come potette fare Annibale a Canne, come a' tempi moderni Paolo Orsino a Ladislao, il duca Giovanni al re Ferrando`.** "As Hannibal could do at Cannae, as in modern times Paolo Orsini [did] to Ladislaus, Duke John to King Ferdinand": The second and third members leave the verb to the first, `potette fare`, "could do": the examples are of what the victor was in a position to do, and the English supplies nothing. `Canne`, its last letter unclear in the print, read with the 1933 edition (D439). `Paolo Orsino` as printed (names.md); the identifications are in the commentary as the editor's.
 
 **`una giornata è bastante a farti perdere lo Stato`.** "One battle is enough to make you lose the state": `giornata`, battle (D49).
 
 **`etiam vincendoti`.** "Even vanquishing you": `etiam`, Latin, even, in Guicciardini's Italian (latin.md).
 
-**`ha bisogno di tempo e di nuovi ordini`.** "He has need of time and of new orders": both readers doubted `e`; read with the 1933 edition (D439). `ordini`, orders (glossary).
+**`ha bisogno di tempo e di nuovi ordini`.** "He has need of time and of new orders": `e` is unclear in the print; read with the 1933 edition (D439). `ordini`, orders (glossary).
 
 **`a venire a guerreggiarti in casa`.** "To come to wage war on you at home": `guerreggiare`, wage war, kept apart from `fare guerra`, make war (D444).
 

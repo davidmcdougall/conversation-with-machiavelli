@@ -14,7 +14,7 @@ rubric_source: Canestrini 1857, printed p. 48 — his setting of the chapter tit
 translated: 2026-10-20
 open_for_david: none
 standfirst: "Machiavelli holds that a prince, to escape having either to live in suspicion or to be ungrateful, must go on his expeditions in person, because victory then leaves the glory and the acquisition all his; for the prince who stays at home through negligence or little prudence he has no precept. Guicciardini answers only the prince. He praises a prince's going in person, because the expeditions then carry more reputation and the prince is better served than through captains. He believes the advice perhaps necessary to a tyrant or to whoever does not hold his state well secured, but of little use to a great and natural king: although our princes commonly make war through captains, these mishaps do not therefore happen to them, or very seldom."
-model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Consideration on chapter XXX of Book I
@@ -29,7 +29,7 @@ I praise [it] that a prince go on the expeditions personally, because they proce
 
 ## Notes
 
-**The rubric.** Canestrini's setting of the chapter title, in lower case, in Machiavelli's words. After `ingratitudine` both readers preferred a colon and doubted it; the semicolon is the 1933 edition's (D110; D324). Both readers saw `a una repubblica`, a broken letter; read `o`, as the sense and the 1933 edition require (D322; FG-CONS-I30-D001). It is heading apparatus, not Guicciardini's (D32).
+**The rubric.** Canestrini's setting of the chapter title, in lower case, in Machiavelli's words. After `ingratitudine` the mark is unclear in the print, most like a colon; the semicolon is the 1933 edition's (D110; D324). The print shows `a una repubblica`, a broken letter; read `o`, as the sense and the 1933 edition require (D322; FG-CONS-I30-D001). It is heading apparatus, not Guicciardini's (D32).
 
 **`Io laudo che uno principe vadia nelle espedizioni personalmente`.** "I praise [it] that a prince go on the expeditions personally": `laudare`, praise (glossary); `vadia`, the subjunctive of `andare`, kept as an English subjunctive; `espedizioni`, `personalmente`, Machiavelli's words (Machiavelli .01). The reply opens on agreement, with the Discourse's own remedy, and takes up the prince's part only.
 

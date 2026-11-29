@@ -14,7 +14,7 @@ rubric_source: Canestrini 1857, printed p. 31 — his setting of the chapter tit
 translated: 2026-10-11
 open_for_david: none
 standfirst: "Machiavelli holds that a people used to a prince keeps a liberty won by accident only with difficulty, since the new free state makes enemies of the tyranny's beneficiaries and no friends, and its strongest remedy is to kill the sons of Brutus. Guicciardini makes a very great difference between a people that has never known liberty and one that has lost it, and prescribes a tempered government: rigid against plotters, persecuting none on mere suspicion, and ready to receive the tyranny's friends when their conduct or condition gives hope they will not be liberty's enemies. In such cases, he grants, blood must be shed, but it would have been better had Brutus had no sons than to have them and have to kill them."
-model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Consideration on chapter XVI of Book I
@@ -47,7 +47,7 @@ As to a prince who has the people as enemy, since this too is touched on in the 
 
 **The rubric.** Canestrini's setting of the chapter title, without a stop: Machiavelli's rubric in lower case. It is heading apparatus, not Guicciardini's (D32).
 
-**`Io fo in questo Discorso grandissima differenza`.** "I make in this Discourse a very great difference": `Discorso` is Machiavelli's chapter, capitalised by Canestrini, as again at .05 (`tocco nel Discorso`). The difference is Guicciardini's, and Machiavelli does not draw it: his chapter is of a people "used to living under a prince", and its example, Rome, had lived under kings. One of the two readers doubted whether the first word is `Io` or `lo`; the other read `Io`, as does the 1933 edition.
+**`Io fo in questo Discorso grandissima differenza`.** "I make in this Discourse a very great difference": `Discorso` is Machiavelli's chapter, capitalised by Canestrini, as again at .05 (`tocco nel Discorso`). The difference is Guicciardini's, and Machiavelli does not draw it: his chapter is of a people "used to living under a prince", and its example, Rome, had lived under kings. The print leaves `Io` or `lo` in some doubt; it is read `Io`, as the 1933 edition reads.
 
 **`da uno populo ... a uno populo`.** "Between a people ... and a people": `differenza da ... a`.
 
@@ -55,7 +55,7 @@ As to a prince who has the people as enemy, since this too is touched on in the 
 
 **`si possono ripigliare più facilmente gli ordini della libertà`.** "The orders of liberty can be taken up again more readily": `ripigliare`, again at .01 and, in its other sense, at .04 (`ripigliando per peccati gravissimi`, "taking up as most grave sins"), where to take up is to rebuke. One English verb for one Italian verb in two senses (D224).
 
-**`restando molte memorie`.** "Many memorials remaining": `memorie` as Machiavelli's `memorie delle antiche Istorie`, "the memorials of the ancient histories" (Machiavelli .01). The two readers split on the final vowel (`molta`/`molte`); read `molte` with the 1933 edition (D215).
+**`restando molte memorie`.** "Many memorials remaining": `memorie` as Machiavelli's `memorie delle antiche Istorie`, "the memorials of the ancient histories" (Machiavelli .01). The final vowel (`molta`/`molte`) is unclear in the print; read `molte` with the 1933 edition (D215).
 
 **`È ancora più acceso nel petto degli uomini il desiderio della libertà`.** "Still more kindled in the breast of men is the desire of liberty": the postposed subject is kept (D18).
 
@@ -93,11 +93,11 @@ As to a prince who has the people as enemy, since this too is touched on in the 
 
 **`Né mi siano allegati in contrario e' Romani`.** "Nor let the Romans be alleged to me to the contrary": the Romans had lived under kings, so they are the case of a people that never knew liberty, and yet kept it. The objection is Guicciardini's to his own distinction, and he answers it three ways: they changed nothing but the kings' power, and if those orders were good it was fortune more than prudence; they had felt the injuries of tyranny under Tarquinius; and their neighbours were free.
 
-**`dal transferire la potestà de' re a' consuli in fuora`.** "Apart from transferring the power of the kings to the consuls": `potestà`, power (D78). The two readers split on the apostrophe of `a'` (`a`/`a'`); read `a'` with the 1933 edition, a dropped apostrophe as D72 (D215).
+**`dal transferire la potestà de' re a' consuli in fuora`.** "Apart from transferring the power of the kings to the consuls": `potestà`, power (D78). The apostrophe of `a'` (`a`/`a'`) is unclear in the print; read `a'` with the 1933 edition, a dropped apostrophe as D72 (D215).
 
 **`e' quali se furono buoni, non nacque tanto da prudenza loro`.** "Which, if they were good, it arose not so much from their prudence": the relative opens and a new construction finishes, and the English keeps the break. `Nascere`, arise (D04).
 
-**`imparata da' Commentarii di Servio Tullio`.** "Learned from the Commentaries of Servius Tullius": Livy 1.60 has the first two consuls created by the centuriate assembly "according to the commentaries of Servius Tullius". Both readers read `da'`, "from"; the 1933 edition reads `de' commentari`, "of the commentaries". `Da'` construes and is kept (D216; FG-CONS-I16-D002).
+**`imparata da' Commentarii di Servio Tullio`.** "Learned from the Commentaries of Servius Tullius": Livy 1.60 has the first two consuls created by the centuriate assembly "according to the commentaries of Servius Tullius". The print has `da'`, "from"; the 1933 edition reads `de' commentari`, "of the commentaries". `Da'` construes and is kept (D216; FG-CONS-I16-D002).
 
 **`gli feciono in progresso di tempo stretti dalla necessità e ammaestrati dalla esperienza`.** "They made them in progress of time, pressed by necessity and taught by experience": the object is fronted and taken up by `gli`, and the English keeps both. The tribunes, the subject of Guicciardini's I.3, I.5 and I.6, are among these later orders. The 1933 edition has `ma` before `gli feciono` (FG-CONS-I16-D005).
 
@@ -107,7 +107,7 @@ As to a prince who has the people as enemy, since this too is touched on in the 
 
 **`e' quali esempli muovono e infiammano`.** "Which examples move and inflame": `esemplo`, example (glossary).
 
-**`È adunque difficile`.** "It is, then, difficult": both readers doubted the accent on the capital; read `È` with the 1933 edition (D215). It opens the third printed paragraph.
+**`È adunque difficile`.** "It is, then, difficult": the accent on the capital is unclear in the print; read `È` with the 1933 edition (D215). It opens the third printed paragraph.
 
 **`conservare`.** "Conserve" (glossary), against Machiavelli's `preservare`, "preserve", and `mantenere`, "maintain".
 
@@ -141,7 +141,7 @@ As to a prince who has the people as enemy, since this too is touched on in the 
 
 **`vi si contentano dentro ..., godono il suo`.** "Content themselves within it ..., enjoy their own": the reply's answer to Machiavelli's partisan enemies, who, the capacity of availing themselves taken away, "cannot live content" (Machiavelli .03). Received and secure, says Guicciardini, the tyranny's friends content themselves; Florence is his experience of it. Machiavelli's common utility of free living is "to be able to enjoy freely one's own things" (Machiavelli .03).
 
-**`E lo assicurare`.** "And the securing": one reader doubted the capital's accent, the other read `E`, as does the 1933 edition. The conjunction construes; `È` would not. `Assicurare`, secure, Machiavelli's verb (Machiavelli .04, .05, .08, .09): here the republic secures the men it suspects, rather than securing itself against them.
+**`E lo assicurare`.** "And the securing": the print leaves the capital's accent in some doubt; it is read `E`, as the 1933 edition reads. The conjunction construes; `È` would not. `Assicurare`, secure, Machiavelli's verb (Machiavelli .04, .05, .08, .09): here the republic secures the men it suspects, rather than securing itself against them.
 
 **`riposare`, `si riposano`.** "Rest": the men rest and enjoy their own; suspicion does not let the city rest.
 
@@ -167,11 +167,11 @@ As to a prince who has the people as enemy, since this too is touched on in the 
 
 **`Non desideri la nuova libertà che vi sian figliuoli di Bruto`.** "Let the new liberty not desire that there be sons of Brutus in it": Machiavelli's remedy (Machiavelli .04), refused as a thing to be wished for.
 
-**`riputazione e [terrore]`.** "Reputation and terror": both readers read `tenere`, which leaves the infinitive without an object; the 1933 edition reads `terrore`. Emended under D68 (D214; FG-CONS-I16-D001). The English follows the emended text.
+**`riputazione e [terrore]`.** "Reputation and terror": the print has `tenere`, which leaves the infinitive without an object; the 1933 edition reads `terrore`. Emended under D68 (D214; FG-CONS-I16-D001). The English follows the emended text.
 
 **`mettere mano nel sangue`.** "Put hand into blood".
 
-**`sarebbe stato meglio ..., che averne per avergli ammazzare`.** "It would have been better ... than to have them so as to have to kill them": the preference stands under the concession `se bene in simili casi è necessario mettere mano nel sangue`, "although in like cases it is necessary to put hand into blood". Both readers doubted the last letter of `averne` (`averno`); read with the 1933 edition (D215). `Avergli ammazzare` is `avere a` without the `a`; D61's "be to" will not go after "so as", and the English has "have to". `Ammazzare`, kill (D169), Machiavelli's verb.
+**`sarebbe stato meglio ..., che averne per avergli ammazzare`.** "It would have been better ... than to have them so as to have to kill them": the preference stands under the concession `se bene in simili casi è necessario mettere mano nel sangue`, "although in like cases it is necessary to put hand into blood". The last letter of `averne` (`averno`) is unclear in the print; read with the 1933 edition (D215). `Avergli ammazzare` is `avere a` without the `a`; D61's "be to" will not go after "so as", and the English has "have to". `Ammazzare`, kill (D169), Machiavelli's verb.
 
 **`Né abbi in concetto de' figliuoli di Bruto`.** "Nor let it hold in the conception of sons of Brutus": the sons of Brutus become a class, and Guicciardini narrows it to the restless and rapacious.
 
@@ -189,9 +189,9 @@ As to a prince who has the people as enemy, since this too is touched on in the 
 
 **`nessuna dolcezza, nessuna mansuetudine, nessuno buono trattamento`.** "No sweetness, no mansuetude, no good treatment": three nouns, each with its negative. `Dolcemente`, "sweetly", returns of the tyrant's governing.
 
-**`se ne può fidare`.** "Trust it": `ne` is the people, or its desire; the English keeps "it" open. The one reader who saw the stop after `fidare` saw it faint; supplied with the 1933 edition (D110). Both readers doubted `ne` (`ne`/`no`); read `ne` with the 1933 edition (D215).
+**`se ne può fidare`.** "Trust it": `ne` is the people, or its desire; the English keeps "it" open. The stop after `fidare` is faint in the print, if it is there; supplied with the 1933 edition (D110). `ne` (`ne`/`no`) is unclear in the print; read `ne` with the 1933 edition (D215).
 
-**`È bene vero`.** "It is indeed true": as Machiavelli's `Vero è che io giudico`, "It is true that I judge" (Machiavelli .05), a concession. Both readers doubted the accent; read `È` with the 1933 edition (D215).
+**`È bene vero`.** "It is indeed true": as Machiavelli's `Vero è che io giudico`, "It is true that I judge" (Machiavelli .05), a concession. The accent is unclear in the print; read `È` with the 1933 edition (D215).
 
 **`non si precipitano`.** "Do not throw themselves headlong".
 

@@ -14,7 +14,7 @@ rubric_source: Canestrini 1857, printed p. 70 — his setting of the chapter tit
 translated: 2026-11-23
 open_for_david: none
 standfirst: "Machiavelli holds that fortresses are generally much more damaging than useful: against subjects they invite hatred through ill treatment and fail in war; against outside enemies they are unnecessary with good armies and useless without them. Guicciardini warns against praising antiquity so far as to blame every modern practice Rome lacked. Since peoples, even well treated, are often not very reasonable and eager for change, every ruler, loved or not, needs, he says, some foundation in force; the charge that fortresses make princes insolent he calls very frivolous. He grants that in many cases fortresses do not help and other remedies are perhaps sometimes more useful, but holds them often useful against conspiracies and rebellions and for recovering lost towns; therefore our times use them not without cause."
-model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Consideration on chapter XXIV
@@ -35,7 +35,7 @@ And as to the example of the Romans that is cited, setting aside the example of 
 
 ## Notes
 
-**The heading and the rubric.** Canestrini's heading, CONSIDERAZIONE SUL CAPITOLO XXIV, without `del libro II`, as both readers saw it; the column is headed as the page is (D443, D487). His rubric is Machiavelli's sentence (Machiavelli, rubric), `fortezze` in lower case, with no stop (FG-CONS-II24-D003). Canestrini prints no reply to chapters XX to XXIII, nor to XXV to XXXIII; his next is to chapter XVII of Book III. His two notes to this reply, on Brescia and on Guidobaldo and Ottaviano Fregoso, are not carried (D487); the persons are identified in the commentary.
+**The heading and the rubric.** Canestrini's heading, CONSIDERAZIONE SUL CAPITOLO XXIV, without `del libro II`; the column is headed as the page is (D443, D487). His rubric is Machiavelli's sentence (Machiavelli, rubric), `fortezze` in lower case, with no stop (FG-CONS-II24-D003). Canestrini prints no reply to chapters XX to XXIII, nor to XXV to XXXIII; his next is to chapter XVII of Book III. His two notes to this reply, on Brescia and on Guidobaldo and Ottaviano Fregoso, are not carried (D487); the persons are identified in the commentary.
 
 **`Non si debbe laudare tanto la antiquità, che l'uomo biasimi tutti gli ordini moderni`.** "One must not praise antiquity so much that a man blame all the modern orders": `dovere`, must (D274); `laudare` / `biasimare`, praise / blame (D422); `l'uomo`, a man, the impersonal subject; `ordini`, orders (glossary), Machiavelli's word for Rome's institutions (Machiavelli .01).
 
@@ -69,7 +69,7 @@ And as to the example of the Romans that is cited, setting aside the example of 
 
 **`dico che e a quelli che possono avere e' populi amici, e a quelli che non possono sperare di conseguire questa benevolenza`.** "I say that both for those who can have the peoples [as] friends and for those who cannot hope to attain this benevolence": `e ... e`, both ... and; `conseguire`, attain (glossary); `benevolenza`, benevolence (D431), Machiavelli's `benivolenza` (Machiavelli .04, .07) in Guicciardini's spelling.
 
-**`è necessario fare qualche fondamento in sulla forza, in sul tenere [e]' populi suoi in qualche terrore`.** "It is necessary to make some foundation upon force, upon holding their peoples in some terror": `fondamento`, foundation (glossary), against Machiavelli's `in su la benivolenza degli uomini si fondino` (Machiavelli .04), in the editor's reading; `forza`, force (D452). Both readers read `a populi`, doubting the letter; the preposition construes nothing, and the plural article, which Canestrini prints `e` throughout the reply, is read with the 1933 edition (`e' popoli`): emended `[e]'` (FG-CONS-II24-E001; D486). `suoi`, their: the antecedent is `quelli ... quelli`; the singular returns at `sarebbe`.
+**`è necessario fare qualche fondamento in sulla forza, in sul tenere [e]' populi suoi in qualche terrore`.** "It is necessary to make some foundation upon force, upon holding their peoples in some terror": `fondamento`, foundation (glossary), against Machiavelli's `in su la benivolenza degli uomini si fondino` (Machiavelli .04), in the editor's reading; `forza`, force (D452). The print has `a populi`, the letter unclear in the print; the preposition construes nothing, and the plural article, which Canestrini prints `e` throughout the reply, is read with the 1933 edition (`e' popoli`): emended `[e]'` (FG-CONS-II24-E001; D486). `suoi`, their: the antecedent is `quelli ... quelli`; the singular returns at `sarebbe`.
 
 **`altrimenti sarebbe troppo spesso in preda della leggerezza, della malignità, del giusto odio de' sudditi suoi`.** "Otherwise he would be too often a prey to the levity, to the malignity, to the just hatred of his subjects": `leggerezza`, levity (D358); `malignità`, malignity (glossary); `giusto odio`, just hatred, the hatred of Machiavelli's .03 granted its justice, in the editor's reading.
 
@@ -91,7 +91,7 @@ And as to the example of the Romans that is cited, setting aside the example of 
 
 **`E per venire a' particulari secondo l'ordine del Discorso`.** "And to come to the particulars according to the order of the Discourse": `particulari`, particulars (D374); `ordine`, order (glossary): the order is Machiavelli's two cases, the prince's own city (Machiavelli .04) and the city occupied (Machiavelli .09).
 
-**`dico; che a uno tiranno di una città, o a ogni principe sono utilissime le fortezze in quella città`.** "I say that to a tyrant of a city, or to every prince, fortresses in that city are most useful": the stop after `dico`, doubted by both readers, as the lighter of the marks read (D110), not carried into the English; `o a ogni principe`, read by both without doubt, kept against the 1933 `ed a ogni principe` (FG-CONS-II24-D001; D486); the inversion normalised (D263).
+**`dico; che a uno tiranno di una città, o a ogni principe sono utilissime le fortezze in quella città`.** "I say that to a tyrant of a city, or to every prince, fortresses in that city are most useful": the stop after `dico`, unclear in the print, as the lighter of the possible marks (D110), not carried into the English; `o a ogni principe`, read by both without doubt, kept against the 1933 `ed a ogni principe` (FG-CONS-II24-D001; D486); the inversion normalised (D263).
 
 **`perché né il populo né gli inimici particulari ... non possono per ogni leggiera occasione fare movimento`.** "Because neither the people nor the particular enemies ... can make a movement on every light occasion": the doubled negative given once; `inimico`, enemy (D334); `particulare`, particular (D93); `movimento`, movement, a rising.
 
@@ -143,7 +143,7 @@ And as to the example of the Romans that is cited, setting aside the example of 
 
 **`perché così sarebbe inutile una fortezza edificata da altri, come quella che fussi edificata da te`.** "Because a fortress built by others would be as useless as one that were built by you": `così ... come`, as ... as (D334); the order normalised (D263).
 
-**`Confesso adunque che in molti casi e in molti tempi le fortezze non giovano`.** "I confess, then, that in many cases and in many times fortresses do not help": the second `Confesso` (D431), a real concession; `adunque`, then (D74); `giovare`, help (D334), Machiavelli's `le quali non ti giovano in alcuna parte` (Machiavelli .05). Both readers doubted the conjunction against `o`, both preferring `e`; read `e`, as the 1933 edition's `ed` (D486).
+**`Confesso adunque che in molti casi e in molti tempi le fortezze non giovano`.** "I confess, then, that in many cases and in many times fortresses do not help": the second `Confesso` (D431), a real concession; `adunque`, then (D74); `giovare`, help (D334), Machiavelli's `le quali non ti giovano in alcuna parte` (Machiavelli .05). The conjunction is unclear in the print, `e` rather than `o`; read `e`, as the 1933 edition's `ed` (D486).
 
 **`che alla sicurtà dello Stato tuo sono degli altri remedii, forse qualche volta più utili e più gagliardi che le fortezze`.** "That for the security of your state there are other remedies, perhaps sometimes more useful and harder than fortresses": `remedio`, remedy (glossary); `gagliardo`, hard (D313), of force, not "more difficult"; `forse` and `qualche volta` both kept.
 

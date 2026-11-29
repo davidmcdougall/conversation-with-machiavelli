@@ -14,7 +14,7 @@ rubric_source: Canestrini 1857, printed p. 67 — his setting of the chapter tit
 translated: 2026-11-21
 open_for_david: none
 standfirst: "Machiavelli holds that humility often harms; therefore a prince with one enemy must never yield a thing by agreement unless he can, or believes he can, hold it, since yielding from fear usually does not avert the war, and should arm at once even when weaker. Guicciardini finds this in part contrary to Machiavelli's own counsel to temporize in dangers, and therefore distinguishes. With forces not equal to the enemy's, it is better to come to terms, even giving something up, than to court ruin at once, since time can bring events that meet the danger. When they are equal or almost equal, even though war is dangerous and difficult, the first loss of reputation matters so much that one should be loath to yield, as Thucydides' Pericles argues."
-model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Consideration on chapter XIV
@@ -27,7 +27,7 @@ The conclusion of the Discourse is in part contrary to that which he said in ano
 
 ## Notes
 
-**The heading and the rubric.** Canestrini's heading, CONSIDERAZIONE SUL CAPITOLO XIV, without `del libro II`, as both readers saw it; the column is headed as the page is (D443, D463). His rubric is Machiavelli's sentence (Machiavelli, rubric), printed with broken letters and read with the 1824 rubric; the 1933 edition prints `umilitá` (FG-CONS-II14-D004).
+**The heading and the rubric.** Canestrini's heading, CONSIDERAZIONE SUL CAPITOLO XIV, without `del libro II`; the column is headed as the page is (D443, D463). His rubric is Machiavelli's sentence (Machiavelli, rubric), printed with broken letters and read with the 1824 rubric; the 1933 edition prints `umilitá` (FG-CONS-II14-D004).
 
 **`La conclusione del Discorso è in parte contraria a quello che lui disse in altro luogo`.** "The conclusion of the Discourse is in part contrary to that which he said in another place": `conclusione`, conclusion (glossary), Machiavelli's counsel never to leave a thing by accord (Machiavelli .02); `Discorso`, the Discourse, capitalised as printed; `in parte`, in part, the measure of the objection; `in altro luogo`, in another place (glossary). Canestrini's footnote names the place, Book I, chapter 33; it is his commentary and is not carried (D463). The objection is that Machiavelli contradicts himself, and only in part.
 

@@ -252,7 +252,7 @@ v1.0 ships when every row below is done. The table is written by
 | All 39 pairs published | ✓ | 39 of 39 |
 | No open items | — | 4 open (O48, O49, O50, O51) |
 | Sample read of the English | — | 0 of 8 read |
-| Introduction (1,500–2,500 words) | ✓ | 2,499 words |
+| Introduction (1,500–2,500 words, rewritten by David) | — | 2,302 words, status: draft |
 | PDF and EPUB | — | not built |
 | Zenodo DOI | — | none |
 | Bibliography, further reading, secondary literature | — | not written |

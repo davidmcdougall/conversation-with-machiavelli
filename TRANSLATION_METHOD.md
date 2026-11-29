@@ -17,6 +17,12 @@ to the edition as a whole.
 David McDougall is not the sole translator. No AI model is a legal co-author
 or copyright holder.
 
+The commentary in `annotations/`, the editor's summaries (`standfirst:`) and
+the translator's and textual notes were drafted by AI and edited by David
+McDougall. The site says so on the About page and in the introduction, and the
+pages' machine-readable credit for the apparatus reads "AI-drafted commentary
+and notes edited by David McDougall" (review pass 3, 2026-11-26).
+
 ## Translation process
 
 Each pair runs through the six-stage pipeline in SCOPE §3. The steps below
@@ -115,7 +121,8 @@ model a co-author or copyright holder of the edition.
   `translation-drafts/`, `SCOPE.md`, `apparatus/decision-log.md`.
 - Prompts: not recorded.
 - Model identifiers and versions: product names in git trailers for 24
-  commits up to 2026-09-29; not recorded after that; no API identifiers.
+  commits up to 2026-09-29; not recorded from then until 2026-11-25; from
+  2026-11-26, API identifiers recorded in the files (next section).
 - Inference settings: not recorded.
 
 The translation cannot be reproduced exactly. Each published unit can be
@@ -123,6 +130,27 @@ checked against the established Italian and the logged rulings.
 
 DEC-011 requires future units to record the model identifier for drafting and
 review in the `model:` field.
+
+## Recording provenance from 2026-11-26
+
+From review pass 3, commits carry no `Co-Authored-By` trailer (David's
+standing instruction for the review), so git no longer says which model did a
+session's work. The files say it instead:
+
+- A session that drafts, reviews or changes a file in `translations/` or
+  `annotations/` records itself in that file's `model:` field: `drafting`,
+  `cold_review`, or `revision` for a later change, each as the API model
+  identifier (for example `claude-opus-5-5`), the date and what was done. A
+  second revision is added after the first, separated by "; ".
+- A subagent's identifier is recorded when it is set; otherwise "inherited
+  from the session, not separately recorded".
+- Where a session cannot state its identifier, it writes "unknown". A product
+  name alone is not an identifier.
+- Every session that changes the edition adds a row to the log below.
+
+| Date | Work | Model | Files touched |
+|---|---|---|---|
+| 2026-11-26 | Review pass 3, reader apparatus: variants as a conventional apparatus with sigla; note markers in the text; process (passes, readers, collator, witness and record identifiers) taken off reader pages, by build rules and by rewriting 177 sentences of the translator's notes and one commentary note so that they say what the print shows rather than who read it; D- and O-numbers linked to a published decision log; validator check 6 | `claude-opus-5-5` | `scripts/build.py`, `scripts/validate`, 48 files in `translations/`, `annotations/FG-CONS.3.19.md`, `apparatus/introduction.md`, this file, `docs/review-2026-11-25.md`, `site/` |
 
 ## Editorial responsibility
 

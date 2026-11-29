@@ -14,7 +14,7 @@ rubric_source: Canestrini 1857, printed p. 35 — his setting of the chapter tit
 translated: 2026-10-16
 open_for_david: none
 standfirst: "Machiavelli holds it never wise to risk all one's fortune without all one's forces, as Tullus and Mettius did by staking their cities on three champions, and as those almost always do who guard passes where they cannot keep all their forces. Guicciardini does not believe the conclusion, most true though it is, condemns the Albans and Romans: what each took from itself it took from the other, and it is credible they knew themselves equal; presupposing that equality, he does not see that the choice can be blamed. Guarding passes, he believes, needs a good eye, weighing whether the pass can be held, whether costing the enemy time matters, and whether one trusts one's forces in open country; few captains have tried it, not for fear of the risk, but because it is difficult."
-model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Consideration on chapter XXIII of Book I
@@ -47,9 +47,9 @@ It is not the reason that few captains have put themselves to prohibit the passe
 
 **`il partito che d'accordo feciono gli Albani ed e' Romani`.** "The course that the Albans and the Romans took by agreement": `partito`, course, Machiavelli's word (D236). Guicciardini moves the agency from the two kings Machiavelli blames to the two peoples, and adds that the course was agreed.
 
-**`s'ha a considerare`.** "One is to consider": D61. The readers split on the mark before `ha` (`si`/`s'`), the same word; read `s'ha` with the 1933 edition (D234; FG-CONS-I23-D010).
+**`s'ha a considerare`.** "One is to consider": D61. The mark before `ha` (`si`/`s'`, the same word) is unclear in the print; read `s'ha` with the 1933 edition (D234; FG-CONS-I23-D010).
 
-**`la perdita o il guadagno furono pari`.** "The loss or the gain were even": `pari`, even, kept apart from `equale`, equal (D262); the loss or the gain, whichever came, was the same for both sides. The plural verb is the Italian's. Both readers read `o` without doubt; the 1933 edition reads `ed el guadagno`, "the loss and the gain". The reading was put to David under D203(b), and Canestrini's `o` stands because it construes (D231; FG-CONS-I23-D003).
+**`la perdita o il guadagno furono pari`.** "The loss or the gain were even": `pari`, even, kept apart from `equale`, equal (D262); the loss or the gain, whichever came, was the same for both sides. The plural verb is the Italian's. The print plainly reads `o`; the 1933 edition reads `ed el guadagno`, "the loss and the gain". The reading was put to David under D203(b), and Canestrini's `o` stands because it construes (D231; FG-CONS-I23-D003).
 
 **`quando e' partiti sono equali`.** "When the courses are equal": when the terms each side accepts are the same. `Partito` keeps one English word with Machiavelli's "course" (D236).
 
@@ -61,11 +61,11 @@ It is not the reason that few captains have put themselves to prohibit the passe
 
 **`avendone diminuite altrettante agli Albani`.** "Having diminished as many of them to the Albans": the dative answers `quello che ciascuno diminuì a sé`, "what each diminished to itself". The 1933 edition reads `così potenti combattendo`, "remained as powerful fighting"; Canestrini has no `potenti`, and `così ... come se` carries the comparison (FG-CONS-I23-D004).
 
-**`se bene la consanguinità`.** "Although the consanguinity": the Romans and Albans were held kin, Rome having been founded from Alba. Both readers doubted the article (`la`/`lo`); read `la` with the 1933 edition (D234; FG-CONS-I23-D011).
+**`se bene la consanguinità`.** "Although the consanguinity": the Romans and Albans were held kin, Rome having been founded from Alba. The article (`la`/`lo`) is unclear in the print; read `la` with the 1933 edition (D234; FG-CONS-I23-D011).
 
 **`disputare lo imperio`.** "To dispute the rule": sovereignty between the two cities, as FG I.1 `imperio di Alba` (D124).
 
-**`e perché l'uno non aspettava mala compagnia dall'altro`.** "And because the one did not expect ill company from the other": the conqueror would not ill-treat the conquered. `mala` "ill", as D165's `mala opinione`. Both readers doubted the first letter (`e`/`a`); read `e` with the 1933 edition (D234; FG-CONS-I23-D012).
+**`e perché l'uno non aspettava mala compagnia dall'altro`.** "And because the one did not expect ill company from the other": the conqueror would not ill-treat the conquered. `mala` "ill", as D165's `mala opinione`. The first letter (`e`/`a`) is unclear in the print; read `e` with the 1933 edition (D234; FG-CONS-I23-D012).
 
 **`pure è credibile`.** "Yet it is credible": `pure` concessive, after `se bene` (D191). Guicciardini grants the kinship and the mildness, then puts a likelier cause beside them, and still calls it only credible.
 
@@ -79,7 +79,7 @@ It is not the reason that few captains have put themselves to prohibit the passe
 
 **`di volere che sanza tante uccisioni`.** "To wish, without so many killings": the infinitive explains `questa deliberazione`; `volere`, wish (D117).
 
-**`troppo resoluto`.** "Too resolute". The readers split on the vowel (`risoluto`/`resoluto`); the printed letter is a barless e, and the 1933 edition reads `resoluto`. A spelling, not a word.
+**`troppo resoluto`.** "Too resolute". The vowel (`risoluto`/`resoluto`) is unclear in the print; the printed letter is a barless e, and the 1933 edition reads `resoluto`. A spelling, not a word.
 
 **`il mettersi a sì presto sbaraglio`.** "To put oneself at so sudden a hazard": `sbaraglio`, the risk of everything at a stroke.
 
@@ -105,7 +105,7 @@ It is not the reason that few captains have put themselves to prohibit the passe
 
 **`Consalvo Fernando`.** Gonzalo Fernández de Córdoba, the Great Captain, who held the line of the Garigliano against the French in the winter of 1503 and broke them there on 29 December. Kept as Guicciardini names him.
 
-**`Scipione ripres[e] Antioco`.** "Scipio reproved Antiochus": both readers read `ripreso`, which leaves the clause without a finite verb; the 1933 edition reads `riprese`. Emended under D68 (D232; FG-CONS-I23-D001). The English follows the emended text. In Livy (37.36) Scipio Africanus tells Antiochus' envoy that the king might have had terms had he held Lysimachia or opposed the crossing of the Hellespont, which he let the Romans make unopposed.
+**`Scipione ripres[e] Antioco`.** "Scipio reproved Antiochus": the print has `ripreso`, which leaves the clause without a finite verb; the 1933 edition reads `riprese`. Emended under D68 (D232; FG-CONS-I23-D001). The English follows the emended text. In Livy (37.36) Scipio Africanus tells Antiochus' envoy that the king might have had terms had he held Lysimachia or opposed the crossing of the Hellespont, which he let the Romans make unopposed.
 
 **`il transito`.** "The transit": as at .03 (`nel transito delle Alpi`).
 
@@ -133,7 +133,7 @@ It is not the reason that few captains have put themselves to prohibit the passe
 
 **`forse non erano perdenti`.** "Perhaps they would not have been losers": the imperfect of a contrary-to-fact condition (D47), with his `forse`. Machiavelli's defender "remains the loser" (`rimani perdente`, .03).
 
-**`perché è sicurissimo [partito]`.** "Because it is a most secure course": both readers read `parato`, "prepared", which barely construes with the bare infinitive `potere impedire`; the 1933 edition reads `partito`. Emended under D68; the whole word is bracketed in the Italian (D233; FG-CONS-I23-D002). The English follows the emended text. `con parte delle sue forze`: the 1933 edition has `tue` (FG-CONS-I23-D009).
+**`perché è sicurissimo [partito]`.** "Because it is a most secure course": the print has `parato`, "prepared", which barely construes with the bare infinitive `potere impedire`; the 1933 edition reads `partito`. Emended under D68; the whole word is bracketed in the Italian (D233; FG-CONS-I23-D002). The English follows the emended text. `con parte delle sue forze`: the 1933 edition has `tue` (FG-CONS-I23-D009).
 
 **`come facilmente può accadere`.** "As can readily happen": `facilmente`, readily (D27).
 

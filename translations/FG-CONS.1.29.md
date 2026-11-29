@@ -14,7 +14,7 @@ rubric_source: Canestrini 1857, printed p. 43 — his setting of the chapter tit
 translated: 2026-10-18
 open_for_david: none
 standfirst: "Machiavelli argues that ingratitude arises from avarice, which has no excuse, or from suspicion, which merits some, and that peoples, having less cause to suspect, are less ungrateful than princes. Guicciardini adds ignorance and envy, and does not believe a people the less ungrateful. He believes that a people, as a rule, suspects more lightly, though he grants that princes strike harder, and that through ignorance and envy it is beyond comparison more ungrateful. He says Rome erred much more than the Discourse allows, marvels that Scipio's case is excused as suspicion, and calls very far from the truth the claim that ingratitude is useful to liberty in a republic not yet corrupted: distrusting the good is a lesser error, he grants, but no good where there is no need to choose."
-model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Consideration on chapter XXIX of Book I
@@ -73,7 +73,7 @@ Nor do I wish to pass over that what the Discourse says is very alien from the t
 
 **`credo che se poco ci pecca il populo ... che anche non molto ci pecchi il principe`.** "I believe that, if the people ... sins little in it, that the prince too does not sin much in it": the pleonastic second `che` kept (D136); `peccare`, sin, Machiavelli's `ci peccano` (Machiavelli .02). His claim is a belief, and a comparison of small quantities.
 
-**`il quale per instinto suo è raro e piccolo remuneratore`.** "Which by its instinct is a rare and small remunerator": both readers doubted `raro e`; read with the 1933 edition (D307; FG-CONS-I29-D003).
+**`il quale per instinto suo è raro e piccolo remuneratore`.** "Which by its instinct is a rare and small remunerator": `raro e` is unclear in the print; read with the 1933 edition (D307; FG-CONS-I29-D003).
 
 **`sanza toccare la borsa sua, e di cose ancora che non ritengono in sé, ma sono soliti dare agli altri`.** "Without touching his purse, and with things, too, which they do not retain in themselves, but are accustomed to give to others": such as offices and honours, which princes are used to give away. The plural `ritengono` passes from the prince to princes in general.
 
@@ -101,7 +101,7 @@ Nor do I wish to pass over that what the Discourse says is very alien from the t
 
 **`e se si astiene di confidarsi di lui ... non si guarda dalle altre`.** "And if he abstains from confiding in him ... he does not guard himself from the others": `le altre`, the other things; the prince withholds trust only where it would be dangerous. The 1933 edition supplies `[altre]` as its own; Canestrini prints `altre`.
 
-**`che gli potrebbono fare periculo`.** "That could do him danger": `periculo`, danger (glossary `pericolo`/`periculo`). The readers split between `periculo` and `pericolo`, two forms of one word; both saw a u printed, and it is read as printed (D306; FG-CONS-I29-D001).
+**`che gli potrebbono fare periculo`.** "That could do him danger": `periculo`, danger (glossary `pericolo`/`periculo`). `periculo` or `pericolo`, two forms of one word, is unclear in the print; the letter is u-shaped, and it is read as printed (D306; FG-CONS-I29-D001).
 
 **`avendo avvertenza di non lo disperare`.** "Having care not to drive him to despair": `disperare`, transitive, to bring to despair; Machiavelli's Antonius died `quasi disperato` (Machiavelli .04).
 
@@ -123,7 +123,7 @@ Nor do I wish to pass over that what the Discourse says is very alien from the t
 
 **`e per essere distratti gli uomini a varie faccende`.** "Both through men's being distracted to various affairs": the nominal infinitive with its subject (D109).
 
-**`manco intende, manco distingue, e manco cognosce`.** "It understands less, distinguishes less and knows less": the anaphora kept. Both readers doubted the `e` and `cognosce`; read with the 1933 edition (D307).
+**`manco intende, manco distingue, e manco cognosce`.** "It understands less, distinguishes less and knows less": the anaphora kept. The `e` and `cognosce` are unclear in the print; read with the 1933 edition (D307).
 
 **`ogni grandezza punto eminente`.** "Every greatness at all eminent": `punto`, at all; `grandezza`, greatness (glossary).
 
@@ -159,7 +159,7 @@ Nor do I wish to pass over that what the Discourse says is very alien from the t
 
 **`e se gli tolse il governo del regno`.** "And if he took from him the government of the kingdom": Gonzalo had governed Naples as viceroy from 1503; Ferdinand came in 1506 and took him to Spain in 1507. Canestrini's note on the kingdom of Naples, keyed here, is his and is not carried.
 
-**`per le discordie che nella successione del regno potevano nascere da lui e gli eredi del re Filippo`.** "Because of the discords that could arise, in the succession to the kingdom, from him and the heirs of King Philip": Philip I of Castile, the Handsome, who died in 1506, husband of Ferdinand's daughter Joanna; his heirs were Ferdinand's grandsons. The 1933 edition reads `le differenzie ... tra lui e gli eredi`, "the differences ... between him and the heirs"; both readers read Canestrini's words without doubt, and they are kept (D310; FG-CONS-I29-D007).
+**`per le discordie che nella successione del regno potevano nascere da lui e gli eredi del re Filippo`.** "Because of the discords that could arise, in the succession to the kingdom, from him and the heirs of King Philip": Philip I of Castile, the Handsome, who died in 1506, husband of Ferdinand's daughter Joanna; his heirs were Ferdinand's grandsons. The 1933 edition reads `le differenzie ... tra lui e gli eredi`, "the differences ... between him and the heirs"; Canestrini's words are plainly printed, and they are kept (D310; FG-CONS-I29-D007).
 
 **`che al re non ne restava altro che il nome regio`.** "That nothing was left to the king but the royal name": the governor holding the substance of rule, the king only the name.
 
@@ -179,7 +179,7 @@ Nor do I wish to pass over that what the Discourse says is very alien from the t
 
 **`come in Metello, Publio Rutilio`.** "As in Metellus, Publius Rutilius": Quintus Caecilius Metellus Numidicus, who went into exile in 100 BC rather than swear to Saturninus' agrarian law; Publius Rutilius Rufus, condemned for extortion in 92 BC on a charge held to be false.
 
-**`uomini clari e innocenti`.** "Men illustrious and innocent": `claro`, illustrious. Both readers doubted the `e` before `in molti` and before `innocenti`; read with the 1933 edition (D307).
+**`uomini clari e innocenti`.** "Men illustrious and innocent": `claro`, illustrious. The `e` before `in molti` and before `innocenti` is unclear in the print; read with the 1933 edition (D307).
 
 **`E mi maraviglio che il Discorso scusi il caso di Scipione`.** "And I marvel that the Discourse should excuse the case of Scipio": `scusare`, excuse (D173), Machiavelli's grant of `quella scusa` to Rome (Machiavelli .08).
 
@@ -187,7 +187,7 @@ Nor do I wish to pass over that what the Discourse says is very alien from the t
 
 **`Roma si reggeva in modo che non aveva da temere di alcuno cittadino`.** "Rome was governed in such a way that it did not have to fear any citizen": `reggere`, govern (D64); `avere da`, have to (D61, D261).
 
-**`non essendo fondata in su sètte, né ség[u]ito di uomini`.** "Not being founded on sects, nor [on] a following of men": `sètte`, sects, factions of partisans. `spaventoso`, frightening, with `spaventati`, frightened (.06), one root. Both readers read `ségnito`, not a word; emended from the 1933 edition (D309; FG-CONS-I29-D006).
+**`non essendo fondata in su sètte, né ség[u]ito di uomini`.** "Not being founded on sects, nor [on] a following of men": `sètte`, sects, factions of partisans. `spaventoso`, frightening, with `spaventati`, frightened (.06), one root. The print has `ségnito`, not a word; emended from the 1933 edition (D309; FG-CONS-I29-D006).
 
 **`ma in quella autorità che gli dava nella città la virtù ed e' meriti suoi`.** "But on that authority which his *virtù* and his merits gave him in the city": *virtù* left in Italian (D16); `meriti`, merits (D249).
 

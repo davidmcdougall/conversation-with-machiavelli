@@ -11,7 +11,7 @@ paragraph_divisions: editorial  # inherited from the source unit; see SCOPE §3
 rubric_en: "The multitude is wiser and more constant than a prince."
 translated: 2026-11-12
 open_for_david: none  # O39 ruled 2026-11-13 as D401
-model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Discourses I.58
@@ -150,7 +150,7 @@ But the opinion against peoples arises because, of peoples, each one speaks ill 
 
 **`i Popoli sono tanto superiori nel mantenere le cose ordinate, ch'egli aggiungono senza dubbio alla gloria di coloro che l'ordinano`.** "Peoples are so much superior in maintaining the things ordered that they add without doubt to the glory of those who order them": `mantenere`, maintain (glossary); `ordinare`, order (glossary), throughout the period. `egli`, they, the plural form; the 1554 `essi` (NM-DISC-I58-D005).
 
-**`Ed in somma, per epilogare questa materia, dico`.** "And in sum, to epilogize this matter, I say": `epilogare`, epilogize, sum up in an epilogue. `Come hanno durato assai gli Stati dei Principi, hanno durato assai gli Stati delle Repubbliche`: `Come`, as; `assai` with a verb, "much" (D348); `Stato`, state (D265). The second `hanno` is printed with a damaged sort, read `hanne` by one reader; it is read `hanno`, as the 1554 has it (NM-DISC-I58-D001, D392). `pazzo`, mad; `savio`, wise, the rubric's word.
+**`Ed in somma, per epilogare questa materia, dico`.** "And in sum, to epilogize this matter, I say": `epilogare`, epilogize, sum up in an epilogue. `Come hanno durato assai gli Stati dei Principi, hanno durato assai gli Stati delle Repubbliche`: `Come`, as; `assai` with a verb, "much" (D348); `Stato`, state (D265). The second `hanno` is printed with a damaged sort, which could be read `hanne`; it is read `hanno`, as the 1554 has it (NM-DISC-I58-D001, D392). `pazzo`, mad; `savio`, wise, the rubric's word.
 
 **`Se adunque si ragionerà d'un Principe obbligato alle leggi, e d'un Popolo incatenato da quelle`.** "If, then, one will reason of a prince obliged to the laws, and of a people chained by them": `obbligato` here is held by the laws, not indebted to them; D204's "indebted" would make the laws a creditor. The nearest precedent is D229, `essersi quelli Re obbligati ad infinite leggi`, "having bound themselves to infinite laws" (NM I.16), of the same kings of France; "bound" is kept here for Guicciardini's `legati` (Guicciardini .03), which he puts in Machiavelli's mouth. (D401) `incatenato`, chained.
 

@@ -11,7 +11,7 @@ paragraph_divisions: editorial  # inherited from the source unit; see SCOPE §3
 rubric_en: "Whoever wishes to reform an ancient state in a free city, let him retain at least the shadow of the ancient ways."
 translated: 2026-10-17
 open_for_david: none — O28 ruled 2026-10-17 as D278
-model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Discourses I.25
@@ -94,7 +94,7 @@ And this must be observed by all those who wish to cancel an ancient living in a
 
 **`ti debbi ingegnare`.** "You must contrive": the second person enters for the precept, as at NM I.23. `ingegnarsi`, contrive, as NM I.9.
 
-**`ritengano più dell'antico sia possibile`.** "Retain as much of the ancient as is possible": the 1824 prints no `che` before `sia`, and both the 1824 reader and the comparative read it as elliptical; the 1554 edition has `che sia possibile`. Put to David and kept as printed (D270; NM-DISC-I25-D004). The sense is the same either way.
+**`ritengano più dell'antico sia possibile`.** "Retain as much of the ancient as is possible": the 1824 prints no `che` before `sia`, and the clause reads as elliptical; the 1554 edition has `che sia possibile`. Put to David and kept as printed (D270; NM-DISC-I25-D004). The sense is the same either way.
 
 **`i Magistrati`.** "The magistracies": the offices, which vary in number, authority and time (D93).
 

@@ -11,7 +11,7 @@ paragraph_divisions: editorial  # inherited from the source unit; see SCOPE §3
 rubric_en: "If those cities that have had a free beginning, like Rome, have difficulty in finding laws that may maintain them, those that have it immediately servile have almost an impossibility of it."
 translated: 2026-11-02
 open_for_david: none  # O36-O38 ruled 2026-11-02 as D388-D390
-model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Discourses I.49
@@ -72,7 +72,7 @@ It is no marvel, then (seeing how at Rome, ordered by itself and by so many prud
 
 **`Ma tornando al principio di questo discorso, dico che si debbe per la creazione di questo nuovo Magistrato considerare`.** "But, returning to the beginning of this discourse, I say that one must consider, through the creation of this new magistracy": `principio`, beginning, now of the discourse; `discorso`, discourse (glossary); `si debbe`, one must (D274); `considerare`, consider (glossary). `per` is "through", by way of the example.
 
-**`che se quelle Città che hanno avuto il principio libero, e che per sé medesimo si è r[e]tto, come Roma`.** "That if those cities that have had a free beginning, and which by itself has governed itself, like Rome": the 1824 prints `si è rotto`, "has broken", read by both readers without doubt; the 1554 `si è retto`, "has governed itself", which answers Florence `sempre sotto governo d'altri` below. Emended from the 1554 (NM-DISC-I49-D001, D379). The verb and `medesimo` are singular, after the plural `quelle Città`; whether the antecedent is the city or the beginning is left open, and "which by itself has governed itself" keeps the singular. `reggere`, govern, with `governare`, a recorded collapse (D64). The 1554 also reads `il principio loro libero` (NM-DISC-I49-D003).
+**`che se quelle Città che hanno avuto il principio libero, e che per sé medesimo si è r[e]tto, come Roma`.** "That if those cities that have had a free beginning, and which by itself has governed itself, like Rome": the 1824 prints `si è rotto`, "has broken", plainly; the 1554 `si è retto`, "has governed itself", which answers Florence `sempre sotto governo d'altri` below. Emended from the 1554 (NM-DISC-I49-D001, D379). The verb and `medesimo` are singular, after the plural `quelle Città`; whether the antecedent is the city or the beginning is left open, and "which by itself has governed itself" keeps the singular. `reggere`, govern, with `governare`, a recorded collapse (D64). The 1554 also reads `il principio loro libero` (NM-DISC-I49-D003).
 
 **`hanno difficultà grande a trovar leggi buone per mantenerle libere, non è maraviglia che quelle Città, che hanno avuto il principio loro immediate servo, abbiano, non che difficultà, ma impossibilità ad ordinarsi mai in modo che le possano vivere civilmente e quietamente`.** "Have great difficulty in finding good laws to maintain them free, it is no marvel that those cities that have had their beginning immediately servile have, not merely difficulty, but impossibility of ever ordering themselves in such a way that they can live civilly and quietly": the rubric's propositions return, the second raised from `quasi una impossibilità` to `impossibilità`; `non che ... ma`, not merely ... but; `civilmente`, civilly, with `vivere civile` (glossary). `le` is the pronoun, the cities.
 

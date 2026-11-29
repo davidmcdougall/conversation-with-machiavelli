@@ -11,7 +11,7 @@ paragraph_divisions: editorial  # inherited from the source unit; see SCOPE §3
 rubric_en: "Of how much importance it is to take account of religion, and how Italy, for having been wanting in it through the Roman Church, is ruined."
 translated: 2026-09-18
 open_for_david: 0 — O14 ruled 2026-09-28 as D69; O01-O05 settled 2026-09-18 (apparatus/decision-log.md D16-D21)
-model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Discourses I.12
@@ -126,8 +126,7 @@ there.
 this chapter — four times on the same page — and drops the capital at exactly
 this phrase, where Machiavelli says that those nearest the Roman Church have
 least religion. English cannot carry the distinction. Whether the compositor
-meant it or not, the page prints it. (Source v0.2.1; the reading was recovered
-by the dual cold pass and adjudicated on the page image, 2026-09-18.)
+meant it or not, the page prints it. (Source v0.2.1; the reading was checked on the page image, 2026-09-18.)
 
 **.01, `l'oracolo di Delo`.** The governing 1824 witness reads *Delos*; the 1554
 Giglio comparison witness reads *Delfo*, Delphi.

@@ -11,7 +11,7 @@ paragraph_divisions: editorial  # inherited from the source unit; see SCOPE §3
 rubric_en: "Which ways a prince or a republic must use to flee this vice of ingratitude, and which that captain or that citizen [must use] so as not to be oppressed by it."
 translated: 2026-10-20
 open_for_david: none
-model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Discourses I.30
@@ -106,7 +106,7 @@ As to a republic, wishing to flee this vice of the ungrateful [one], the same re
 
 **`che la tenga i medesimi modi che tenne la Repubblica romana, ad esser meno ingrata che le altre`.** "That it hold the same ways that the Roman republic held, so as to be less ungrateful than the others": `la`, it, the republic, as subject. At I.29 Rome was the least ungrateful of all the peoples that ever had empire.
 
-**`Perché adoperandosi t[u]tta la Città, e gli Nobili e gl'Ignobili, nella guerra`.** "For, the whole city, both the nobles and the ignoble, employing itself in the war": the reflexive kept, and the apposition beside its noun; `Nobili`, nobles; `Ignobili`, the ignoble (D118). The 1824 prints `tntta`, an inverted or foul sort on a clean page, which both readers saw; emended from the 1554 `tutta` (D318; NM-DISC-I30-D001).
+**`Perché adoperandosi t[u]tta la Città, e gli Nobili e gl'Ignobili, nella guerra`.** "For, the whole city, both the nobles and the ignoble, employing itself in the war": the reflexive kept, and the apposition beside its noun; `Nobili`, nobles; `Ignobili`, the ignoble (D118). The 1824 prints `tntta`, an inverted or foul sort on a clean page; emended from the 1554 `tutta` (D318; NM-DISC-I30-D001).
 
 **`surgeva sempre in Roma in ogni età uomini virtuosi, e ornati di varie vittorie, che il Popolo non aveva cagione di dubitare di alcuno di loro`.** "There rose always in Rome, in every age, virtuous men, and adorned with various victories, that the people had no cause to doubt any one of them": the singular verb with the plural subject kept as "there rose"; `dubitare di`, doubt, apprehension (D205). The `che` has no `tanti` to answer: the 1554 edition prints `tanti huomini uirtuosi`, "so many virtuous men ... that", which makes the people's ease a result of their number; the 1824 construes loosely and is kept, and the English keeps its looseness (D321; NM-DISC-I30-D004).
 

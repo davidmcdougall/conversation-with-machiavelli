@@ -11,7 +11,7 @@ paragraph_divisions: editorial  # inherited from the source unit; see SCOPE §3
 rubric_en: "A people used to living under a prince, if by some accident it becomes free, maintains liberty with difficulty."
 translated: 2026-10-11
 open_for_david: none — O26 ruled 2026-10-15 as D229
-model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Discourses I.16
@@ -166,7 +166,7 @@ That prince, then, or that republic which does not secure itself in the beginnin
 
 **`conviene che si assicuri`.** "It is fitting that it secure itself": `convenire`, D85. The dislocated subject (`Quello Principe adunque o quella Repubblica ...`) is kept.
 
-**`Sendo pertanto il Popolo romano ancora non corrotto quando ei ricuperò la libertà`.** "The Roman people, on that account, being still not corrupted when it recovered liberty": pass A doubted the first letter of `ei` on p. 80, outside the D199 sample; read `ei` with the 1554 `quando ei recupero` (D203(a), D217; NM-DISC-I16-D010).
+**`Sendo pertanto il Popolo romano ancora non corrotto quando ei ricuperò la libertà`.** "The Roman people, on that account, being still not corrupted when it recovered liberty": the first letter of `ei` on p. 80 is unclear in the print; read `ei` with the 1554 `quando ei recupero` (D217; NM-DISC-I16-D010).
 
 **`morti i figliuoli di Bruto, e spenti i Tarquinj`.** "The sons of Brutus slain and the Tarquins extinguished": `morto` transitive, slain (D262). Guicciardini's reply has the equality of the citizens "not altogether extinguished" (`non si spegne`, Guicciardini .02).
 

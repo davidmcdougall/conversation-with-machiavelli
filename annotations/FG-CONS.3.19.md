@@ -4,7 +4,7 @@ annotated: 2026-11-24
 kinds: argument · history · cross-reference
 format: as annotations/FG-CONS.1.12.md
 cold_review: "2026-11-25, commentary reviewed by a separate reviewer (D507)"
-model: {drafting: "Claude Opus 5.5 (claude-opus-5-5), the session that drafted and committed this file", cold_review: "subagent of that session; model inherited from it, not separately recorded"}  # DEC-011
+model: {drafting: "Claude Opus 5.5 (claude-opus-5-5), the session that drafted and committed this file", cold_review: "subagent of that session; model inherited from it, not separately recorded", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011
 ---
 
 ## FG-CONS.3.19.01
@@ -23,6 +23,6 @@ His first distinction answers Machiavelli's (companions and subjects) with anoth
 
 The reply ends on a conclusion introduced by `però`, therefore: speaking of good and legitimate governments, one can ill presuppose fear without love, because the severity of justice, which brings fear, cannot be that it is not loved by whoever wishes to live well; and conversely the love that arises from humanity, from facility of nature and from inclination to do graces, accompanied by justice, as in a good government is to be presupposed, cannot make that it is not feared. The opposition between the two opinions Machiavelli set out to save is, in good governments, dissolved: justice makes each quality carry the other (the editor's reading). It applies only to good and legitimate governments, and the reply does not say how often such governments are found.
 
-**History.** Canestrini's `per la città loro` and `le genti`, read by both cold readers, stand against the 1933 edition's `per la vita loro` and `le grazie`; the edition keeps Canestrini where his reading construes (D38), and both readings are given in the variant notes. On the 1933's readings the soldiers are conducted to actions dangerous to their lives, and the peoples know that the favours come from another, not from the governor; the argument is close, on the editor's reading, and more plainly put.
+**History.** Canestrini's `per la città loro` and `le genti`, as printed, stand against the 1933 edition's `per la vita loro` and `le grazie`; the edition keeps Canestrini where his reading construes (D38), and both readings are given in the variant notes. On the 1933's readings the soldiers are conducted to actions dangerous to their lives, and the peoples know that the favours come from another, not from the governor; the argument is close, on the editor's reading, and more plainly put.
 
 **Cross-reference.** Machiavelli divides by the relation of the governed to the governor, companions or subjects; Guicciardini by who governs, prince or minister, and by where, army or city [[NM-DISC.3.19.02]]. His army case stands nearest to Machiavelli's Roman captains, who many times made better fruit by love and compliance [[NM-DISC.3.19.03]]; his governor of cities, to the commander of subjects who must turn rather to penalty [[NM-DISC.3.19.04]] (the editor's reading). Machiavelli's last word is an example of humanity that could do more than arms [[NM-DISC.3.19.05]]; Guicciardini's is that the love arising from humanity, accompanied by justice, cannot make that it is not feared.

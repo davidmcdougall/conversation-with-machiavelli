@@ -47,6 +47,7 @@ import html
 import pathlib
 import argparse
 import csv
+import difflib
 import datetime
 import functools
 import io
@@ -72,11 +73,11 @@ WORKS = {
         work_title="Discorsi sopra la prima Deca di Tito Livio",
         work_dates="written c. 1513–19, printed 1531",
         source_citation=(
-            'Established from the Milan edition of 1824 (<span class="sig">WIT-NM-DISC-1824-IA</span>), '
+            'Established from the Milan edition of 1824 (<span class="sig">M</span>), '
             "page-image-backed, which governs. It was chosen because a complete scan is freely "
             "available and legible, not on textual grounds; a future edition may rely on the first "
             "printing, Blado's (Rome, 1531). Collated against the 1554 Giglio printing, Venice "
-            '(<span class="sig">WIT-NM-DISC-1554-IA</span>), which is comparison evidence only.'
+            '(<span class="sig">G</span>), which is comparison evidence only.'
         ),
         edition_year="1824",
     ),
@@ -86,11 +87,11 @@ WORKS = {
         work_dates="dated between late 1529 and the first half of 1530 (Cutinelli-Rendina 2014), printed 1857",
         source_citation=(
             "Established from Canestrini 1857, <i>Opere inedite</i> vol. 1, pp. 1–65 "
-            '(<span class="sig">WIT-FG-CONS-1857-CANESTRINI</span>) — the <i>editio princeps</i>, '
+            '(<span class="sig">C</span>) — the <i>editio princeps</i>, '
             "which governs. Collated against Palmarocchi 1933 "
-            '(<span class="sig">WIT-FG-CONS-1933-PALMAROCCHI</span>): page images and the '
+            '(<span class="sig">P</span>): page images and the '
             "Wikisource transcription consulted as collation evidence, not reproduced "
-            "(RIGHTS_AND_SOURCES.md)."
+            "(see About this edition)."
         ),
         edition_year="1857",
     ),
@@ -397,9 +398,9 @@ def parse_notes(notes_raw):
         m = re.match(r'^\*\*(.+?)\*\*\s*(.*)$', block)
         lemma, text = (m.group(1), m.group(2)) if m else (None, block)
         if lemma and lemma.strip().rstrip(".").lower() == "the rubric":
-            rubric_note = notes_esc(text)
+            rubric_note = link_refs(notes_esc(text))
             continue
-        entries.append((notes_esc(lemma.rstrip(".")) if lemma else None, notes_esc(text), lemma or ""))
+        entries.append((notes_esc(lemma.rstrip(".")) if lemma else None, link_refs(notes_esc(text)), lemma or ""))
     return entries, rubric_note
 
 
@@ -455,7 +456,8 @@ def summary_html(text):
     """The editor's summary: escaped, with markdown *emphasis* as italic
     (Latin where apparatus/latin.md lists it, otherwise Italian)."""
     out = html.escape(text)
-    return re.sub(r'\*([^*]+)\*', lambda m: f'<i lang="{term_lang(m.group(1))}">{m.group(1)}</i>', out)
+    out = re.sub(r'\*([^*]+)\*', lambda m: f'<i lang="{term_lang(m.group(1))}">{m.group(1)}</i>', out)
+    return link_refs(out)
 
 
 def summary_plain(text):
@@ -493,7 +495,7 @@ def parse_annotations(unit_id):
             targets.update(XREF.findall(block))
             m = re.match(r'^\*\*(.+?)\*\*\s*(.*)$', block)
             label, t = (m.group(1).rstrip("."), m.group(2)) if m else ("Note", block)
-            t = notes_esc(t)
+            t = link_refs(notes_esc(t))
             t = XREF.sub(lambda x: f'<a class="xref" href="#{x.group(1)}">{xref_label(x.group(1))}</a>', t)
             notes.append((notes_esc(label), t))
         out[pid] = notes
@@ -508,28 +510,24 @@ def annot_html(notes):
             f'          {body}\n        </details>')
 
 
-def marks_html(m):
-    """Margin links from a paragraph to its notes and variants in the apparatus."""
-    if not m:
-        return ""
-    out = []
-    for key, one, many in (("notes", "note", "notes"), ("variants", "variant", "variants")):
-        ids = m.get(key) or []
-        if ids:
-            out.append(f'<a href="#{ids[0]}">{len(ids)} {one if len(ids) == 1 else many}</a>')
-    return f'<span class="marks">{"".join(out)}</span>' if out else ""
-
-
 def rows_html(it_paras, en_paras, notes_raw, annots=None, marks=None):
+    """The facing paragraphs. Markers sit in the Italian where their lemma ends;
+    on a phone reading the English alone, the same markers close the English
+    paragraph."""
     annots = annots or {}
     marks = marks or {}
     out = []
     for i in para_order(it_paras):
+        ms = marks.get(i) or []
+        en_mk = ""
+        if ms:
+            en_mk = ('<span class="mk-en">' + "".join(
+                re.sub(r' id="[^"]*"', "", h) for _, h in ms) + "</span>")
         out.append(
             f'''      <div class="pair" id="{i}">
-        <div class="gutter"><a class="uid" href="#{i}">{i.split(".", 1)[1]}</a>{marks_html(marks.get(i))}</div>
-        <div class="col it" lang="it">{emphasized(it_paras[i], notes_raw)}</div>
-        <div class="col en" lang="en">{emphasized(en_paras[i], notes_raw)}</div>{annot_html(annots.get(i))}
+        <div class="gutter"><a class="uid" href="#{i}">{i.split(".", 1)[1]}</a></div>
+        <div class="col it" lang="it">{marked(it_paras[i], ms)}</div>
+        <div class="col en" lang="en">{emphasized(en_paras[i], notes_raw)}{en_mk}</div>{annot_html(annots.get(i))}
       </div>''')
     return "\n".join(out)
 
@@ -540,18 +538,32 @@ def backlink(pid):
 
 
 def notes_html(entries, unit_id, it_paras, marks):
-    """Translator's notes, each anchored, linked back to the paragraph its lemma
-    quotes, and counted in that paragraph's margin."""
+    """Translator's notes, numbered, each linked back to a marker where its lemma
+    stands in the Italian. A note whose lemma quotes no paragraph (the heading,
+    say) is listed unmarked."""
     if not entries:
         return "<p>No translator's notes recorded for this pair.</p>"
-    out = []
-    for k, (lemma, text, raw) in enumerate(entries, 1):
-        nid = f"n-{unit_id}-{k}"
+    order = {p: n for n, p in enumerate(para_order(it_paras))}
+    keyed, last = [], (-1, -1)
+    for lemma, text, raw in entries:
         pid = locate_lemma(raw, it_paras) if raw else None
         if pid:
-            marks.setdefault(pid, {}).setdefault("notes", []).append(nid)
+            pos = find_end(re.sub(r'[*`]', '', raw), it_paras[pid])
+            last = (order[pid], len(it_paras[pid]) if pos is None else pos)
+        keyed.append((last, lemma, text, raw, pid))   # an unplaced note stays after its predecessor
+    keyed.sort(key=lambda x: x[0])
+    out = []
+    for k, (_, lemma, text, raw, pid) in enumerate(keyed, 1):
+        nid = f"n-{unit_id}-{k}"
+        if pid:
+            marks.setdefault(pid, []).append(
+                (re.sub(r'[*`]', '', raw), f'<sup class="mk mk-n"><a id="m-{nid}" href="#{nid}" '
+                                          f'title="Note {k}">{k}</a></sup>'))
+            num = f'<a class="mk" href="#m-{nid}">{k}</a> '
+        else:
+            num = f'<span class="mk">{k}</span> '
         lem = f'<span class="lem">{lemma}.</span> ' if lemma else ""
-        out.append(f'<p id="{nid}">{backlink(pid)}{lem}{text}</p>')
+        out.append(f'<p id="{nid}">{num}{backlink(pid)}{lem}{text}</p>')
     return "\n".join(out)
 
 
@@ -594,7 +606,8 @@ def witness_pages(work_id, unit_id):
 
 
 def source_html(work_id, unit_id, corpus_meta):
-    lines = [f"<p>{WORKS[work_id]['source_citation']}</p>"]
+    lines = [f'<p data-witness="{corpus_meta.get("governing_witness", GOVERNING_WIT[work_id])}">'
+             f"{WORKS[work_id]['source_citation']}</p>"]
     wp = witness_pages(work_id, unit_id)
     if wp:
         ident, n, pages, vol = wp
@@ -607,55 +620,359 @@ def source_html(work_id, unit_id, corpus_meta):
             "<p>Paragraph divisions are editorial. The witness prints the chapter "
             "as one unbroken block.</p>"
         )
-    prov = load_yaml(f"sources/provenance/{work_id}/{unit_id}-establishment.yml")
-    for c in (prov or {}).get("corrections", []) or []:
-        lines.append(
-            f'<p><span class="lem">{notes_esc(str(c.get("was", "")))}</span> → '
-            f'<span class="lem">{notes_esc(str(c.get("now", "")))}</span> '
-            f'({notes_esc(str(c.get("locator", "")))}). '
-            f'{notes_esc(str(c.get("evidence", "")).strip())}</p>'
-        )
     return "\n".join(lines)
 
 
-def variants_html(work_id, unit_id, it_paras, marks):
-    data = load_yaml(f"sources/comparisons/{work_id}/{unit_id}-witness-disagreements.yml")
-    if not data:
-        return "<p>No collation record for this pair yet.</p>"
-    out, saw_systematic = [], False
-    for r in data.get("records", []) or []:
-        if str(r.get("class", "")).startswith("systematic"):
-            saw_systematic = True
+# ---------------------------------------------------------------------------
+# Reader apparatus (review pass 3). Variants as a conventional apparatus
+# (lemma ] reading siglum, one entry per locus), note markers in the reading
+# text, and the edition's process kept off the page: passes, the collator,
+# witness and record identifiers stay in sources/; D- and O-numbers are
+# links into the published decision log (site/decisions.html).
+# ---------------------------------------------------------------------------
+
+# Sigla, proposed in review pass 3. Change them here and nowhere else.
+SIGLA = {"witness_1824": "M", "witness_1554": "G", "witness_1857": "C", "witness_1933": "P"}
+SIGLA_TABLE = {
+    "NM-DISC": [("M", "Milan 1824, which governs"), ("G", "Venice, Giglio, 1554")],
+    "FG-CONS": [("C", "Canestrini 1857, which governs"),
+                ("P", "Palmarocchi 1933, edited from the autograph")],
+}
+GOVERNING_KEY = {"NM-DISC": "witness_1824", "FG-CONS": "witness_1857"}
+WITNESS_SIGLUM = {"WIT-NM-DISC-1824-IA": "M", "WIT-NM-DISC-1554-IA": "G",
+                  "WIT-FG-CONS-1857-CANESTRINI": "C", "WIT-FG-CONS-1933-PALMAROCCHI": "P"}
+# Rules of procedure (how a page was read), not rulings on a reading: not cited
+# in an apparatus entry.
+PROCEDURAL = {"D199", "D203", "D230", "D302", "D426"}
+REPO_URL = "https://github.com/davidmcdougall/conversation-with-machiavelli"
+DLOG = "../decisions.html"
+
+REC_ID = re.compile(r'\b(?:FG-CONS|NM-DISC)-[IVX]+(?:\d+|proem)-[A-Z]\d{3}\b')
+DREF = re.compile(r'\b([DO])(\d{1,3})\b')
+
+_FOLD = str.maketrans("àáâäèéêëìíîïòóôöùúûüÀÁÂÈÉÊÌÍÎÒÓÔÙÚÛſßvjVJ",
+                      "aaaaeeeeiiiioooouuuuAAAEEEIIIOOOUUUssuiUI")
+
+
+def fold(s):
+    """Lower-case, accents, long s, u/v and i/j folded; length-preserving."""
+    return s.translate(_FOLD).lower()
+
+
+@functools.lru_cache(maxsize=None)
+def dlog_ids():
+    """Every D- and O-number with a row in apparatus/decision-log.md."""
+    text = (ROOT / "apparatus/decision-log.md").read_text(encoding="utf-8")
+    return frozenset(re.findall(r'^\|\s*([DO]\d+)\s*\|', text, re.M))
+
+
+@functools.lru_cache(maxsize=None)
+def dec_files():
+    return {p.name[:7]: p.name for p in (ROOT / "decisions").glob("DEC-*.md")}
+
+
+@functools.lru_cache(maxsize=None)
+def nota_autograph():
+    """Record id -> the autograph's reading, where Palmarocchi's Nota names a
+    Canestrini reading as an error against the autograph (review pass 2).
+    Entries the basis file marks as an anomaly are left out."""
+    d = load_yaml("sources/comparisons/FG-CONS/WIT-FG-CONS-1933-basis.yml") or {}
+    return {e["record"]: str(e.get("autograph", ""))
+            for e in d.get("canestrini_errors_named_by_1933") or []
+            if e.get("record") and not e.get("anomaly")}
+
+
+def strip_record_ids(s):
+    """Drop collation-record identifiers from reader prose, tidying the brackets
+    they sat in: "(FG-CONS-I16-D002; D216)" -> "(D216)"."""
+    s = REC_ID.sub("\x04", s)
+    s = re.sub(r'\x04\s*[;,]\s*', '', s)
+    s = re.sub(r'\s*[;,]\s*\x04', '', s)
+    s = re.sub(r'\s*\(\x04\)', '', s)
+    return s.replace("\x04", "")
+
+
+def link_refs(s, dlog=DLOG):
+    """D- and O-numbers become links to their rows in the decision log; DEC-
+    records link to their files in the repository; a mention of the log's
+    file becomes a link to the published log. Applied to escaped HTML."""
+    s = strip_record_ids(s)
+    s = s.replace("apparatus/decision-log.md", f'<a href="{dlog}">the decision log</a>')
+    s = re.sub(r'\bDEC-(\d{3})\b', lambda m: (
+        f'<a class="dref" href="{REPO_URL}/blob/HEAD/decisions/{dec_files()[m.group(0)]}">{m.group(0)}</a>'
+        if m.group(0) in dec_files() else m.group(0)), s)
+    ids = dlog_ids()
+    return DREF.sub(lambda m: (
+        f'<a class="dref" href="{dlog}#{m.group(1)}{int(m.group(2)):02d}">{m.group(0)}</a>'
+        if f"{m.group(1)}{int(m.group(2)):02d}" in ids else m.group(0)), s)
+
+
+def find_end(needle, raw):
+    """Where `needle` (a lemma, in any of the witnesses' spellings) ends in the
+    paragraph's markdown `raw`, or None. Tries the whole lemma, then each
+    "..."-separated piece, longest first, then its first and last four words."""
+    f = fold(raw)
+    pieces = [p for p in re.split(r'\.\.\.|…', re.sub(r'\(\.\d+\)', '', needle)) if p.strip()]
+    tries = []
+    for p in sorted(pieces, key=len, reverse=True):
+        w = re.findall(r"[^\W\d_]+", fold(p))
+        if w:
+            tries += [w, w[:4], w[-4:]]
+    # a word-list lemma ("mancando, manchino"): any one of its words, if it
+    # occurs once in the paragraph
+    tries += [[x] for x in sorted({x for p in pieces for x in re.findall(r"[^\W\d_]{4,}", fold(p))},
+                                  key=len, reverse=True)]
+    for w in tries:
+        pat = r'(?<![^\W\d_])' + r'[\W\d_]+'.join(map(re.escape, w)) + r'(?![^\W\d_])'
+        hits = list(re.finditer(pat, f))
+        if len(hits) == 1 or (hits and w == tries[0]):
+            end = hits[0].end()
+            while end < len(raw) and raw[end] in "]*" and (
+                    raw[end] == "]" or raw[:end].count("*") % 2 == 1):
+                end += 1
+            return end
+    return None
+
+
+def marked(raw, marks):
+    """Paragraph markdown with each marker inserted where its lemma ends (at the
+    paragraph's end where the lemma cannot be found), rendered to HTML."""
+    spots = []
+    for k, (needle, mk) in enumerate(marks):
+        pos = find_end(needle, raw) if needle else None
+        spots.append((len(raw) if pos is None else pos, k))
+    out = raw
+    for pos, k in sorted(spots, reverse=True):
+        out = out[:pos] + f"\x02{k}\x03" + out[pos:]
+    rendered = emphasized(out, "")
+    return re.sub(r'\x02(\d+)\x03', lambda m: marks[int(m.group(1))][1], rendered)
+
+
+def mk_letter(n):
+    """a, b, ... z, aa, ab ... for the nth variant of a unit (1-based)."""
+    s = ""
+    while n:
+        n, r = divmod(n - 1, 26)
+        s = chr(97 + r) + s
+    return s
+
+
+def _clean_reading(s):
+    """A witness reading as a reader sees it: no paragraph hints, no notes on
+    who read what; a letter the print leaves doubtful shown as alternatives."""
+    s = str(s)
+    s = re.sub(r'\s*\(\.\d+(?:[-–]\d+)?\)', '', s)
+    s = re.sub(r'\b(?:doubtful|doubted) (?:to|by) both readers\b', 'unclear in the print', s)
+    s = re.sub(r'\s*\((?=[^()]*(?:\breaders?\b|\bpass\b|doubt|\bsample\b|\bcrops?\b|collator|\b[AB]\b))[^()]*\)', '', s)
+    s = re.sub(r'⟨([^|⟩]+)\|([^⟩]+)⟩', lambda m: f"{m.group(1)} (or {m.group(2).replace('|', ', ')})", s)
+    s = re.sub(r'\[([^\]/\s]+)\s*/\s*([^\]]+)\]', r'\1 (or \2)', s)
+    return s.replace("`", "").strip()
+
+
+def _tok(s):
+    """Tokens with comparison keys; a token of punctuation alone travels with
+    the word before it, as the 1554 and 1857 compositors spaced it."""
+    toks = []
+    for t in re.findall(r"\(or [^)]*\)|\S+", s):
+        if toks and (re.fullmatch(r"[^\w\[\]]+", t) or t.startswith("(or ")):
+            toks[-1] = toks[-1] + " " + t
+        else:
+            toks.append(t)
+    return [(t, re.sub(r"[\s\[\]]", "", fold(t)).replace("&", "e")) for t in toks]
+
+
+def trim(lemma, readings, anchor=None):
+    """The smallest stretch in which the lemma and the readings differ, found by
+    aligning words (spelling folded). Where the lemma is the edition's own text,
+    the governing witness's reading (`anchor`, its index) fixes the stretch, so
+    that a second difference elsewhere in a comparison reading does not widen it.
+    A reading that only adds or omits keeps one word of context."""
+    L = _tok(lemma)
+    R = [_tok(r) for r in readings]
+    if not L or not all(R):
+        return lemma, readings
+    if anchor is not None and len(R) > 1 and len(L) < min(len(x) for x in R):
+        # The edition's own reading is given for the word alone, the witnesses
+        # with their context: find the stretch in which the witnesses differ
+        # from each other, and keep the lemma as given.
+        base = " ".join(t for t, _ in R[anchor])
+        others = [r for n, r in enumerate(readings) if n != anchor]
+        b_txt, o_txts = trim(base, others)
+        o_iter = iter(o_txts)
+        return lemma, [b_txt if n == anchor else next(o_iter) for n in range(len(readings))]
+    lk = [k for _, k in L]
+    ops = [difflib.SequenceMatcher(None, lk, [k for _, k in x], autojunk=False).get_opcodes() for x in R]
+    use = [anchor] if anchor is not None else range(len(R))
+    spans = [(i1, i2) for n in use for t, i1, i2, _, _ in ops[n] if t != "equal"]
+    if not spans and anchor is not None:
+        spans = [(i1, i2) for o in ops for t, i1, i2, _, _ in o if t != "equal"]
+    if not spans:
+        return lemma, readings          # differ in spelling only: keep the whole
+    a, b = min(x for x, _ in spans), max(y for _, y in spans)
+    if a == b:
+        a, b = (a - 1, b) if a else (a, b + 1)
+    out = []
+    for x, o in zip(R, ops):
+        js = []
+        for t, i1, i2, j1, j2 in o:
+            if t == "equal":
+                lo, hi = max(i1, a), min(i2, b)
+                if lo < hi:
+                    js += [j1 + lo - i1, j1 + hi - i1]
+            elif max(i1, a) < min(i2, b) or (i1 == i2 and a <= i1 <= b):
+                js += [j1, j2]
+        out.append(" ".join(t for t, _ in x[min(js):max(js)]) if js else "")
+    return " ".join(t for t, _ in L[a:b]), out
+
+
+def rec_pid(loc, unit_id, it_paras):
+    loc = str(loc or "")
+    m = re.match(re.escape(unit_id) + r'\.(\w+)', loc)
+    if m and f"{unit_id}.{m.group(1)}" in it_paras:
+        return f"{unit_id}.{m.group(1)}"
+    m = re.match(r'paragraph \.?(\d+)', loc)
+    if m and f"{unit_id}.{int(m.group(1)):02d}" in it_paras:
+        return f"{unit_id}.{int(m.group(1)):02d}"
+    return None
+
+
+def refs_of(*texts):
+    seen = []
+    for t in texts:
+        for kind, num in DREF.findall(str(t or "")):
+            ref = f"{kind}{int(num):02d}"
+            if ref not in seen and ref not in PROCEDURAL:
+                seen.append(ref)
+    return seen
+
+
+def app_entries(work_id, unit_id, it_paras, cited):
+    """One entry per locus, from the collation records and the establishment
+    record's corrections. A record marked `publish_as_variant_note: false` is
+    left off unless it carries a ruling cited nowhere else on the page (D230)."""
+    gov = GOVERNING_KEY[work_id]
+    entries, rules = [], []
+    data = load_yaml(f"sources/comparisons/{work_id}/{unit_id}-witness-disagreements.yml") or {}
+    systematic = False
+    for r in data.get("records") or []:
+        cls = str(r.get("class", ""))
+        if cls.startswith("systematic"):
+            systematic = True
+            continue
+        refs = refs_of(r.get("rationale"), r.get("established"))
+        if r.get("publish_as_variant_note") is False:
+            if work_id == "FG-CONS":
+                rules += [d for d in refs if d not in cited and d not in rules]
             continue
         est = r.get("established")
+        wkeys = [k for k in r if k.startswith("witness_")]
+        provisional = ""
         if est in r:
-            # `established` names the witness whose reading stands
-            parts = [f'<span class="lem">{notes_esc(str(r[est]))}</span> — '
-                     f'{notes_esc(str(est).replace("witness_", ""))}.']
+            lem, lem_sig = r[est], (None if est == gov else SIGLA.get(est))
+            rd = [(r[k], SIGLA.get(k, k)) for k in wkeys if k != est]
         else:
-            # `established` is the edition's own text (an emendation or a ruled reading)
-            parts = [f'<span class="lem">{notes_esc(str(est or ""))}</span>.']
-        for k in r:
-            if k.startswith("witness_") and k != est:
-                parts.append(
-                    f'The {notes_esc(k.replace("witness_", ""))} witness reads '
-                    f'<i lang="it">{notes_esc(str(r[k]))}</i>.'
-                )
-        if r.get("rationale"):
-            parts.append(notes_esc(str(r["rationale"]).strip()))
-        # A heading record is located at the unit, not at its first paragraph.
-        pid = r.get("locator") if r.get("locator") in it_paras and r.get("class") != "heading" else None
-        vid = "v-" + str(r.get("id") or f"{unit_id}-{len(out) + 1}")
-        if pid:
-            marks.setdefault(pid, {}).setdefault("variants", []).append(vid)
-        out.append(f'<p id="{vid}">{backlink(pid)}' + " ".join(parts) + "</p>")
-    if saw_systematic:
-        out.append(
-            "<p>Orthography, capitalization, word division and punctuation follow "
-            "the governing witness throughout; no reading is hybridized between "
-            "witnesses.</p>"
-        )
-    return "\n".join(out) if out else "<p>No variants recorded for this pair.</p>"
+            lem, lem_sig = str(est or ""), None
+            m = re.search(r'\s*\(provisional, (O\d+)\)', lem)
+            if m:
+                lem, provisional = lem.replace(m.group(0), ""), " (provisional)"
+            rd = [(r[k], SIGLA.get(k, k)) for k in wkeys]
+        heading = cls in ("heading", "rubric") or str(r.get("locator")) in ("heading", "rubric")
+        base_pid = None if heading else rec_pid(r.get("locator"), unit_id, it_paras)
+        split = lambda x: re.split(r'\s*(?:\.\.\.|…)\s*', str(x))
+        segs = [split(lem)] + [split(x) for x, _ in rd]
+        if len({len(x) for x in segs}) != 1:
+            segs = [[str(lem)]] + [[str(x)] for x, _ in rd]
+        nota = nota_autograph().get(r.get("id"))
+        for i in range(len(segs[0])):
+            hint = re.search(r'\(\.(\d+)\)', segs[0][i])
+            pid = (f"{unit_id}.{hint.group(1)}" if hint and f"{unit_id}.{hint.group(1)}" in it_paras
+                   else base_pid)
+            anchor = next((n for n, (_, sg) in enumerate(rd) if sg == SIGLA[gov]), None) if est not in r else None
+            l_txt, r_txts = trim(_clean_reading(segs[0][i]), [_clean_reading(x[i]) for x in segs[1:]], anchor)
+            readings, agree = [], []
+            for (txt, (_, sig)) in zip(r_txts, rd):
+                if txt.strip() and [k for _, k in _tok(txt)] == [k for _, k in _tok(l_txt)]:
+                    agree.append(sig)
+                    continue
+                note = ""
+                if nota and sig == "P" and (len(segs[0]) == 1 or fold(nota) in fold(txt)):
+                    note = " (autograph, per its Nota)"
+                readings.append((txt, sig, note))
+            seg_sig = lem_sig
+            if agree and len(agree) < len(rd):
+                seg_sig = " ".join(([lem_sig] if lem_sig else []) + agree)
+            elif agree:
+                readings = [(t, s_, "") for t, s_ in zip(r_txts, [sg for _, sg in rd])]
+            label = ("rubric" if cls == "rubric" else "heading") if heading else str(r.get("locator", ""))
+            entries.append(dict(pid=pid, label=label,
+                                lemma=l_txt + provisional, lemma_sig=seg_sig, readings=readings,
+                                refs=refs, needle=_clean_reading(segs[0][i])))
+    prov = load_yaml(f"sources/provenance/{work_id}/{unit_id}-establishment.yml") or {}
+    for c in prov.get("corrections") or []:
+        ev = str(c.get("evidence", ""))
+        sig = "P" if "1933" in ev else "G" if "1554" in ev else None
+        loc = str(c.get("locator", ""))
+        heading = loc in ("heading", "rubric")
+        l_txt, (r_txt,) = trim(_clean_reading(c.get("now", "")), [_clean_reading(c.get("was", ""))])
+        entries.append(dict(pid=None if heading else rec_pid(loc, unit_id, it_paras),
+                            label=loc, lemma=l_txt, lemma_sig=sig,
+                            readings=[(r_txt, SIGLA[gov], "")], refs=refs_of(ev),
+                            needle=_clean_reading(c.get("now", ""))))
+    # one entry per locus: a correction also kept as a collation record is shown once
+    seen, out = set(), []
+    n_records = len(entries) - len(prov.get("corrections") or [])
+    for n, e in enumerate(entries):
+        k = (e["pid"], re.sub(r"\W", "", fold(e["lemma"])))
+        dup = k in seen or (n >= n_records and any(
+            p == e["pid"] and k[1] and k[1] in lem for p, lem in seen))
+        if not dup:
+            seen.add(k)
+            out.append(e)
+    order = {pid: n for n, pid in enumerate(para_order(it_paras))}
+    def key(e):
+        if e["pid"] is None:
+            return (-1, 0)
+        pos = find_end(e["needle"], it_paras[e["pid"]])
+        return (order[e["pid"]], pos if pos is not None else 10 ** 6)
+    out.sort(key=key)
+    return out, systematic, rules
+
+
+def variants_html(work_id, unit_id, it_paras, marks, cited):
+    entries, systematic, rules = app_entries(work_id, unit_id, it_paras, cited)
+    out = [sigla_html(work_id)]
+    for n, e in enumerate(entries, 1):
+        letter = mk_letter(n)
+        vid = f"v-{unit_id}-{letter}"
+        if e["pid"]:
+            marks.setdefault(e["pid"], []).append(
+                (e["needle"], f'<sup class="mk mk-v"><a id="m-{vid}" href="#{vid}" '
+                              f'title="Variant {letter}">{letter}</a></sup>'))
+            head = f'<a class="mk" href="#m-{vid}">{letter}</a> {backlink(e["pid"])}'
+        else:
+            head = f'<span class="mk">{letter}</span> <span class="loc">{e["label"]}</span> '
+        lem_sig = f' <span class="sig">{e["lemma_sig"]}</span>' if e["lemma_sig"] else ""
+        rds = "; ".join((f'<span lang="it">{notes_esc(t)}</span>' if t.strip() else "<i>om.</i>")
+                        + f' <span class="sig">{s}</span>{note}' for t, s, note in e["readings"])
+        refs = (" (" + ", ".join(link_refs(d) for d in e["refs"]) + ")") if e["refs"] else ""
+        out.append(f'<p id="{vid}">{head}<span class="lem" lang="it">{notes_esc(e["lemma"])}</span>'
+                   f'{lem_sig}&#8202;]&#8202; {rds}{refs}</p>')
+    if systematic:
+        out.append("<p>Orthography, capitalization, word division and punctuation follow "
+                   "the governing witness throughout; no reading is hybridized between "
+                   "witnesses.</p>")
+    if rules:
+        out.append("<p>Where the 1857 print leaves a point or a letter in doubt and no entry above "
+                   "says otherwise, the reading follows P ("
+                   + ", ".join(link_refs(d) for d in rules) + ").</p>")
+    if len(out) == 1:
+        out.append("<p>No variants recorded.</p>")
+    return "\n".join(out)
+
+
+def sigla_html(work_id):
+    return ('<p class="sigla">' + " · ".join(
+        f'<span class="sig">{s}</span> {d}' for s, d in SIGLA_TABLE[work_id]) + "</p>")
 
 
 def open_items_note(nm_meta, fg_meta):
@@ -831,9 +1148,28 @@ h2 { font-family: var(--serif); font-weight: 500; font-size: 25px; margin: 0; le
 .annot .xref { color: inherit; text-decoration: underline; text-decoration-color: var(--rule);
   text-underline-offset: 2px; white-space: nowrap; }
 .gutter { padding-top: 4px; }
-.marks { display: block; margin-top: 10px; font-family: var(--sans); font-size: 11px; line-height: 1.45; }
-.marks a { display: block; color: var(--ink-faint); text-decoration: none; white-space: nowrap; }
-.marks a:hover, .marks a:focus { color: var(--ink); text-decoration: underline; }
+sup.mk { font-family: var(--sans); font-size: 10.5px; line-height: 0; vertical-align: super;
+  margin-left: 1px; font-style: normal; }
+sup.mk a { color: var(--nm); text-decoration: none; padding: 0 1px; }
+.fg sup.mk a { color: var(--fg); }
+sup.mk-v a { font-style: italic; }
+sup.mk a:hover, sup.mk a:focus { text-decoration: underline; }
+.mk-en { display: none; }
+.apparatus .mk { font-family: var(--sans); font-size: 11.5px; font-weight: 600; color: var(--ink);
+  text-decoration: none; margin-right: .3em; }
+.app-variants .mk { font-style: italic; }
+.apparatus .sigla { column-span: all; margin-bottom: 14px; }
+a.dref { color: inherit; text-decoration: underline; text-decoration-color: var(--rule);
+  text-underline-offset: 2px; white-space: nowrap; }
+.dlog table { border-collapse: collapse; width: 100%; font-family: var(--sans); font-size: 13px;
+  line-height: 1.5; margin: 0 0 24px; }
+.dlog th, .dlog td { text-align: left; vertical-align: top; padding: 7px 10px 7px 0;
+  border-bottom: 1px solid var(--rule-faint); }
+.dlog td:first-child { font-family: var(--mono); font-size: 12px; white-space: nowrap; }
+.dlog tr:target { background: var(--paper-sunk); }
+.dlog code { font-family: var(--serif); font-size: 14.5px; font-style: italic; }
+.dlog h2 { margin: 36px 0 12px; }
+.dlog p { max-width: 72ch; }
 .uid {
   font-family: var(--mono); font-size: 10.5px; color: var(--ink-faint);
   text-decoration: none; letter-spacing: -0.02em;
@@ -942,7 +1278,7 @@ a { color: inherit; }
   html[data-lang="en"] .col.it, html[data-lang="it"] .col.en { display: none; }
   html[data-lang="en"] .col.en::before, html[data-lang="it"] .col.it::before { display: none; }
   html[data-lang="it"] .col.it { margin-bottom: 0; padding-bottom: 0; border-bottom: 0; }
-  .pair { scroll-margin-top: 56px; }
+  .pair, sup.mk { scroll-margin-top: 56px; }
   .apparatus p { scroll-margin-top: 56px; }
 }
 @media (max-width: 760px) {
@@ -950,7 +1286,8 @@ a { color: inherit; }
   .colheads { display: none; }
   .pair { grid-template-columns: 1fr; gap: 0; padding-block: 20px; }
   .gutter { padding-top: 0; margin-bottom: 8px; display: flex; gap: 14px; align-items: baseline; }
-  .marks { display: inline-flex; gap: 12px; margin-top: 0; }
+  html[data-lang="en"] .mk-en { display: inline; }
+  html[data-lang="en"] .mk-en sup.mk { margin-left: 3px; }
   .annot { grid-column: 1; }
   .col.it { margin-bottom: 14px; padding-bottom: 14px; border-bottom: 1px dotted var(--rule); }
   .col.it::before, .col.en::before {
@@ -982,9 +1319,11 @@ ABOUT = '''    <h2>What this is</h2>
           Guicciardini's replies are given from their first printing, Canestrini's of 1857.</p>
         <p>The <i>Considerazioni</i> are unrevised working notes, and they are unfinished. Guicciardini wrote
           thirty-nine replies. His autograph manuscript sets out twenty more chapter numbers, each followed
-          by blank pages he never filled (as reported in Roberto Palmarocchi's edition, Bari: Laterza, 1933,
-          pp. 339–340).</p>
-        <p>Edited by David McDougall. AI-assisted English translation edited by David McDougall.</p>
+          by blank pages he never filled: Book I, 17, 18, 35 and 36; Book II, 2, 4, 16, 17, 18, 21 and 32;
+          Book III, 6, 13, 21, 22, 27, 34, 36, 37 and 38 (as reported in Roberto Palmarocchi's edition, Bari:
+          Laterza, 1933, pp. 339–340).</p>
+        <p>Edited by David McDougall. AI-assisted English translation edited by David McDougall. The
+          commentary, the editor's summaries and the notes were drafted by AI and edited by David McDougall.</p>
     <h2>On the title</h2>
         <p>The <i>Considerazioni</i> are dated between late 1529 and the first half of 1530 by Emanuele Cutinelli-Rendina (“Guicciardini, Francesco”,
           <i>Enciclopedia machiavelliana</i>, Rome: Istituto della Enciclopedia Italiana, 2014). The edition
@@ -1007,6 +1346,32 @@ ABOUT = '''    <h2>What this is</h2>
           the drafting work; judgement calls are ruled by the editor and logged. The workflow, and what is and is
           not recorded about the models used, is in <span class="sig">TRANSLATION_METHOD.md</span> in the
           repository.</p>
+        <p>The commentary under each paragraph, the editor's summary at the head of each pair, and the
+          translator's and textual notes were drafted by AI (Anthropic's Claude models) and edited by David
+          McDougall. They are not the work of a human scholar writing alone, and they should be read and cited
+          as AI-drafted.</p>
+    <h2 id="apparatus">Reading the apparatus</h2>
+        <p>The number in the margin of each paragraph, such as 1.4.02, is its address: book, chapter,
+          paragraph. Paragraph divisions are often the edition's own; the source note at the foot of each pair
+          says where.</p>
+        <p>Under each paragraph is a short commentary, in three kinds: Argument, which says what the paragraph
+          claims; History, which identifies the people and events; and Cross-reference, which links the chapter
+          and the reply at the point where one meets the other. A link marked “Guicciardini .02” goes to the
+          paragraph of the reply that answers this one; “Machiavelli .02” goes back. At the foot of the page
+          are the notes, numbered, and the variants, lettered.</p>
+        <p>Variants are given in the conventional form: the edition's reading, a closing bracket, then each
+          other reading with the letter of the printing that has it. <i>om.</i> means the printing leaves the
+          words out; square brackets mark a letter or word the editor supplies. A letter after the edition's
+          reading names a printing that agrees with it.</p>
+        <p><span class="sig">M</span> <i>Discorsi</i>, Milan 1824, which governs ·
+          <span class="sig">G</span> <i>Discorsi</i>, Venice: Giglio, 1554 ·
+          <span class="sig">C</span> <i>Considerazioni</i>, ed. Canestrini, <i>Opere inedite</i> vol. 1, 1857,
+          which governs · <span class="sig">P</span> <i>Considerazioni</i>, ed. Palmarocchi, Bari: Laterza,
+          1933, edited from the single autograph.</p>
+        <p>Where Palmarocchi's Nota (pp. 339–342) names a reading of Canestrini's as an error against the
+          autograph, the entry marks his reading “autograph, per its Nota”. Numbers and letters in the Italian
+          lead to the notes and variants. A ruling's number, such as D38, opens its row in the
+          <a href="decisions.html">decision log</a>.</p>
         <p>Existing English translations of the <i>Considerazioni</i> — Grayson (1965), Atkinson &amp; Sices
           (2002) — are never used as translation inputs.</p>
     <h2 id="data">The text as data</h2>
@@ -1063,7 +1428,7 @@ def pair_jsonld(url, title, nm_id, fg_id):
             {**part(".col.en", "en", CCBY_URL, f"English translation of {nm_id} and {fg_id}"),
              "creditText": "AI-assisted English translation edited by David McDougall"},
             {**part(".apparatus, .annot, .standfirst", "en", CCBY_URL, "Notes and editorial apparatus"),
-             "creditText": "David McDougall"},
+             "creditText": "AI-drafted commentary and notes edited by David McDougall"},
         ],
     }
     return ('<script type="application/ld+json">'
@@ -1074,7 +1439,7 @@ COLOPHON = '''  <footer class="colophon">
 {state}
 '''
 COLOPHON += LICENCE_LINE + '''
-    <p class="links"><a href="{about}">About this edition</a><a href="{about}#licence">Licence</a><a href="{about}#method">Method</a><a href="https://github.com/davidmcdougall/conversation-with-machiavelli">Source and data on GitHub</a></p>
+    <p class="links"><a href="{about}">About this edition</a><a href="{about}#licence">Licence</a><a href="{about}#method">Method</a><a href="{dlog}">Decision log</a><a href="https://github.com/davidmcdougall/conversation-with-machiavelli">Source and data on GitHub</a></p>
   </footer>'''
 
 
@@ -1143,7 +1508,7 @@ def build_shared(published):
         wrap(content, "Page not found.", "404.html", "Page not found — " + SITE_NAME, root=base),
         encoding="utf-8")
 
-    entries = [(SITE_URL, None), (SITE_URL + "about.html", None)]
+    entries = [(SITE_URL, None), (SITE_URL + "about.html", None), (SITE_URL + "decisions.html", None)]
     revised = []
     for row in published:
         _, rev = pair_dates(row["pair"])
@@ -1248,12 +1613,16 @@ def build_pair(pair, published):
     nm_entries, _ = parse_notes(nm_notes_raw)
     fg_entries, fg_rubric_note = parse_notes(fg_notes_raw)
 
-    # Apparatus first: it decides which notes and variants each paragraph's margin points to.
+    # Notes first, then variants, so that a paragraph's markers number in that order.
     nm_marks, fg_marks = {}, {}
-    nm_variants = variants_html("NM-DISC", nm_id, nm_it, nm_marks)
+    def cited(uid):
+        t = "".join((ROOT / d / f"{uid}.md").read_text(encoding="utf-8")
+                    for d in ("translations", "annotations") if (ROOT / d / f"{uid}.md").exists())
+        return set(refs_of(t))
     nm_notes = notes_html(nm_entries, nm_id, nm_it, nm_marks)
-    fg_variants = variants_html("FG-CONS", fg_id, fg_it, fg_marks)
+    nm_variants = variants_html("NM-DISC", nm_id, nm_it, nm_marks, cited(nm_id))
     fg_notes = notes_html(fg_entries, fg_id, fg_it, fg_marks)
+    fg_variants = variants_html("FG-CONS", fg_id, fg_it, fg_marks, cited(fg_id))
 
     rows = pairing_map()
     row = next((r for r in rows if r["nm"] == nm_id), None)
@@ -1354,7 +1723,7 @@ def build_pair(pair, published):
 
 {pairnav_html(published, pair).replace('class="pairnav"', 'class="pairnav pairnav-foot"')}
 
-{COLOPHON.format(about="../about.html", state=f"""
+{COLOPHON.format(about="../about.html", dlog="../decisions.html", state=f"""
     <div class="state">
       <p><strong>Version {edition_version()} · {len(published)} of {len(rows)} pairs published.</strong>
         {dates_line(pair)} This edition is versioned, not frozen. {open_items_note(nm_en_m, fg_en_m)}</p>
@@ -1403,7 +1772,6 @@ def build_index(published):
         <div class="n">{r['n']:02d}</div>
         <div><a href="pairs/{pub['pair']}.html">{html.escape(title)}</a>
           <div class="ids">{reader_ref(r['nm'])} · {reader_ref(r['fg'])}</div></div>
-        <div class="dated">{long_date(rev_d)}</div>
       </div>''')
         else:
             toc.append(
@@ -1433,10 +1801,10 @@ def build_index(published):
     </div>
   </section>
 
-{COLOPHON.format(about="about.html", state=f"""
+{COLOPHON.format(about="about.html", dlog="decisions.html", state=f"""
     <div class="state">
       <p><strong>Version {edition_version()} · {len(published)} of {len(rows)} pairs published.</strong>
-        Last updated {long_date(max(revised_dates)) if revised_dates else "—"}. Each pair is dated on its page and above, by its last revision.
+        Last updated {long_date(max(revised_dates)) if revised_dates else "—"}. Each pair is dated on its page, by its last revision.
         This edition is versioned, not frozen. Publish, be wrong, fix it, publish again, and date every page.
         Edited by David McDougall. AI-assisted English translation edited by David McDougall.</p>
     </div>""")}
@@ -1453,6 +1821,7 @@ def build_index(published):
     print("site/index.html", (site / "index.html").stat().st_size, "bytes —",
           len(published), "of", len(rows), "pairs listed")
     build_about(published)
+    build_decisions(published)
     build_shared(published)
     build_data(published)
 
@@ -1541,7 +1910,7 @@ def build_about(published):
 
   <nav class="pairnav pairnav-foot"><a href="index.html">← All {len(rows)} pairs</a></nav>
 
-{COLOPHON.format(about="about.html", state=f"""
+{COLOPHON.format(about="about.html", dlog="decisions.html", state=f"""
     <div class="state">
       <p><strong>Version {edition_version()} · {len(published)} of {len(rows)} pairs published.</strong>
         This edition is versioned, not frozen.</p>
@@ -1553,6 +1922,86 @@ def build_about(published):
         wrap(CONTENT, "What this edition is, its title, its method and its licence.",
              "about.html", "About — " + SITE_NAME), encoding="utf-8")
     print("site/about.html", (site / "about.html").stat().st_size, "bytes")
+
+
+def _dlog_inline(text):
+    """A decision-log cell: escaped, `code` and *emphasis* italic, **bold**,
+    D- and O-numbers linked to their rows on this page."""
+    t = html.escape(text)
+    t = re.sub(r'`([^`]+)`', r'<code lang="it">\1</code>', t)
+    t = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', t)
+    t = re.sub(r'(?<![\w*])\*([^*]+)\*(?![\w*])', r'<i>\1</i>', t)
+    return link_refs(t, dlog="")
+
+
+def build_decisions(published):
+    """site/decisions.html: apparatus/decision-log.md as a page, one anchor per
+    D- or O-number, so that every ruling cited on a pair page can be opened.
+    Minimal by design (review pass 3); pass 5 decides its final form."""
+    rows = pairing_map()
+    src = (ROOT / "apparatus/decision-log.md").read_text(encoding="utf-8")
+    out, table, header = [], [], None
+
+    def flush():
+        nonlocal table
+        if table:
+            th = "".join(f"<th>{_dlog_inline(c)}</th>" for c in header) if header else ""
+            out.append("<table>" + (f"<thead><tr>{th}</tr></thead>" if th else "") +
+                       "<tbody>" + "".join(table) + "</tbody></table>")
+            table = []
+
+    for line in src.splitlines():
+        if line.startswith("|"):
+            cells = [c.strip() for c in line.strip().strip("|").split("|")]
+            if set("".join(cells)) <= set("-: "):
+                continue
+            if cells and re.fullmatch(r"[DO]\d+", cells[0]):
+                tds = "".join(f"<td>{_dlog_inline(c)}</td>" for c in cells)
+                table.append(f'<tr id="{cells[0]}">{tds}</tr>')
+            else:
+                flush()
+                header = cells
+            continue
+        if line.startswith("# "):
+            continue
+        if line.startswith("## "):
+            flush()
+            out.append(f"<h2>{_dlog_inline(line[3:].strip())}</h2>")
+        elif line.strip():
+            flush()
+            out.append(f"<p>{_dlog_inline(line.strip())}</p>")
+    flush()
+
+    CONTENT = f'''<title>Decision log — A Conversation with Machiavelli</title>
+{style("")}
+
+<div class="wrap">
+
+  <header class="masthead">
+    <p class="eyebrow"><a href="index.html">A Conversation with Machiavelli</a> · Decision log</p>
+    <h1>Decision log</h1>
+    <p class="standfirst">Every ruling the edition has made on a reading or a rendering, numbered. The notes
+      on each pair cite these numbers; each opens its row here. Open questions are listed at the end.</p>
+  </header>
+
+  <section class="dlog">
+{chr(10).join(out)}
+  </section>
+
+  <nav class="pairnav pairnav-foot"><a href="index.html">← All {len(rows)} pairs</a></nav>
+
+{COLOPHON.format(about="about.html", dlog="decisions.html", state=f"""
+    <div class="state">
+      <p><strong>Version {edition_version()} · {len(published)} of {len(rows)} pairs published.</strong>
+        Generated from <span class="sig">apparatus/decision-log.md</span> with the site.</p>
+    </div>""")}
+
+</div>'''
+    site = ROOT / "site"
+    (site / "decisions.html").write_text(
+        wrap(CONTENT, "The edition's decision log: every ruling on a reading or a rendering, numbered.",
+             "decisions.html", "Decision log — " + SITE_NAME), encoding="utf-8")
+    print("site/decisions.html", (site / "decisions.html").stat().st_size, "bytes")
 
 
 # ---------------------------------------------------------------------------

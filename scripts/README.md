@@ -20,6 +20,9 @@ Four scripts.
   the pairing map gives it; (4) every word of the Italian occurs in a cold pass
   of the governing witness named in `established_from`, and every bracketed
   editorial reading is in the unit's establishment or collation record.
+  (5) every textual ruling has a footnote the reader sees (D230); (6) no
+  process on reader pages: no pass, reader, collator, witness or record
+  identifier, and every D- or O-number a link into `site/decisions.html`.
   Written from scratch, 2026-10-11; the predecessor's 1,155-line validator was
   not ported (SCOPE §6).
 - `checklinks` — every internal link and `#anchor` in `site/` resolves to a

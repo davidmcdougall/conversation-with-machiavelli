@@ -11,7 +11,7 @@ paragraph_divisions: editorial  # inherited from the source unit; see SCOPE §3
 rubric_en: "The creation of the decemvirate in Rome, and what is to be noted in it; where there is considered, among many other things, how one can save, by a like accident, or oppress a republic."
 translated: 2026-10-21
 open_for_david: none
-model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Discourses I.40
@@ -138,7 +138,7 @@ The senate and the people made very great errors in this creation of the decemvi
 
 **`In modoché la Plebe, conosciuto l'error suo, cominciò piena d'afflizione a riguardar in viso i Nobili`.** "In such a way that the plebs, its error known, began, full of affliction, to look the nobles in the face": `conoscere`, know, as `conosciuto l'error loro` closing I.39; `afflizione`, affliction.
 
-**`Et inde libertatis captare auram, unde servitutem timendo, in eum statum rempublicam adduxerant`.** Left in Latin (D14): "And to catch the breath of liberty from the quarter whence, fearing servitude, they had brought the republic into that state." After Livy 3.37 (`et inde libertatis captare auram`). Pass A doubted `eum` against `cum`; pass B read `eum` without doubt.
+**`Et inde libertatis captare auram, unde servitutem timendo, in eum statum rempublicam adduxerant`.** Left in Latin (D14): "And to catch the breath of liberty from the quarter whence, fearing servitude, they had brought the republic into that state." After Livy 3.37 (`et inde libertatis captare auram`). The print reads `eum`, not `cum`.
 
 **`E alla Nobiltà era grata questa loro afflizione`.** "And to the nobility was welcome this affliction of theirs": the Italian order kept for the contrast with the plebs' affliction just told, the period landing on it (D263).
 

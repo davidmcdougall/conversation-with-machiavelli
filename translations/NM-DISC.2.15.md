@@ -11,7 +11,7 @@ paragraph_divisions: editorial  # inherited from the source unit; see SCOPE §3
 rubric_en: "Weak states will always be ambiguous in resolving themselves, and always slow deliberations are harmful."
 translated: 2026-11-22
 open_for_david: none
-model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Discourses II.15
@@ -48,7 +48,7 @@ And albeit it has been discoursed above, in another chapter, of the ill that ari
 
 ## Notes
 
-**The rubric.** "Weak states will always be ambiguous in resolving themselves, and always slow deliberations are harmful": `Stati`, states (D265); `debole`, weak (D464); `fieno`, will be, the old future, as the 1824 reads it with both readers' preference at a ligature they doubt; the 1554 reads `ſieno`, "be" (NM-DISC-II15-D007; O48, D471). The two `sempre` stand as two claims, the first after its subject, the second leading its clause, and the English keeps each in place. `ambiguo`, ambiguous (glossary); `risolversi`, resolve oneself, reflexive; `deliberazione`, deliberation (glossary); `lento`, slow; `nocivo`, harmful (D106). Canestrini sets the same sentence over Guicciardini's reply, without the comma (D471).
+**The rubric.** "Weak states will always be ambiguous in resolving themselves, and always slow deliberations are harmful": `Stati`, states (D265); `debole`, weak (D464); `fieno`, will be, the old future, as the 1824 most likely reads it at an unclear ligature; the 1554 reads `ſieno`, "be" (NM-DISC-II15-D007; O48, D471). The two `sempre` stand as two claims, the first after its subject, the second leading its clause, and the English keeps each in place. `ambiguo`, ambiguous (glossary); `risolversi`, resolve oneself, reflexive; `deliberazione`, deliberation (glossary); `lento`, slow; `nocivo`, harmful (D106). Canestrini sets the same sentence over Guicciardini's reply, without the comma (D471).
 
 **`In questa medesima materia, e in questi medesimi principj di guerra`.** "In this same matter, and in these same beginnings of war": `materia`, matter, again at the close (.07); `principio`, beginning (glossary), the outbreak of the Latin war, which II.13 and II.14 have been treating. The chapter continues II.14 from Livy's eighth book.
 

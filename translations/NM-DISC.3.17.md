@@ -11,7 +11,7 @@ paragraph_divisions: editorial  # inherited from the source unit; see SCOPE §3
 rubric_en: "That one not offend someone, and then send that same [one] into administration and government of importance."
 translated: 2026-11-24
 open_for_david: none
-model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Discourses III.17
@@ -48,7 +48,7 @@ And when these passions of such offences can [do] so much in a Roman citizen, an
 
 **`o che Asdrubale combattesse con suo disavvantaggio, o si morisse di fame`.** "Either that Hasdrubal fight to his disadvantage, or die of hunger": `combattere`, fight (D49); `o che ... o`, either that ... or, under `bisognava`; the subjunctives without "should" (D348).
 
-**`fu da Asdrubale astutamente tanto intrattenuto con certe pratiche d'accordo`.** "Was craftily so entertained by Hasdrubal with certain practices of accord": the subject is still Nero, from the head of the period; `tanto` with the verb, answered by `che`; `astutamente`, craftily (D52); `intrattenere`, entertain, in the older sense, hold in play (D496); `pratiche`, practices, the negotiations of a treaty (D496); `accordo`, accord (D452), here a noun after `di`, not D464's adverbial "by accord". The 1554 omits `da`, so that Hasdrubal becomes the one entertained and Nero drops out of the clause; the 1824, read without doubt by both readers, keeps Nero the one held and Hasdrubal the agent (NM-DISC-III17-D003; D493).
+**`fu da Asdrubale astutamente tanto intrattenuto con certe pratiche d'accordo`.** "Was craftily so entertained by Hasdrubal with certain practices of accord": the subject is still Nero, from the head of the period; `tanto` with the verb, answered by `che`; `astutamente`, craftily (D52); `intrattenere`, entertain, in the older sense, hold in play (D496); `pratiche`, practices, the negotiations of a treaty (D496); `accordo`, accord (D452), here a noun after `di`, not D464's adverbial "by accord". The 1554 omits `da`, so that Hasdrubal becomes the one entertained and Nero drops out of the clause; the 1824, plainly printed, keeps Nero the one held and Hasdrubal the agent (NM-DISC-III17-D003; D493).
 
 **`che egli uscì di sotto, e tolsegli quella occasione d'oppressarlo`.** "That he got out from under, and took from him that occasion of oppressing him": `egli` is now Hasdrubal, the subject changing without notice, as printed; `occasione`, occasion (glossary); `oppressare`, oppress, to crush (D496).
 

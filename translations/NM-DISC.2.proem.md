@@ -12,7 +12,7 @@ heading_en: "Book Two"  # the 1824 half-title, LIBRO SECONDO, in English (D421)
 rubric_en: ""  # no rubric in the witness (D421)
 translated: 2026-11-19
 open_for_david: none
-model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Discourses II, proem
@@ -141,4 +141,4 @@ I do not know, then, whether I shall merit being numbered among those who deceiv
 
 **`pertinenti allo augumento dello Imperio suo`.** "Pertaining to the augmentation of its empire": `augumento`, augmentation (D69), as `andare ... in augumento` in .03; `Imperio`, empire (D124). The 1554 reads `allo accreſcimẽto dell'Imperio ſuo`, "the increase" (NM-DISC-IIproem-D001, D420).
 
-**The 1554 leaf.** The 1554's fol. 84v has lost the left of its last thirteen lines, answering this text from `etadi, che da loro sono state` (.01) to `per fare le loro vittorie` (.02); there the 1824 was read by both its readers, and they agree (NM-DISC-IIproem-D005, D415).
+**The 1554 leaf.** The 1554's fol. 84v has lost the left of its last thirteen lines, answering this text from `etadi, che da loro sono state` (.01) to `per fare le loro vittorie` (.02); there the 1824 stands alone, read twice (NM-DISC-IIproem-D005, D415).

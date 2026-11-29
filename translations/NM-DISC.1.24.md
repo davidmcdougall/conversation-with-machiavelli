@@ -11,7 +11,7 @@ paragraph_divisions: editorial  # inherited from the source unit; see SCOPE §3
 rubric_en: "Well-ordered republics constitute rewards and penalties for their citizens, nor do they ever compensate the one with the other."
 translated: 2026-10-16
 open_for_david: none
-model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Discourses I.24
@@ -82,7 +82,7 @@ The history of Horatius Cocles is very well known, and that of Mucius Scaevola: 
 
 **`debbe di quel poco non astenersi`.** "It must not abstain from that little": `debbe`, must (D120). The 1554 edition prints `debbe di di quel poco astenersi`, without `non`, [*sic*], which says the opposite (NM-DISC-I24-D001).
 
-**`per ricompensa di bene, ancora che grande`.** "In recompense of good, even though great": `ancora che`, even though (glossary). `grande` most naturally attaches to `bene`: the good done may be great and the gift small, as .04 then shows. Both the 1824 and the 1554 editions print `grande`, and both cold readers read it so; the English, like the Italian, leaves the attachment to the reader. The 1554 reads `ricompenso`, the masculine form of the noun; the reading was put to David under D203(b) and `ricompensa` stands (D248; NM-DISC-I24-D002).
+**`per ricompensa di bene, ancora che grande`.** "In recompense of good, even though great": `ancora che`, even though (glossary). `grande` most naturally attaches to `bene`: the good done may be great and the gift small, as .04 then shows. Both the 1824 and the 1554 editions print `grande`, and the 1824 plainly so; the English, like the Italian, leaves the attachment to the reader. The 1554 reads `ricompenso`, the masculine form of the noun; the reading was put to David under D203(b) and `ricompensa` stands (D248; NM-DISC-I24-D002).
 
 **`onorevole e grandissimo`.** "Honourable and very great": the elative answers "very great" of Horatius' merits (.01).
 

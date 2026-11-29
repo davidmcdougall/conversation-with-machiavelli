@@ -14,7 +14,7 @@ rubric_source: Canestrini 1857, printed p. 26 — his setting of the chapter tit
 translated: 2026-10-11
 open_for_david: none
 standfirst: "Machiavelli holds that Rome owed more to Numa than to Romulus, since where there is religion arms are easily introduced, while where there are arms without religion, religion comes hard. Guicciardini has no doubt that arms and religion are principal foundations, but does not know whether Numa deserves the first praise or faced the greater difficulties, and would incline rather to the contrary, which it seems to him can be shown: had Numa come first, the city would surely have been crushed by its neighbours, nor would he have left Romulus room for arms as Romulus left him room for religion. Therefore at the beginnings Romulus was more necessary; and the people, still fierce, chose of themselves a king known for religion, so Numa found minds already disposed."
-model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Consideration on chapter XI of Book I
@@ -41,15 +41,15 @@ It is certain that both arms and religion are principal foundations of republics
 
 **`che se si avessi a disputare ..., che Numa meriti`.** "That, if one were to dispute ..., that Numa merits": the pleonastic `che` after the conditional is kept (D136).
 
-**`a quale principe Roma sia più obligata, o a Romolo o a Numa`.** Machiavelli's question in his own words (Machiavelli .03), with the subjunctive moved to the present; "indebted" as there. Canestrini prints `Romolo` here, the only time in the reply: both readers read the `o`, doubting it, and it is kept as printed (D201). Everywhere else it is `Romulo`, Guicciardini's Latin form. The English has "Romulus" throughout.
+**`a quale principe Roma sia più obligata, o a Romolo o a Numa`.** Machiavelli's question in his own words (Machiavelli .03), with the subjunctive moved to the present; "indebted" as there. Canestrini prints `Romolo` here, the only time in the reply: the `o` is unclear in the print, and it is kept as printed (D201). Everywhere else it is `Romulo`, Guicciardini's Latin form. The English has "Romulus" throughout.
 
-**`meriti la prima laude`.** "Merits the first praise", answering Machiavelli's "first degree". Both readers were unsure of the first vowel; read `meriti` with the 1933 edition (D201).
+**`meriti la prima laude`.** "Merits the first praise", answering Machiavelli's "first degree". The first vowel is unclear in the print; read `meriti` with the 1933 edition (D201).
 
 **`anzi io inclinerei più presto nel contrario`.** "On the contrary, I would incline rather to the opposite": `anzi` reverses (D135), `più presto` is "rather" (D135), and `nel contrario` takes "the opposite" so that "contrary" is not said twice where the Italian says it once. The conditional `inclinerei` keeps it an inclination.
 
 **`le difficultà di Numa`.** "The difficulties of Numa": Machiavelli's "with difficulty" (.03) and "this difficulty" (.04).
 
-**`mi pare si possi mostrare`.** "It seems to me it can be shown": both readers were unsure of a letter in `si`; read with the 1933 edition (D201).
+**`mi pare si possi mostrare`.** "It seems to me it can be shown": a letter in `si` is unclear in the print; read with the 1933 edition (D201).
 
 **`la città era ... oppressa ..., né lasciava`.** "Would have been oppressed ..., nor would ... have left": the imperfect indicative in a contrary-to-fact condition (D47).
 
@@ -81,9 +81,9 @@ It is certain that both arms and religion are principal foundations of republics
 
 **`spettanti`.** "Looking to": the participle of `spettare`, as FG I.9 "looked to" (D175).
 
-**`gli animi`.** "The spirits": `animo`, spirit (glossary). Both readers were unsure of the first letter; the 1933 edition reads `uomini`, "men". `Animi` construes and is kept (D38, D201; FG-CONS-I11-D003).
+**`gli animi`.** "The spirits": `animo`, spirit (glossary). The first letter is unclear in the print; the 1933 edition reads `uomini`, "men". `Animi` construes and is kept (D38, D201; FG-CONS-I11-D003).
 
-**`e' primi suoi dua re`.** "Their first two kings": the Romans', with `suo` for `loro`, as often in the period. Both readers were unsure of the article's letter; read `e'` with the 1933 edition (D201).
+**`e' primi suoi dua re`.** "Their first two kings": the Romans', with `suo` for `loro`, as often in the period. The article's letter is unclear in the print; read `e'` with the 1933 edition (D201).
 
 **`colle armi dètte tanta vita`.** "With arms he gave so much life": Canestrini accents `dètte`, "gave", against `dette`, "said".
 

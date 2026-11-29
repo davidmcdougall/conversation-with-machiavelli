@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The four checks of SCOPE §7. Silent when clean; exit 1 with one line per problem.
+"""The checks of SCOPE §7, and two added since (5, D230; 6, review pass 3). Silent when clean; exit 1 with one line per problem.
 
 Usage:
   scripts/validate            every unit in corpus/
@@ -24,8 +24,12 @@ Usage:
    emendation), is cited by its D-number, or for an emendation by its
    bracketed reading, in what the reader sees: the variant records, the
    translator's notes or the commentary.
+6. No process on reader pages (review 2026-11-25, pass 3). A built pair page
+   shows no transcription pass, reader or collator, no witness or
+   collation-record identifier, and no D- or O-number that is not a link into
+   the published decision log. Run on the whole site, not on one pair.
 """
-import re, sys, unicodedata
+import html, re, sys, unicodedata
 import yaml
 from pathlib import Path
 
@@ -207,6 +211,32 @@ def check_unit(unit, pair_paras):
             for b in re.findall(r"\[[^\]]+\]", str(e.get("established", ""))):
                 if b not in seen: bad(unit, 5, f"emendation {b} has no footnote")
 
+# 6 · no process on reader pages (review 2026-11-25, stop-doing list; pass 3).
+# Passes, the collator, witness and record identifiers stay in sources/; a D- or
+# O-number on a page must be a link into the published decision log.
+PROCESS = [
+    (r"\b[Pp]ass [AB]\b", "a transcription pass"),
+    (r"\bcollator\b", "the collator"),
+    (r"\bcold (?:pass|readers?)\b", "the cold pass"),
+    (r"\bWIT-[A-Z]", "a witness identifier"),
+    (r"\b(?:FG-CONS|NM-DISC)-[IVX]+(?:\d+|proem)-[A-Z]\d{3}\b", "a collation-record identifier"),
+    (r"\b(?:both|the two|one of the two|neither|the other) (?:cold |independent |1824 )?readers?\b(?! at once)", "the transcription readers"),
+    (r"\breaders? (?:doubted|split|divided|saw|preferred)\b", "the transcription readers"),
+]
+
+
+def check_pages():
+    for page in sorted((ROOT / "site/pairs").glob("*.html")):
+        t = re.sub(r"<script.*?</script>", "", page.read_text(encoding="utf-8"), flags=re.S)
+        seen = html.unescape(re.sub(r"<[^>]+>", " ", t))
+        for pat, what in PROCESS:
+            for m in re.finditer(pat, seen):
+                bad(page.stem, 6, f"{what} on the reader page: …{seen[max(0, m.start() - 40):m.end() + 20].strip()}…")
+        unlinked = html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r'<a [^>]*class="dref"[^>]*>.*?</a>', "", t)))
+        for m in re.finditer(r"\b[DO]\d{2,3}\b", unlinked):
+            bad(page.stem, 6, f"{m.group(0)} is not linked to the decision log")
+
+
 def main():
     only = sys.argv[1] if len(sys.argv) > 1 else None
     units = sorted(p.stem for p in (ROOT / "corpus").glob("*/*.md"))
@@ -217,6 +247,8 @@ def main():
         pp = {}
         for u in us: pp.update(paragraphs(split_fm(ROOT / f"corpus/{u.split('.')[0]}/{u}.md")[1]))
         for u in us: check_unit(u, pp)
+    if not only:
+        check_pages()
     if problems:
         print("\n".join(problems)); sys.exit(1)
 

@@ -14,7 +14,7 @@ rubric_source: Canestrini 1857, printed p. 39 — his setting of the chapter tit
 translated: 2026-10-16
 open_for_david: none
 standfirst: "Machiavelli holds that Rome's trial of Horatius for killing his sister shows no ingratitude: a well-ordered republic never cancels demerits with merits, and the people deserves more blame for absolving him than for wishing to condemn him. Guicciardini says it can perhaps be said he was absolved less for his merits than so that killing a sister who lamented the city's deliverance should not seem an error; yet it seems the truth is that the killing was a crime, since, if she had done wrong, punishing her was for the magistrates, not private men, and that the memory of his merits caused it. In such a case, condemning him would have been more reprehensible than absolving him: not that offsetting crimes with merits should be a rule, which, as the Discourse says, would be pernicious, but where so many circumstances concur it is very fitting to depart from the rule."
-model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Consideration on chapter XXIV of Book I
@@ -53,25 +53,25 @@ One can say perhaps of Horatius that he was absolved not so much for the conside
 
 **`concorrendo massime che`.** "There concurring above all [this], that": `concorrere`, concur (D01), here in its first sense, to run together, as at FG I.1 (D63). The verb comes four times in the unit and once in the past (`concorsono`): circumstances concur, and the reply's verb of agreement becomes its verb of cause. `massime`, above all (glossary).
 
-**`glien'avessi dato qualche causa`.** "Had given him some cause of it": `glien'`, `gliene`, him ... of it, the killing. Both readers doubted the l; the alternative is not a word.
+**`glien'avessi dato qualche causa`.** "Had given him some cause of it": `glien'`, `gliene`, him ... of it, the killing. The l is unclear in the print; the alternative is not a word.
 
-**`era andata turbandogli`.** "She had gone on troubling for him": `andare` with the gerund, a continuing act. Both readers read `andata` without doubt, agreeing with `lei`; the 1933 edition reads `andato`. Put to David under D203(b) and kept (D247; FG-CONS-I24-D003).
+**`era andata turbandogli`.** "She had gone on troubling for him": `andare` with the gerund, a continuing act. The print plainly reads `andata`, agreeing with `lei`; the 1933 edition reads `andato`. Put to David under D203(b) and kept (D247; FG-CONS-I24-D003).
 
 **`sì bella vittoria`.** "So fine a victory", twice: Guicciardini repeats the phrase, and the English repeats it.
 
 **`non pensatamente`.** "Not with forethought": not premeditated. The 1933 edition reads `pesatamente`, "weighedly", to much the same effect (FG-CONS-I24-D002).
 
-**`ma con [ir]a provocata e assai giusta`.** "But in anger provoked and very just": Canestrini prints `via`, which both readers read without doubt and which barely construes ("with a way provoked"); the 1933 edition reads `ira`, anger, which `provocata` and `irritato` call for. Emended under D68 (D245; FG-CONS-I24-D001). `assai` of degree, "very" (D254); the glossary's "many" is `assai` of number.
+**`ma con [ir]a provocata e assai giusta`.** "But in anger provoked and very just": Canestrini prints `via`, plainly printed, which barely construes ("with a way provoked"); the 1933 edition reads `ira`, anger, which `provocata` and `irritato` call for. Emended under D68 (D245; FG-CONS-I24-D001). `assai` of degree, "very" (D254); the glossary's "many" is `assai` of number.
 
 **`irritato nella gratulazione`.** "Irritated in the gratulation": `gratulazione`, rejoicing over a success, kept as the older English cognate. `irritato` in the older, stronger sense, provoked to anger.
 
 **`il padre e loro medesimi`.** "The father and themselves": most likely the Horatii themselves, the house of the killer and the killed; the Italian does not say. Livy has the father declare the daughter justly killed (1.26).
 
-**`il populo romano`.** "The Roman people". The readers split on the letters (A `poputo`, B `populo`), each giving the other's form as alternative; ruled `populo` (D246; FG-CONS-I24-D004).
+**`il populo romano`.** "The Roman people". The letters are unclear in the print (`poputo` or `populo`); ruled `populo` (D246; FG-CONS-I24-D004).
 
 **`più reprensibile ... d'averlo condannato, che non fu d'averlo assoluto`.** "More reprehensible for having condemned him than it was for having absolved him": the reply takes up Machiavelli's sentence and turns it under a condition. Machiavelli's reader "will blame that people rather for having absolved him than for having wished to condemn him" (Machiavelli .02); Guicciardini, `in tal caso`, finds the people more reprehensible for having condemned him than for having absolved him. The verbs of the trial are the same (absolve, condemn); Machiavelli's `voluto` drops out, and his `biasimare`, blame, becomes `reprensibile`, of the Italian family of `reprensione`, reproof (D173), which the English cognate does not show. The comparative does not say the absolution was blameless.
 
-**`Non perché sia bene fare regola di potere compensare il male col bene`.** "Not because it is good to make a rule of being able to compensate the ill with the good": `male` / `bene`, ill / good (glossary). The readers split on `potere` (A `petere`); ruled `potere` (D246; FG-CONS-I24-D005). `compensare` is the rubric's verb.
+**`Non perché sia bene fare regola di potere compensare il male col bene`.** "Not because it is good to make a rule of being able to compensate the ill with the good": `male` / `bene`, ill / good (glossary). `potere` is unclear in the print (`petere`); ruled `potere` (D246; FG-CONS-I24-D005). `compensare` is the rubric's verb.
 
 **`come dice il Discorso, saria pernizioso`.** "As the Discourse says, would be pernicious": Guicciardini grants the rule in Machiavelli's chapter, which he names `il Discorso`, as at FG I.23.
 

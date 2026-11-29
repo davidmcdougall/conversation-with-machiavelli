@@ -11,7 +11,7 @@ paragraph_divisions: editorial  # inherited from the source unit; see SCOPE §3
 rubric_en: "That one comes from low to great fortune more with fraud than with force."
 translated: 2026-11-21
 open_for_david: none
-model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Discourses II.13
@@ -112,7 +112,7 @@ One sees, on that account, that the Romans in their first augmentations did not 
 
 **`sentirono il nome romano e non l'armi`; `vedevano e sentivano l'armi`.** "Felt the Roman name and not the arms"; "saw and felt the arms": `sentire`, hear and feel: the far-off princes hear of the name, the near peoples feel the arms; one English verb is kept for the echo, and "felt the Roman name" means heard it.
 
-**`E tanto poté questa invidia e questo timore`.** "And so much could this envy and this fear do": `timore`, fear (glossary). A mark over `e` doubted by all three 1824 readers; read as the conjunction, which alone construes and which the 1554 prints (D449, as D303).
+**`E tanto poté questa invidia e questo timore`.** "And so much could this envy and this fear do": `timore`, fear (glossary). A mark over `e` is unclear in the 1824; read as the conjunction, which alone construes and which the 1554 prints (D449, as D303).
 
 **`le colonie che essi avevano in Lazio`.** "The colonies which they had in Latium": `essi`, the Latins or the Romans; the Italian does not say, and the English "they" leaves it as open. Livy names both Latin praetors as men of Roman colonies (8.3.9). The 1554 reads `eße`, the colonies themselves (NM-DISC-II13-D003, D449).
 

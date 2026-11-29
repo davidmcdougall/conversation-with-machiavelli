@@ -14,7 +14,7 @@ rubric_source: Canestrini 1857, printed p. 23 — his setting of the chapter tit
 translated: 2026-10-07
 open_for_david: none
 standfirst: "Machiavelli ranks founders of religions and states highest and holds that a prince able to reform a corrupt city while keeping power merits no excuse if he does not. Guicciardini calls the title most true, but cases vary, and the author confounds the examples: whoever founds a tyranny from appetite to rule, like Caesar, merits utmost reproach, while a citizen driven to it to save himself merits much excuse, the more so where what is called liberty is not. Heirs to a tyranny merit less blame, and very few or perhaps none have left it without necessity; some legitimate kings govern justly, but he does not know which have made succession elective. Such things are painted more easily in books than done, and therefore those who do not do them merit less reproof."
-model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Consideration on chapter X of Book I
@@ -128,7 +128,7 @@ inherits one, and the legitimate king.
 
 **`talmente che gli resti colore alcuno`.** "So that there remain to him any
 colour": `alcuno` under the `rare volte` of the governing clause, any colour at
-all. Both readers were unsure of a letter in `resti`; it is read with the 1933
+all. A letter in `resti` is unclear in the print; it is read with the 1933
 edition (D182).
 
 **`inumanissimi`.** "Most inhuman". The 1933 edition reads `immanissimi`, "most
@@ -166,8 +166,7 @@ rebels, which carried the confiscation of goods.
 **`sostenuti come sospetti`.** "Detained as suspects": `sostenere` in its
 period sense, to hold in custody.
 
-**`e almanco con certezza`.** "And at the least with certainty": both readers
-were unsure of the letter; it is read `e` with the 1933 edition (D183).
+**`e almanco con certezza`.** "And at the least with certainty": the letter is unclear in the print; it is read `e` with the 1933 edition (D183).
 
 **`uno Stato che sotto nome di libertà è tirannico`.** The popular government
 is the tyranny: the citizens are led to desire its change, not drawn towards
