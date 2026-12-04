@@ -86,6 +86,36 @@ dates. Per-unit text versions are in each unit's front matter.
   paragraph addresses, commentary kinds and cross-links from the
   introduction.
 - `scripts/state` counts the introduction done only at `status: rewritten`.
+- Draft 3 (2026-12-01): Guicciardini's I.58 argument given; the two earlier
+  English translations named and the edition's difference stated; the letter
+  cited; a further-reading heading held for checked items.
+
+### Bibliography: first pass (claude-opus-5-5, 2026-12-01)
+
+- `apparatus/bibliography.md` started: the printings used, the modern
+  editions consulted, the two English translations, the dating source, and
+  nine candidates for further reading. None is catalogue-checked yet.
+
+### Secondary literature in the commentary: first pass (claude-opus-5-5, 2026-12-01)
+
+- Six History notes (FG I.8, I.10, I.12, I.16; Machiavelli I.2, I.7) cite
+  three *Dizionario Biografico degli Italiani* entries, read online and
+  checked by a separate reader; three sentences corrected to what the
+  entries say.
+- The introduction's VERIFY and SOURCE NEEDED markers are resolved from the
+  same Guicciardini entry: condemned to exile in March 1530 (not "declared a
+  rebel"), elected to Spain by the Council of Eighty, and "on the Venetian
+  model" dropped from the *Dialogo* sentence.
+
+### Secondary literature in the commentary: second pass (claude-opus-5-5, 2026-12-04)
+
+- Ten History notes now cite nine more entries from the *Dizionario
+  Biografico* and the *Enciclopedia machiavelliana*, each read in full online
+  and checked by a separate reader: Machiavelli I.7, I.8, I.11, I.29, I.47,
+  II.10, II.24 (three notes) and FG I.8. The English Wikipedia citation in
+  Machiavelli I.47 is replaced. One date was corrected to what the entry says:
+  the Lucca war ended in 1432, not 1433 (Machiavelli I.8). Volume and pages
+  were added for Kent 2009 (pp. 36–43) and Zaccaria 2018 (pp. 83–86).
 
 ## 0.3 — 2026
 

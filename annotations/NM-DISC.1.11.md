@@ -5,6 +5,7 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-10-11, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D212, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+secondary_sources: "claude-opus-5-5, 2026-12-04: Dizionario Biografico and Enciclopedia machiavelliana citations in History notes; see apparatus/bibliography.md"
 ---
 
 ## NM-DISC.1.11.01
@@ -53,6 +54,6 @@ model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026
 
 **Argument.** An objection met: new orders are easier to persuade to rude men, but not impossible among civil men who think themselves anything but rude. The proof is Florence, which does not think itself ignorant or rude, and was persuaded by Savonarola that he spoke with God. The modern case is set beside the ancient one. Numa simulated converse with a nymph [[NM-DISC.1.11.04]]; of the friar's converse with God Machiavelli declines, alone in the chapter, to judge whether it was true, and gives his reason: of so great a man one must speak with reverence. What he does say is that very many believed without having seen anything extraordinary; the friar's life, doctrine and subject sufficed. The last sentence turns to the reader, with both cases in view: let no one be frightened of not attaining what others attained, since men were born, lived and died always in one same order.
 
-**History.** Girolamo Savonarola, Dominican, returned to Florence in 1490 and preached as a prophet; after the expulsion of the Medici in 1494 he dominated the republic, until he was excommunicated, tried, and hanged and burned on 23 May 1498. Machiavelli's letter of 9 March 1498 to Ricciardo Becchi reports two of his sermons.
+**History.** Girolamo Savonarola, Dominican, returned to Florence in 1490 and preached as a prophet; after the expulsion of the Medici in 1494 he dominated the republic, until he was excommunicated, tried, and hanged and burned on 23 May 1498 (Dall'Aglio 2018). Machiavelli's letter of 9 March 1498 to Ricciardo Becchi reports two of his sermons.
 
 **Cross-reference.** The preface to Book I argued that the ancients can be imitated, since heaven, sun, elements and men have not changed in motion, order and power; the chapter's close repeats it. Guicciardini does not take up Savonarola.

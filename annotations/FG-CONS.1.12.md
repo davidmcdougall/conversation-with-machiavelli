@@ -5,13 +5,14 @@ cold_review: 2026-09-25, subagent with no access to the drafting work; web allow
 kinds: argument · term · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+secondary_sources: "claude-opus-5-5, 2026-12-01: Dizionario Biografico citations in History notes; see apparatus/bibliography.md"
 ---
 
 ## FG-CONS.1.12.01
 
 **Argument.** Guicciardini passes over Machiavelli's whole theory of religion [[NM-DISC.1.12.01]]–[[NM-DISC.1.12.04]] in silence and begins with the court. There he goes further than Machiavelli: nothing said against it can be enough. Then, with *credo* — assent — he grants the causal claim of the second charge and restates its mechanism, with two shifts [[NM-DISC.1.12.06]].
 
-**History.** He had spent a decade in the service of the Medici popes: governor of Modena and Reggio under Leo X, then president of the Romagna and lieutenant-general of the papal army under Clement VII. In the *Ricordi* (C 28) he voices the same loathing in his own person, and adds what this page leaves out: no one dislikes the ambition, avarice and softness of priests more than he, but his standing with several popes obliged him, for his own interest, to love their greatness — and but for that he would have loved Martin Luther as himself.
+**History.** He had spent a decade in the service of the Medici popes: governor of Modena and Reggio under Leo X, then president of the Romagna and lieutenant-general of the papal army under Clement VII (Jodogne and Benzoni 2004). In the *Ricordi* (C 28) he voices the same loathing in his own person, and adds what this page leaves out: no one dislikes the ambition, avarice and softness of priests more than he, but his standing with several popes obliged him, for his own interest, to love their greatness — and but for that he would have loved Martin Luther as himself.
 
 ## FG-CONS.1.12.02
 

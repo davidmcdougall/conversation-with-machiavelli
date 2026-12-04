@@ -5,6 +5,7 @@ cold_review: 2026-09-28, subagent with no access to the drafting work; web allow
 kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+secondary_sources: "claude-opus-5-5, 2026-12-01: Dizionario Biografico citations in History notes; see apparatus/bibliography.md"
 ---
 
 ## NM-DISC.1.2.01
@@ -15,7 +16,7 @@ model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026
 
 **Argument.** A scale of happiness. Happiest is the city given perfect laws by one prudent man; next, a city with a good beginning that accidents can perfect; worst, a city whose orders put it off the right road altogether. Reform needs necessity, and necessity brings danger, so a city can be ruined before it is perfected.
 
-**History.** In 1502 the revolt of Arezzo frightened Florence into making Piero Soderini gonfaloniere for life. Machiavelli, secretary of the Second Chancery since 1498, became Soderini's close agent. In 1512 the sack of Prato by the Spanish army brought the Medici back and ended that republic; Machiavelli lost his post in November.
+**History.** In 1502, after the revolt of Arezzo, Florence created a gonfaloniere for life, and the Great Council elected Piero Soderini (Zaccaria 2018). Machiavelli, secretary of the Second Chancery since 1498, became Soderini's close agent. In 1512 the sack of Prato by the Spanish army brought the Medici back and ended that republic; Machiavelli lost his post in November.
 
 ## NM-DISC.1.2.03
 

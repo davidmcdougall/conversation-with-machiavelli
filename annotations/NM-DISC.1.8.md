@@ -5,6 +5,7 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "date not recorded, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+secondary_sources: "claude-opus-5-5, 2026-12-04: Dizionario Biografico and Enciclopedia machiavelliana citations in History notes; see apparatus/bibliography.md"
 ---
 
 ## NM-DISC.1.8.01
@@ -31,7 +32,7 @@ model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026
 
 **Argument.** One example. The Florentine army failed before Lucca under the commissary Giovanni Guicciardini; whether by his bad management or bad fortune, he was blamed and said to have been bribed by the Lucchese, and his enemies kept the charge alive. He offered to put himself in the hands of the Captain, and could not clear himself, because the republic had no way of doing it. Indignation arose among his friends, most of the great men, and among those who wanted change, and that, with other such causes, grew until it ruined the republic.
 
-**History.** The war against Lucca of 1429–1433, in which Florence failed to take the city, with Milanese help for Lucca. The accusations against Giovanni Guicciardini, commissary in 1430, are told in Machiavelli's *Istorie fiorentine* (book 4), among the quarrels of the years before the change of regime of 1433–1434. Giovanni was of Francesco Guicciardini's own family.
+**History.** The war against Lucca of 1429–1432, in which Florence failed to take the city, with Milanese help for Lucca. The accusations against Giovanni Guicciardini, commissary in 1430, are told in Machiavelli's *Istorie fiorentine* (book 4), among the quarrels of the years before the change of regime of 1433–1434 (Arrighi 2004). Giovanni was of Francesco Guicciardini's own family.
 
 **Cross-reference.** Guicciardini grants the want of a way to clear himself, which is Machiavelli's diagnosis, and affirms the injustice, which Machiavelli left open ("however the case stood"); and he reverses the cause: the city's discords made the case, not the case the discords [[FG-CONS.1.8.01]].
 

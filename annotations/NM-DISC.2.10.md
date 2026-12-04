@@ -5,6 +5,7 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-11-20, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D436, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+secondary_sources: "claude-opus-5-5, 2026-12-04: Dizionario Biografico and Enciclopedia machiavelliana citations in History notes; see apparatus/bibliography.md"
 ---
 
 ## NM-DISC.2.10.01
@@ -17,7 +18,7 @@ model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026
 
 **Argument.** The common opinion is named and called as false as an opinion can be: that money is the sinew of war. Machiavelli gives its source and its occasion, Quintus Curtius on the Spartan king who, short of money and doubting lest his army leave him, fought and was routed a few days before the news of Alexander's death would, he says, have given him the victory without a battle. The sentence is now cited daily and followed by princes not prudent enough, who believe treasure enough to defend them. Four counterfactuals answer them, two ancient and two of his own time, and a single rule closes the paragraph: those who won esteemed good soldiers, not money, the sinew of war.
 
-**History.** On the editor's identification, the king is Agis III of Sparta, defeated by Antipater at Megalopolis in 331 BC, whose war Curtius tells; Alexander died in 323, and the chronology of the news is Machiavelli's. The phrase occurs in Cicero's Fifth Philippic; the attribution to Curtius is Machiavelli's, and the editor has not checked whether Curtius uses it. Charles the Bold of Burgundy was beaten by the Swiss at Grandson and Morat in 1476 and killed at Nancy in 1477. Leo X and Florence drove Francesco Maria della Rovere from Urbino in 1516 and fought his return in 1517; to the editor, `pochi giorni sono` suggests the chapter was written close to that war.
+**History.** On the editor's identification, the king is Agis III of Sparta, defeated by Antipater at Megalopolis in 331 BC, whose war Curtius tells; Alexander died in 323, and the chronology of the news is Machiavelli's. The phrase occurs in Cicero's Fifth Philippic; the attribution to Curtius is Machiavelli's, and the editor has not checked whether Curtius uses it. Charles the Bold of Burgundy was beaten by the Swiss at Grandson and Morat in 1476 and killed at Nancy in 1477. Leo X and Florence drove Francesco Maria della Rovere from Urbino in 1516 and fought his return in 1517 (Benzoni 1998); to the editor, `pochi giorni sono` suggests the chapter was written close to that war.
 
 **Cross-reference.** Guicciardini takes up the sentence itself, not the examples, and states what its author meant by it [[FG-CONS.2.10.01]].
 

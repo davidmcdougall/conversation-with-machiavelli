@@ -5,6 +5,7 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-10-22, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D377, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+secondary_sources: "claude-opus-5-5, 2026-12-04: Dizionario Biografico and Enciclopedia machiavelliana citations in History notes; see apparatus/bibliography.md"
 ---
 
 ## NM-DISC.1.47.01
@@ -33,7 +34,7 @@ model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026
 
 **Argument.** A second kind of deceit: peoples judge things and their accidents generally, and become aware of the deceit when they know them particularly. Popular men, seeing the ruin of the city and understanding no other cause, blamed the ambition of some powerful man and threatened, if they ever became Signori, to discover and punish the citizens' deceit. Often, when one of them rose to the supreme magistracy and saw things from nearer, he knew the disorders, their sources, the dangers and the difficulty of the remedy; and seeing that the times and not the men caused the disorder, he became of another spirit, because the knowledge of particular things took away the deceit he had presupposed in considering generally. That change is Machiavelli's own statement. What belongs to those who had heard him before is the cause they gave it, that he had been got round and corrupted by the great; the proverb of one spirit in the piazza and another in the palace arose among them. Their belief is itself a judgment of a particular man, and a false one, an editorial observation: the case supports the first claim, about things, not the conclusion about distributions.
 
-**History.** The 1824 dates the case `Dopo il 1514`, the 1554 `MCCCCXCIIII`, 1494 (D364). Machiavelli names no one: his `Principi` driven from Florence are not identified in the text. A reference account (English Wikipedia, "Piero di Lorenzo de' Medici", consulted 2026-10-22) gives 1494 for the Medici's flight from Florence and 1512 for their return. The edition keeps its governing witness and records the disagreement.
+**History.** The 1824 dates the case `Dopo il 1514`, the 1554 `MCCCCXCIIII`, 1494 (D364). Machiavelli names no one: his `Principi` driven from Florence are not identified in the text. Piero de' Medici fled Florence on 9 November 1494 (Meli 2009), and the Medici returned in 1512, after the fall of Soderini (Jodogne and Benzoni 2004). The edition keeps its governing witness and records the disagreement.
 
 **Cross-reference.** Guicciardini keeps the Florentine example and restates its point: the Florentines lacked in the piazzas the notice and the advices they later saw in the palace [[FG-CONS.1.47.01]]. Where Machiavelli has the knowledge of particular things, Guicciardini has the notice a magistracy holds; he too speaks of knowing the particulars.
 

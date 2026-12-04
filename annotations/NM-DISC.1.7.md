@@ -5,6 +5,7 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "date not recorded, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+secondary_sources: "claude-opus-5-5, 2026-12-01: Dizionario Biografico citations in History notes; 2026-12-04: further Dizionario Biografico and Enciclopedia machiavelliana citations; see apparatus/bibliography.md"
 ---
 
 ## NM-DISC.1.7.01
@@ -33,13 +34,13 @@ model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026
 
 **Argument.** The modern counter-example. Florence had no ordinary way to vent the multitude's spirit against Francesco Valori, a citizen who stood as prince of the city; so he gathered supporters, his enemies thought of extraordinary paths, and it came to arms. What an accusation would have extinguished with damage to him alone cost many noble citizens.
 
-**History.** Francesco Valori led the party of Savonarola and was gonfaloniere in early 1497. In August 1497 five citizens condemned for conspiring to restore the Medici were refused their appeal to the Great Council and executed, Valori pressing for it. On 8 April 1498, when the crowd attacked San Marco, Valori was killed in the street by kinsmen of the executed men.
+**History.** Francesco Valori led the party of Savonarola and was gonfaloniere in early 1497. In August 1497 five citizens condemned for conspiring to restore the Medici were refused their appeal to the Great Council and executed, Valori pressing for it (Montevecchi 2014; Tripodi 2020). On 8 April 1498, when the crowd attacked San Marco, Valori was killed in the street by kinsmen of the executed men.
 
 ## NM-DISC.1.7.06
 
 **Argument.** The second modern case and the conclusion. Piero Soderini fell because Florence had no way to accuse the powerful: eight judges are too few, since the few act in the way of the few. With a proper court the citizens would either have accused him, if he lived ill, or not dared to move against him, if he did not; either way the appetite that caused the scandal would have ceased, and no Spanish army would have been fetched. Hence the general rule: when a party in a city calls in outside forces, one may believe the cause is in the city's bad orders, and the remedy is accusations before many judges, given reputation.
 
-**History.** Soderini, gonfaloniere for life from 1502, was brought down in August 1512, when the Spanish army of the Holy League, with Medici partisans, sacked Prato and Florence's government gave way; he went into exile and the Medici returned. Machiavelli lost his office that autumn. The eight are usually taken to be the Otto di Guardia, the magistracy of criminal justice.
+**History.** Soderini, gonfaloniere for life from 1502, was deposed in a coup at the end of August 1512, after the viceroy Cardona's troops sacked Prato, and in October was sentenced to exile (Zaccaria 2018); the Medici returned. Machiavelli lost his office that autumn. The eight are usually taken to be the Otto di Guardia, the magistracy of criminal justice.
 
 **Cross-reference.** "It is required that the judges be many" is the sentence Guicciardini takes up: "the judges want to be many, that is, more than fifty" [[FG-CONS.1.7.02]].
 

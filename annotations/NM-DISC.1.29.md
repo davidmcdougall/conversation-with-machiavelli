@@ -5,6 +5,7 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-10-18, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D316, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+secondary_sources: "claude-opus-5-5, 2026-12-04: Dizionario Biografico and Enciclopedia machiavelliana citations in History notes; see apparatus/bibliography.md"
 ---
 
 ## NM-DISC.1.29.01
@@ -33,7 +34,7 @@ model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026
 
 **Argument.** The second proof, from "our times". Consalvo won the Kingdom of Naples for Ferdinand of Aragon; Ferdinand came to Naples, took the men-at-arms and then the fortresses from him, and took him back to Spain, where he died unhonoured. Machiavelli's conclusion lands on the prince: the suspicion is so natural that princes cannot defend themselves from it, and cannot use gratitude to those who have won great acquisitions under their ensigns.
 
-**History.** Gonzalo Fernández de Córdoba, the Great Captain, defeated the French at Cerignola and the Garigliano in 1503 and governed Naples as viceroy. Ferdinand came in the autumn of 1506, left in June 1507 taking Gonzalo with him, and did not employ him again; Gonzalo died at Granada in 1515.
+**History.** Gonzalo Fernández de Córdoba, the Great Captain, defeated the French at Cerignola and the Garigliano in 1503 and governed Naples as viceroy (Fournel and Zancarini 2014). Ferdinand came in the autumn of 1506, left in June 1507 taking Gonzalo with him, and did not employ him again; Gonzalo died at Granada in 1515 (Fournel and Zancarini 2014).
 
 **Cross-reference.** Guicciardini answers that Ferdinand remunerated Gonzalo with states, had just suspicion of him, and that Consalvo lived on in Spain rich and most honoured [[FG-CONS.1.29.04]].
 
