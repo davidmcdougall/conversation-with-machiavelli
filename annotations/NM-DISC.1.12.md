@@ -5,6 +5,7 @@ cold_review: 2026-09-25, subagent with no access to the drafting work; web allow
 kinds: argument · term · history · cross-reference
 format: one "## <paragraph id>" section per paragraph; each note a "**Label.**" block; [[UNIT.ID]] renders as a link to that paragraph on the pair page
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+secondary_sources: "claude-opus-5-5, 2026-12-04 (third pass): Dizionario Biografico, Enciclopedia machiavelliana and other Treccani citations in History notes; see apparatus/bibliography.md"
 ---
 
 ## NM-DISC.1.12.01
@@ -43,7 +44,7 @@ model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026
 
 **Argument.** The mechanism of the second charge, in two halves that must be read together: the Church was not powerful enough, nor of enough *virtù*, to unify Italy itself, and not so weak that it could not summon "a powerful one" to defend it against anyone in Italy who had grown too powerful. The claim that no province was ever "united or happy" except under one republic or one prince is the premise Guicciardini takes apart [[FG-CONS.1.12.02]].
 
-**History.** Charlemagne, at the call of Pope Adrian I, conquered the Lombard kingdom in 773–74. In Machiavelli's own time the League of Cambrai (December 1508), which Julius II joined in 1509, broke Venetian power on the mainland at Agnadello; in 1512 the French were driven out of Lombardy with Swiss arms.
+**History.** Charlemagne, at the call of Pope Adrian I, conquered the Lombard kingdom in 773–74 (Bertolini 2000). In Machiavelli's own time the League of Cambrai (December 1508), which Julius II joined in 1509, broke Venetian power on the mainland at Agnadello (Valeri 2014); in 1512 the French were driven out of Lombardy with Swiss arms (Zanzi 2014).
 
 **Cross-reference.** Guicciardini restates the mechanism and grants it [[FG-CONS.1.12.01]], with two shifts: the Church's strength becomes the credit religion gave it, its weakness the lack of arms of its own; and it summons foreign princes against whoever would oppress Italy, not to defend itself.
 

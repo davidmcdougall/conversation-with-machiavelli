@@ -5,7 +5,7 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-11-23, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D491)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
-secondary_sources: "claude-opus-5-5, 2026-12-04: Dizionario Biografico and Enciclopedia machiavelliana citations in History notes; see apparatus/bibliography.md"
+secondary_sources: "claude-opus-5-5, 2026-12-04: Dizionario Biografico and Enciclopedia machiavelliana citations in History notes; 2026-12-04 (third pass): Dizionario Biografico, Enciclopedia machiavelliana and other Treccani citations in History notes; see apparatus/bibliography.md"
 ---
 
 ## NM-DISC.2.24.01
@@ -50,7 +50,7 @@ Two reasons follow. First, the fortresses make the ruler more audacious and viol
 
 **Argument.** If a fortress is to help recover a lost state, where the fortress alone remains, an army is needed to assail the one who drove you out; with that army you would recover the state in any case, fortress or no, and the more readily as men would be more your friends, not having been ill-treated through the fortress's haughtiness. Experience shows that the fortress of Milan brought neither the Sforza nor the French any advantage in their adverse times, but to all much damage and ruin, since by it they thought of no more honest way of holding the state.
 
-**History.** The castle passed to the French in 1499, surrendered by its castellan, back to the Sforza in 1512-13, and to Francis I in 1515 (the editor's summary).
+**History.** The castle passed to the French in 1499, surrendered by its castellan, back to the Sforza in 1513, and to Francis I in 1515 (the editor's summary; Benzoni 2008 for 1513 and 1515).
 
 **Cross-reference.** Guicciardini counts recovery among the fortress's uses and answers Machiavelli's point with a "not always" that his Brescia example turns against him: by *virtù* of the fortress the lost town is not always recovered, but it has sometimes been [[FG-CONS.2.24.02]]; and where it is not, the fear of the fortress holds the enemy until it is taken, an interval that can benefit the one assailed (the editor's reading of the answer).
 
@@ -58,7 +58,7 @@ Two reasons follow. First, the fortresses make the ruler more audacious and viol
 
 **Argument.** Three modern examples: two rulers who unmade fortresses on their return, and a pope who built one and lost it. Guidobaldo of Urbino, returning to a state from which Cesare Borgia had driven him, had all the fortresses of the province ruined: loved by men, he did not want them in respect of them, and against enemies he saw he could not defend them without an army in the field. Julius II built a fortress in Bologna after driving out the Bentivoglio, and afterwards had the people despoiled, it being ill-treated by a governor of his; so it rebelled and he lost the fortress at once; carrying himself otherwise, it would have helped him. Niccolò Vitelli, returning from exile to his fatherland, at once unmade two fortresses Sixtus IV had built there, judging that the benevolence of the people, not the fortress, was to keep him in his state.
 
-**History.** Guidobaldo da Montefeltro was driven out by Cesare Borgia in 1502; the "accident" that let him return is, in the editor's reading, Alexander VI's death in 1503, though he had come back briefly in October 1502 (Benzoni 2004). Julius II took Bologna in 1506 and built a fortress at the Porta Galliera; it was lost and razed when the Bentivoglio returned in 1511; the governor is usually taken to be the legate, Cardinal Alidosi (the editor's identification). Niccolò Vitelli returned to Città di Castello in 1482 (the editor's date). *The Prince*, chapter 20, gives the examples of Vitelli and Guidobaldo (the editor's reference).
+**History.** Guidobaldo da Montefeltro was driven out by Cesare Borgia in 1502; the "accident" that let him return is, in the editor's reading, Alexander VI's death in 1503, though he had come back briefly in October 1502 (Benzoni 2004). Julius II took Bologna in 1506 (Irace 2014) and built a fortress at the Porta Galliera; it was lost and razed when the Bentivoglio returned in 1511; the governor is usually taken to be the legate, Cardinal Alidosi (the editor's identification). Niccolò Vitelli returned to Città di Castello in 1482 (Licciardello 2020). *The Prince*, chapter 20, gives the examples of Vitelli and Guidobaldo (the editor's reference).
 
 **Cross-reference.** Guicciardini sets aside "the example of Duke Guido, of Ottaviano and of the others": their authority is not enough to confound that of so many who have built fortresses [[FG-CONS.2.24.03]]. "Assassinare" is taken in its old sense of despoiling, and the 1554 makes the governor the agent (variant note).
 
@@ -66,7 +66,7 @@ Two reasons follow. First, the fortresses make the ruler more audacious and viol
 
 **Argument.** The freshest and most notable example, apt to show the inutility of building fortresses and the utility of unmaking them, is Genoa. After its rebellion of 1507 Louis XII came in person, recovered it, and built a fortress stronger than any known, set on a point of hill over the sea, the Codefa, commanding the port and much of the town. In 1512, the French driven from Italy, Genoa rebelled notwithstanding the fortress; Ottaviano Fregoso took the state, reduced the fortress by hunger in sixteen months, and, against the counsel of many that he keep it as a refuge, ruined it, knowing that the will of men, not fortresses, keeps princes in their states. He has held Genoa on his *virtù* and prudence: where a thousand foot used to change its state, ten thousand have not shaken him. So unmaking the fortress has not harmed Ottaviano, and making it did not defend the king, who could recover Genoa without a fortress when he could come into Italy with an army, and could not hold it with one when he could not. The paragraph closes on parallel antitheses: expense and shame for the king, glory and use for Ottaviano.
 
-**History.** The fortress is the Briglia, begun by Louis XII on the Capo di Faro in 1507 and surrendered to Ottaviano Fregoso in 1514 (the editor's identification and dates). Ottaviano was doge of Genoa from 1513 and then governor for Francis I until 1522 (Brunelli 1998); "he has held it and holds it" places the writing within those years, and .14's "nearest times" of 1517 agrees (the editor's reading). Machiavelli's account passes over Giano Fregoso, doge in 1512-13 before Ottaviano (the editor's note; Brunelli 1998).
+**History.** The fortress is the Briglia, begun by Louis XII on the Capo di Faro in 1507 and surrendered to Ottaviano Fregoso in 1514 (Moretti 2014 for the identification; the builder, place, dates and surrender are the editor's). Ottaviano was doge of Genoa from 1513 and then governor for Francis I until 1522 (Brunelli 1998); "he has held it and holds it" places the writing within those years, and .14's "nearest times" of 1517 agrees (the editor's reading). Machiavelli's account passes over Giano Fregoso, doge in 1512-13 before Ottaviano (the editor's note; Brunelli 1998).
 
 **Cross-reference.** Guicciardini's "Ottaviano" in the reply is this example, set aside with Guidobaldo's [[FG-CONS.2.24.03]].
 
@@ -74,7 +74,7 @@ Two reasons follow. First, the fortresses make the ruler more audacious and viol
 
 **Argument.** The second sub-case: republics that build fortresses not in the fatherland but in the towns they acquire. If France and Genoa were not enough, Florence and Pisa suffice: the Florentines built fortresses to hold Pisa and did not see that a city always hostile to them, that had lived free and has liberty for refuge in rebellion, had to be held the Roman way, made a companion or unmade. The fortresses' *virtù* was seen when Charles VIII came: they were given up to him through the little faith of their guards or fear of worse; without them the Florentines would not have rested their hold on Pisa upon them, the king could not have taken it that way, and the ways that had kept Pisa until then would perhaps have sufficed.
 
-**History.** Charles VIII entered Pisa in November 1494; the Florentine fortresses there had been handed to him, and Pisa's revolt followed (the editor's summary). Florence recovered Pisa only in 1509.
+**History.** Charles VIII entered Pisa in November 1494; the Florentine fortresses there had been handed to him, and Pisa's revolt followed (the November date is the editor's; Fournel and Zancarini 2014a for the fortresses; Ieva 2014 for the revolt). Florence recovered Pisa only in 1509 (Ieva 2014).
 
 **Cross-reference.** Guicciardini's "subject city", which by the rein of the fortress cannot think of rebellion unless it sees a foreign army hostile to the prince in the province, answers this case; Charles VIII's coming is such an army, in the editor's reading [[FG-CONS.2.24.02]].
 
@@ -96,7 +96,7 @@ Two reasons follow. First, the fortresses make the ruler more audacious and viol
 
 **Argument.** Brescia. It seldom happens that a fortress left in your hands when the town rebels has a large army near, as the French had: Gaston de Foix, at Bologna, understanding the loss, went without delay, arrived in three days and recovered the town through the fortress. So the fortress of Brescia also needed a Foix and a French army to succour it in three days; the example does not outweigh the contrary ones, since in the wars of these times many fortresses have been taken and retaken with the same fortune as the open country, in Lombardy, Romagna, the Kingdom of Naples and all Italy.
 
-**History.** Brescia rose for Venice in early February 1512; Gaston de Foix marched from Bologna, entered by the castle, and retook and sacked the town on 19 February; he fell at Ravenna in April (the editor's dates).
+**History.** Brescia rose for Venice in early February 1512; Gaston de Foix marched from Bologna, entered by the castle, and retook and sacked the town on 19 February; he fell at Ravenna in April (the entry by the castle, the sack and the date of 19 February are the editor's; Russo 1932; Fournel and Zancarini 2014d).
 
 **Cross-reference.** Guicciardini cites the same case for the other side: Foix, though with a powerful army, could not have recovered Brescia had he not been let in through the fortress [[FG-CONS.2.24.02]]. The case is the objector's, which Machiavelli answers; Guicciardini turns it back: there the fortress needed the army, here the army needed the fortress. Machiavelli's "seldom" and Guicciardini's "sometimes" meet on one event (the editor's reading).
 

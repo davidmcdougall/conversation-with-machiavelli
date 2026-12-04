@@ -5,6 +5,7 @@ cold_review: 2026-09-27, subagent with no access to the drafting work; web allow
 kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 model: {drafting: "Claude Opus 5.5 (model of the session that first committed this file, 201eb14; drafting step not separately recorded)", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+secondary_sources: "claude-opus-5-5, 2026-12-04 (third pass): Dizionario Biografico, Enciclopedia machiavelliana and other Treccani citations in History notes; see apparatus/bibliography.md"
 ---
 
 ## NM-DISC.1.1.01
@@ -17,7 +18,7 @@ model: {drafting: "Claude Opus 5.5 (model of the session that first committed th
 
 ## NM-DISC.1.1.03
 
-**History.** Theseus was credited with the synoecism of Athens, drawing the villages of Attica into one city. Venice was held to have begun with refugees from the mainland settling the lagoon islands during the barbarian invasions of the fifth and sixth centuries.
+**History.** Theseus was credited with the synoecism of Athens, drawing the villages of Attica into one city (Pincelli 2014). Venice was held to have begun with refugees from the mainland settling the lagoon islands during the barbarian invasions of the fifth and sixth centuries.
 
 ## NM-DISC.1.1.04
 

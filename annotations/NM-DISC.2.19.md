@@ -5,13 +5,14 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-11-22, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D483)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+secondary_sources: "claude-opus-5-5, 2026-12-04 (third pass): Dizionario Biografico, Enciclopedia machiavelliana and other Treccani citations in History notes; see apparatus/bibliography.md"
 ---
 
 ## NM-DISC.2.19.01
 
 **Argument.** The chapter opens on "these opinions contrary to the truth", which in the editor's reading are the opinions of the chapter before, II.18, that set cavalry above infantry. They rest on the ill examples of corrupted centuries, and they make men not think of deviating from the accustomed ways: thirty years back no Italian could have been persuaded that ten thousand foot could fight and vanquish ten thousand horse and as many foot on a plain, as the example of Novara, cited more times, shows.
 
-**History.** Novara is the battle of June 1513, where Swiss infantry routed a French army with its men-at-arms (the editor's identification). "Thirty years back" sets the persuasion before the French descent of 1494, if the chapter was written about 1517, as is usually supposed (the editor's dating).
+**History.** Novara is the battle of June 1513, where Swiss infantry routed a French army with its men-at-arms (the editor's identification; Benzoni 2008; Zanzi 2014). "Thirty years back" sets the persuasion before the French descent of 1494, if the chapter was written about 1517, as is usually supposed (the editor's dating).
 
 **Cross-reference.** Guicciardini does not take up infantry or cavalry; his reply begins from Machiavelli's Florence and Venice (.08) [[FG-CONS.2.19.01]].
 
@@ -43,7 +44,7 @@ model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026
 
 **Argument.** In the same times certain communities subject to the Duke of Austria rebelled, Filiburgo and the Swiss among them, and grew until, far from returning under Austria's yoke, they are held in fear by all their neighbours. The province is partitioned into Swiss, republics which they call Free Lands, princes and emperor. What keeps wars from arising among so many diversities of living, or from lasting, is the emperor's sign: without forces, he has such reputation that, as mediator, he extinguishes at once every scandal. The greatest and longest wars have been between the Swiss and the Duke of Austria; though emperor and duke have for many years been one, he has never overcome the Swiss, with whom there has been no accord but by force; nor has the rest of Germany given him many aids, the communities because they do not know how to offend those who wish to live free as they do, the princes because some are poor and some envy his power.
 
-**History.** The emperors were Habsburg dukes of Austria from 1438 (the editor's note); Maximilian's war with the Swiss, ended at Basel in 1499, is the editor's example. "Filiburgo" is taken here for Fribourg (the editor's identification; the 1554 prints `Filiborg`).
+**History.** The emperors were Habsburg dukes of Austria from 1438 (the editor's note); Maximilian's war with the Swiss (Zanzi 2014 for the Habsburg defeat of 1499), ended at Basel in 1499, is the editor's example. "Filiburgo" is taken here for Fribourg (the editor's identification; the 1554 prints `Filiborg`).
 
 ## NM-DISC.2.19.07
 
@@ -55,7 +56,7 @@ model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026
 
 **Argument.** Whoever governs himself otherwise seeks his death and ruin, for acquisitions are damaging in a thousand ways and for many causes, because empire and not forces go very well together; whoever acquires empire and not forces, it is fitting that he go to ruin. He cannot acquire forces who grows poor in wars, even victorious ones, putting in more than he draws out. So the Venetians and Florentines have been much weaker holding Lombardy and Tuscany than when the one was content with the sea and the other with six miles of borders: all has arisen from wishing to acquire without knowing the way, and they merit the more blame because they had the Romans' example, where the Romans, through their own prudence, found the way without one.
 
-**History.** Venice's dominion on the mainland was checked at Agnadello in 1509; Florence's wars for Pisa ran from 1494 to 1509 (the editor's examples, not Machiavelli's).
+**History.** Venice's dominion on the mainland was checked at Agnadello in 1509 (Ruggiero 2014); Florence's wars for Pisa ran from 1494 to 1509 (Ieva 2014) (the editor's examples, not Machiavelli's).
 
 **Cross-reference.** This is the paragraph Guicciardini answers most directly. He asks who doubts that Florence and Venice would be weaker within small borders than they are, and sets out what dominion gives them; he grants that a republic with arms of its own makes more capital of acquisitions, but will not grant that a disarmed one grows weaker the more it acquires [[FG-CONS.2.19.01]]. In the editor's reading, his "weakness and not power" answers "empire and not forces" here, and his Venice "without dominion on land and at sea" answers the Venice "content with the sea" and goes beyond it: Machiavelli takes away the land, not the sea.
 

@@ -5,13 +5,14 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "date not recorded, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+secondary_sources: "claude-opus-5-5, 2026-12-04 (third pass): Dizionario Biografico, Enciclopedia machiavelliana and other Treccani citations in History notes; see apparatus/bibliography.md"
 ---
 
 ## NM-DISC.1.5.01
 
 **Argument.** The question I.4 left behind. The tumults gave Rome its tribunes, and the tribunes were the guard of its liberty (I.4 .05); now Machiavelli asks where such a guard is better placed. Every republic has great men and popular men — the two humours of I.4 (I.4 .02) — and founders have chosen both ways: Sparta and Venice gave the guard to the nobles, Rome to the plebs. Guicciardini's reply begins by saying he does not understand the question [[FG-CONS.1.5.01]].
 
-**History.** Sparta and Venice, whose Great Council became hereditary with the closing (*Serrata*) of 1297, were the standing examples of the aristocratic republic; Rome's tribunate was the example of the other kind. Machiavelli names no Spartan institution.
+**History.** Sparta and Venice, whose Great Council became hereditary with the closing (*Serrata*) of 1297, were the standing examples of the aristocratic republic; Rome's tribunate was the example of the other kind (Descendre 2014 for Venice and Rome; the hereditary council and the label "aristocratic" are the editor's). Machiavelli names no Spartan institution.
 
 ## NM-DISC.1.5.02
 

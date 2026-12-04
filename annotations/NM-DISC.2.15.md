@@ -5,6 +5,7 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-11-22, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D475)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+secondary_sources: "claude-opus-5-5, 2026-12-04 (third pass): Dizionario Biografico, Enciclopedia machiavelliana and other Treccani citations in History notes; see apparatus/bibliography.md"
 ---
 
 ## NM-DISC.2.15.01
@@ -47,7 +48,7 @@ model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026
 
 **Argument.** Machiavelli turns to Florence. Had the Florentines noted this text, they would have been spared many damages and vexations at the passage of Louis XII against Lodovico of Milan. Louis sought an accord; the Florentine orators agreed with him that Florence stand neutral and that he was to maintain the city in its state and take it into protection, with a month to ratify. Whoever, through little prudence, favoured Lodovico deferred the ratification until Louis was on the point of victory, and then he refused it, as one who knew the Florentines had come to his friendship forced, not of their will. It cost Florence much money, and it was about to lose its state, as later, another time, befell it for a similar cause. The course was the more damnable because it did not even serve Lodovico (`ancora`, "even"; the editor's reading, "yet" being possible), who, had he won, would have shown many more signs of enmity to the Florentines than the King did. In the editor's reading, the case shows the rubric's second half, harmful slowness, which .07 assigns to "this weakness"; the delay is laid on whoever favoured Lodovico, not on the city as a whole.
 
-**History.** Louis XII's descent on Milan was in 1499; Florence's agreement with him and its delayed ratification belong to the same year, when Machiavelli was secretary of the Second Chancery (the editor's account). The "other time" is very probably 1512 (the editor's identification): the republic, which had not joined the Holy League, fell to the League's Spanish army, and the Medici returned. Machiavelli does not name it.
+**History.** Louis XII's descent on Milan was in 1499 (Descendre et al. 2014); Florence's agreement with him and its delayed ratification belong to the same year, when Machiavelli was secretary of the Second Chancery (the editor's account). The "other time" is very probably 1512 (the editor's identification): the republic, which had not joined the Holy League, fell to the League's Spanish army, and the Medici returned (Zaccaria 2018; Jodogne and Benzoni 2004). Machiavelli does not name it.
 
 **Cross-reference.** In the editor's reading, this neutrality is a case for Guicciardini's distinction: standing neutral can also proceed from resolution, not from suspension; from suspension it is reprehensible, from resolution it can be both useful and pernicious, according to the quality of the cases, which he says is not now his matter [[FG-CONS.2.15.01]]. He does not name the Florentine case.
 

@@ -117,6 +117,26 @@ dates. Per-unit text versions are in each unit's front matter.
   the Lucca war ended in 1432, not 1433 (Machiavelli I.8). Volume and pages
   were added for Kent 2009 (pp. 36–43) and Zaccaria 2018 (pp. 83–86).
 
+### Secondary literature in the commentary: third pass (claude-opus-5-5, 2026-12-04)
+
+- Twenty-two History notes in eleven pairs now cite 24 more entries, each
+  read in full online and checked by a separate reader: FG I.2, I.30, II.12,
+  II.24 and Machiavelli I.1, I.5, I.6, I.12, I.23, II.12, II.15, II.19,
+  II.24. Most are *Enciclopedia machiavelliana* and *Dizionario Biografico*
+  entries, with one *Enciclopedia dei Papi* and one *Enciclopedia Italiana*
+  entry. Where an entry covers only part of a sentence, the note now says
+  which part is the editor's.
+- One date was corrected to what the entry says: the castle of Milan returned
+  to the Sforza in 1513, not 1512–13 (Machiavelli II.24).
+- The four Fournel and Zancarini entries are cited as 2014a–d, so the
+  citation in Machiavelli I.29 is now 2014b.
+- Every *Enciclopedia machiavelliana* row has its volume (vol. 1 A–H,
+  vol. 2 I–Z). Pages are still to add.
+- Entries that disagree with a note are recorded in the bibliography, and
+  those notes are unchanged: Valori's death (Machiavelli I.7), Philip I's
+  death (FG I.29), Guidobaldo's fortresses (FG II.24) and Venice's recovery
+  after 1509 (Machiavelli I.6, FG II.19).
+
 ## 0.3 — 2026
 
 Released as `v0.3.0`: 38 of 39 pairs published (76 of 78 units). III.24 is

@@ -720,8 +720,11 @@ def find_end(needle, raw):
             tries += [w, w[:4], w[-4:]]
     # a word-list lemma ("mancando, manchino"): any one of its words, if it
     # occurs once in the paragraph
-    tries += [[x] for x in sorted({x for p in pieces for x in re.findall(r"[^\W\d_]{4,}", fold(p))},
-                                  key=len, reverse=True)]
+    # longest first; equal lengths, the word nearer the lemma's end first, so
+    # the order never depends on set iteration (PYTHONHASHSEED)
+    words = [x for p in pieces for x in re.findall(r"[^\W\d_]{4,}", fold(p))]
+    tries += [[x] for x in sorted(dict.fromkeys(words),
+                                  key=lambda x: (-len(x), -words.index(x)))]
     for w in tries:
         pat = r'(?<![^\W\d_])' + r'[\W\d_]+'.join(map(re.escape, w)) + r'(?![^\W\d_])'
         hits = list(re.finditer(pat, f))

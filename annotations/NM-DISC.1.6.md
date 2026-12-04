@@ -5,6 +5,7 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "date not recorded, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+secondary_sources: "claude-opus-5-5, 2026-12-04 (third pass): Dizionario Biografico, Enciclopedia machiavelliana and other Treccani citations in History notes; see apparatus/bibliography.md"
 ---
 
 ## NM-DISC.1.6.01
@@ -17,7 +18,7 @@ model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026
 
 **Argument.** Venice first. Its form was given by chance more than by prudence: the first settlers, once numerous enough to need laws, ordered a government and closed it to later comers, and the names gentlemen and commoners came afterwards. It stayed quiet because no one already there was excluded, and those who came later had neither cause (nothing was taken from them) nor convenience (they were kept from any office that carried authority), and were never many enough to outnumber the governors.
 
-**History.** The closing Machiavelli describes is the *Serrata* of the Great Council, begun in 1297 and completed by stages into the 1320s, which made membership hereditary in the families admitted; the "gentlemen" are the patricians inscribed in it. It did not admit everyone then living in Venice, as Machiavelli's account has it.
+**History.** The closing Machiavelli describes is the *Serrata* of the Great Council, begun in 1297 (Descendre 2014) and completed by stages into the 1320s, which made membership hereditary in the families admitted; the "gentlemen" are the patricians inscribed in it. It did not admit everyone then living in Venice, as Machiavelli's account has it (Descendre 2014).
 
 **Cross-reference.** Venice settled on its rocks "for the causes stated above": the flight from barbarian invasion in I.1 (I.1 .03).
 
@@ -37,7 +38,7 @@ model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026
 
 **Argument.** Rome could have copied Sparta's king for life and small senate, but not its small citizen body, and so the copy would have done little for union. Whoever founds a republic must first choose: expansion, and then order it like Rome and accept the tumults; or narrow bounds, and then order it like Sparta or Venice and forbid it to acquire, because acquisitions on a weak foundation ruin it. Sparta and Venice both expanded and both fell at a touch.
 
-**History.** Sparta's hegemony after the Peloponnesian War broke when Thebes, freed by Pelopidas in 379 BC, defeated it at Leuctra in 371. Venice's mainland empire, built through the fifteenth century, collapsed after Agnadello (14 May 1509), when the French army of the League of Cambrai routed its own in a single day; Venice recovered most of its mainland by 1517; Machiavelli calls it "one battle", as in *Principe* 12.
+**History.** Sparta's hegemony after the Peloponnesian War broke when Thebes, freed by Pelopidas in 379 BC, defeated it at Leuctra in 371. Venice's mainland empire, built through the fifteenth century, collapsed after Agnadello (14 May 1509), when the French army of the League of Cambrai routed its own in a single day (Ruggiero 2014); Venice recovered most of its mainland by 1517; Machiavelli calls it "one battle", as in *Principe* 12.
 
 **Cross-reference.** The choice between a republic that would "make an empire" and one content to maintain itself restates I.5's verdict (I.5 .04), which promised that "the following chapter" would give the causes.
 

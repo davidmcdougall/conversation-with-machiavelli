@@ -5,6 +5,7 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-10-16, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D244, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+secondary_sources: "claude-opus-5-5, 2026-12-04 (third pass): Dizionario Biografico, Enciclopedia machiavelliana and other Treccani citations in History notes; see apparatus/bibliography.md"
 ---
 
 ## NM-DISC.1.23.01
@@ -35,6 +36,6 @@ model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026
 
 **Argument.** A very fresh example. In 1515, when Francis I came to recover Lombardy, his opponents founded their hopes on the Swiss holding the passes. The king left aside the two or three places they guarded and came by another, unknown path, and was in Italy before they had foreseen it; the Swiss, frightened, withdrew into Milan, and all Lombardy went over to the French, having lost the opinion that the mountains would stop them.
 
-**History.** In August 1515 the Swiss, fighting for Duke Massimiliano Sforza and the league that supported him, held Susa and the main Alpine roads. On the advice of Gian Giacomo Trivulzio the French army crossed by the Col de l'Argentière (Larche) and came down the Stura valley, hauling its artillery over a route thought impassable; a French force under La Palice surprised and captured Prospero Colonna, commanding the league's cavalry, at Villafranca. The Swiss fell back towards Milan, and part of them came to terms with the French; the rest fought and were beaten at Marignano on 13-14 September. Machiavelli stops before the battle, with the withdrawal into Milan and the defection of the Lombard peoples.
+**History.** In August 1515 the Swiss, fighting for Duke Massimiliano Sforza and the league that supported him, held Susa and the main Alpine roads. On the advice of Gian Giacomo Trivulzio the French army crossed by the Col de l'Argentière (Larche; Petrucci 1982; Benzoni 2008) and came down the Stura valley, hauling its artillery over a route thought impassable; a French force under La Palice surprised and captured Prospero Colonna, commanding the league's cavalry, at Villafranca (Petrucci 1982 for the capture there; his command and La Palice are the editor's). The Swiss fell back towards Milan, and part of them came to terms with the French; the rest fought and were beaten at Marignano on 13-14 September (Benzoni 2008 for the terms and the battle of 13 September; the line of retreat and the second day are the editor's). Machiavelli stops before the battle, with the withdrawal into Milan and the defection of the Lombard peoples.
 
 **Cross-reference.** Guicciardini disputes the account of the crossing, which he says costs the defender nothing, and carries the story on to Marignano.

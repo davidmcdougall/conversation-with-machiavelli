@@ -5,6 +5,7 @@ cold_review: 2026-09-28, subagent with no access to the drafting work; web allow
 kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+secondary_sources: "claude-opus-5-5, 2026-12-04 (third pass): Dizionario Biografico, Enciclopedia machiavelliana and other Treccani citations in History notes; see apparatus/bibliography.md"
 ---
 
 ## FG-CONS.1.2.01
@@ -29,7 +30,7 @@ model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026
 
 **Argument.** The senate gets the longest treatment. Its members are to be drawn from everyone eligible for office, not from set families, many in number and for life, so that others hope to enter it and bear it. It is to deliberate war, peace and foreign affairs, but not to create magistrates, above all those with criminal jurisdiction or charge of the revenues, nor to make law without the people. Machiavelli credits Rome's perfection to the disunion of plebs and senate [[NM-DISC.1.2.09]]; Guicciardini traces all its seditions to optimates drawn from the patricians alone.
 
-**History.** Guicciardini had proposed a similar frame for Florence in the *Discorso di Logrogno*, written in Spain in August 1512: a gonfaloniere for life, as Florence already had in Soderini; the Great Council to elect the magistrates; and a senate of the ablest citizens to prepare laws and handle the weightiest business.
+**History.** Guicciardini had proposed a similar frame for Florence in the *Discorso di Logrogno*, written in Spain in August 1512 (Jodogne and Benzoni 2004; Cutinelli-Rendina 2014; the month is the editor's): a gonfaloniere for life, as Florence already had in Soderini; the Great Council to elect the magistrates; and a senate of the ablest citizens to prepare laws and handle the weightiest business.
 
 **History.** Sparta's council of elders, the gerousia, was twenty-eight men over sixty, elected for life from the full citizens; Aristotle (*Politics* 2.9, 5.6) thought its election narrow. Guicciardini's "whole body of the city" is generous to it.
 
