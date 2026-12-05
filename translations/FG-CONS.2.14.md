@@ -13,8 +13,11 @@ rubric_en: "Men deceive themselves many times, believing with humility to vanqui
 rubric_source: Canestrini 1857, printed p. 67 — his setting of the chapter title over the reply
 translated: 2026-11-21
 open_for_david: none
-standfirst: "Machiavelli holds that humility often harms; therefore a prince with one enemy must never yield a thing by agreement unless he can, or believes he can, hold it, since yielding from fear usually does not avert the war, and should arm at once even when weaker. Guicciardini finds this in part contrary to Machiavelli's own counsel to temporize in dangers, and therefore distinguishes. With forces not equal to the enemy's, it is better to come to terms, even giving something up, than to court ruin at once, since time can bring events that meet the danger. When they are equal or almost equal, even though war is dangerous and difficult, the first loss of reputation matters so much that one should be loath to yield, as Thucydides' Pericles argues."
-model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
+standfirst: "Machiavelli holds that humility often harms, so a prince should never yield a thing by agreement unless he can hold it, and should arm at once even when weaker. Guicciardini finds this in part contrary to Machiavelli's own counsel to temporize in danger. He distinguishes: when weaker, come to terms and gain time; when equal or almost equal, be loath to yield, as Pericles argued."  # D264 as amended by D516
+gist: "Should a weaker state yield, or fight to keep its reputation?"
+move: "distinguishes"
+themes: "war, statecraft"
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes; claude-opus-5-5, 2026-12-05, review pass 5: editor's summary cut to three sentences ending with the move; gist, move, themes added"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Consideration on chapter XIV

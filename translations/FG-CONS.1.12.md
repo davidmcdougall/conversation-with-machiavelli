@@ -13,8 +13,12 @@ rubric_en: "Of how much importance it is to take account of religion, and how It
 rubric_source: Canestrini 1857, printed p. 27 — his own setting of the chapter title over the reply, not the 1824 Discorsi rubric
 translated: 2026-09-18; revised 2026-09-25 against the Canestrini re-establishment (FG-CONS-I12-F001)
 open_for_david: none — O06, O07, O12, O13, F002 ruled 2026-09-25 (apparatus/decision-log.md D40–D42, D47)
-standfirst: "Machiavelli holds that a state must keep its religion uncorrupted, and charges the Roman Church with destroying Italy's devotion by its court's wicked examples and, too weak to rule Italy yet strong enough to keep it divided, with causing its ruin. Guicciardini says no ill can be spoken of the Roman court that it does not deserve worse, and believes the Church has kept Italy from becoming a monarchy, but he does not know whether that was felicity or infelicity. Under a republic, one city's rule would have been calamity for the rest; divided Italy, though it has suffered, has had flourishing cities a republic would have denied it, so he judges such a monarchy more unhappy than happy. Nor has Italy ever been easily brought under one rule. Therefore, if the Church has opposed monarchies, he does not readily concur that this has been Italy's misfortune."
-model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
+standfirst: "Machiavelli holds that a state must keep its religion uncorrupted, and charges the Roman Church with destroying Italy's devotion and, too weak to rule Italy, keeping it divided. Guicciardini says the Roman court deserves every ill spoken of it, and believes the Church has kept Italy from monarchy, but does not know whether that was a misfortune. He distinguishes: divided, Italy kept its flourishing cities, and he does not readily concur."  # D264 as amended by D516
+gist: "Has the Roman Church ruined Italy by keeping it divided?"
+move: "distinguishes"
+themes: "religion, florence"
+start_here: 2
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes; claude-opus-5-5, 2026-12-05, review pass 5: editor's summary cut to three sentences ending with the move; gist, move, themes added"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Consideration on chapter XII

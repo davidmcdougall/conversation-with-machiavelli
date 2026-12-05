@@ -13,8 +13,11 @@ rubric_en: "That one must not put in danger all the fortune and not all the forc
 rubric_source: Canestrini 1857, printed p. 35 — his setting of the chapter title over the reply, without a terminal stop
 translated: 2026-10-16
 open_for_david: none
-standfirst: "Machiavelli holds it never wise to risk all one's fortune without all one's forces, as Tullus and Mettius did by staking their cities on three champions, and as those almost always do who guard passes where they cannot keep all their forces. Guicciardini does not believe the conclusion, most true though it is, condemns the Albans and Romans: what each took from itself it took from the other, and it is credible they knew themselves equal; presupposing that equality, he does not see that the choice can be blamed. Guarding passes, he believes, needs a good eye, weighing whether the pass can be held, whether costing the enemy time matters, and whether one trusts one's forces in open country; few captains have tried it, not for fear of the risk, but because it is difficult."
-model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
+standfirst: "Machiavelli holds it unwise to risk all one's fortune without all one's forces, as Rome and Alba did with three champions, and as those who guard passes almost always do. Guicciardini does not believe the conclusion, most true though it is, condemns the champions, since each side risked as much as the other. He distinguishes: guarding a pass needs a good eye, and can be laudable."  # D264 as amended by D516
+gist: "Was it folly to stake a war on three champions, or to guard the mountain passes?"
+move: "distinguishes"
+themes: "war, rome"
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes; claude-opus-5-5, 2026-12-05, review pass 5: editor's summary cut to three sentences ending with the move; gist, move, themes added"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Consideration on chapter XXIII of Book I

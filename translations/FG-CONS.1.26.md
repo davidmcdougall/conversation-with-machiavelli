@@ -13,8 +13,11 @@ rubric_en: "A new prince, in a city or province taken by him, must make every th
 rubric_source: Canestrini 1857, printed p. 40 — his setting of the chapter title over the reply; its stop faint
 translated: 2026-10-17
 open_for_david: none — O29 ruled 2026-10-17 as D287
-standfirst: "Machiavelli holds that a new prince who does not turn to civil life does best to make everything new: the methods are most cruel, but whoever rejects the good path and would keep his state should take the other. Guicciardini sorts the cases by the people: where a change of prince matters little and lawful rule is unfamiliar, strong remedies are unnecessary; where the inclination is contrary, a kingdom long under one line one could hope to win by good treatment, but a people inclined to liberty requires them. Therefore what benefits can win should be won, since violent remedies, though they secure, weaken, above all a prince without his own arms; therefore the prince needs the spirit for extraordinary remedies when necessary, and the prudence to miss no chance for humanity and benefits, not taking as an absolute rule what Machiavelli says, who always liked such remedies beyond measure."
-model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
+standfirst: "Machiavelli holds that a new prince who will not turn to civil life does best to make everything new, by methods most cruel. Guicciardini sorts the cases by the people's inclination: a people used to liberty requires strong remedies, but even then what benefits can win should be won. He distinguishes, and will not take as an absolute rule what the writer always liked beyond measure."  # D264 as amended by D516
+gist: "Must a new prince make everything new, by the cruellest means?"
+move: "distinguishes"
+themes: "tyranny, statecraft"
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes; claude-opus-5-5, 2026-12-05, review pass 5: editor's summary cut to three sentences ending with the move; gist, move, themes added"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Consideration on chapter XXVI of Book I

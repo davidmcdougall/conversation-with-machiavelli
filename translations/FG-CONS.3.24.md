@@ -13,8 +13,11 @@ rubric_en: "The prolongation of commands made Rome servile."
 rubric_source: Canestrini 1857, printed p. 78 — his setting of the chapter title over the reply
 translated: 2026-11-25
 open_for_david: O50
-standfirst: "Machiavelli holds that the prolongation of commands in time made Rome servile, because fewer men were trained in command and a long-serving commander won his army to himself. Guicciardini has no doubt that prorogation was a great occasion for anyone wishing to seize the republic, but holds that the chief foundation of the ills was the city's corruption, which bred the bloody divisions that lead free peoples to tyranny, and the extraordinary prorogations themselves; Sulla's command had not been prorogued when he first fought Marius. He therefore concludes that prorogation was useful and holy while Rome was uncorrupt, and that once it was corrupt civil wars arose even without it; and, it can be concluded, without it Caesar and the others would not have lacked the will or the means to trouble the republic another way."
-model: {drafting: "claude-opus-5-5", cold_review: "claude-opus-5-5", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011
+standfirst: "Machiavelli holds that the prolongation of commands made Rome servile, since a long-serving commander won his army to himself. Guicciardini has no doubt prorogation was a great occasion for anyone seeking tyranny, but holds that the chief foundation of the ills was the city's corruption. He distinguishes: in an uncorrupt Rome prorogation was useful and holy; once Rome was corrupt, civil wars came even without it."  # D264 as amended by D516
+gist: "Did prolonged military commands make Rome servile?"
+move: "distinguishes"
+themes: "tyranny, war, rome"
+model: {drafting: "claude-opus-5-5", cold_review: "claude-opus-5-5", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes; claude-opus-5-5, 2026-12-05, review pass 5: editor's summary cut to three sentences ending with the move; gist, move, themes added"}  # DEC-011
 ---
 
 # Consideration on chapter XXIV

@@ -13,8 +13,11 @@ rubric_en: "In different peoples the same accidents are often seen."
 rubric_source: Canestrini 1857, printed p. 49 — his setting of the chapter title over the reply
 translated: 2026-10-20
 open_for_david: none
-standfirst: "Machiavelli holds that the same humours recur in all peoples, so that whoever diligently examines the past can foresee the future: Florence let its Ten of War lapse, blaming them for the war, and Rome turned against the consuls' name, until each saw its error. Guicciardini does not believe the Florentine complaint was wholly without reason: the Ten had more authority than a well-ordered liberty allows, and were re-created with limits once experience showed that lacking them in difficult times was most damaging. The Roman example is not similar: outside campaigns the consuls' authority was subject to appeal and the tribunes, and therefore there was less cause to moderate it. Terentilius' movement was seditious, and that moderate authority, though the plebs was strong, more readily defended the patrician magistrates."
-model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
+standfirst: "Machiavelli holds that the same humours recur in all peoples, as when Florence let its Ten of War lapse and Rome turned against the consuls. Guicciardini does not believe the Florentine complaint was wholly without reason, since the Ten had more authority than a well-ordered liberty bears. He corrects the evidence: the consuls' authority was already checked, and the movement against it was seditious."  # D264 as amended by D516
+gist: "Were Florence's quarrel with its Ten of War and Rome's with its consuls the same error?"
+move: "corrects the evidence"
+themes: "florence, rome, people"
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes; claude-opus-5-5, 2026-12-05, review pass 5: editor's summary cut to three sentences ending with the move; gist, move, themes added"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Consideration on chapter XXXIX of Book I

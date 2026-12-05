@@ -13,8 +13,11 @@ rubric_en: "Whether in Rome a state could be ordered that should take away the e
 rubric_source: Canestrini 1857, printed p. 16 — his setting of the chapter title over the reply, without a terminal stop
 translated: 2026-10-02
 open_for_david: none
-standfirst: "Machiavelli holds that Rome could not have been ordered without the enmities of people and senate if it was to grow great: a numerous, armed people made both its empire and its tumults, a necessary inconvenience. Guicciardini believes that a Rome which used its plebs in war had to keep them content, and that the patricians caused the tumults by neither admitting the plebs to government nor stopping the injuries that made them want it; without the distinction of orders, or with honours shared from the start, there would have been no such tumults. He does not see that Rome could not have been ordered without them; rather, he judges it very easy, and since it could be done, Rome's defects cannot be praised, nor the tribunes, more harmful than useful once peace came."
-model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+standfirst: "Machiavelli holds that Rome could not have removed the enmities of people and senate and still grown great, since the armed people that made its empire made its tumults. Guicciardini believes the patricians caused the tumults, by injuries and by shutting the plebs out of office. He corrects the evidence: given relief, the plebs cared little for honours, and he judges a quieter order very easy."  # D264 as amended by D516
+gist: "Could Rome have grown great without its quarrels between people and senate?"
+move: "corrects the evidence"
+themes: "people, rome"
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-12-05, review pass 5: editor's summary cut to three sentences ending with the move; gist, move, themes added"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Consideration on chapter VI of Book I

@@ -13,8 +13,11 @@ rubric_en: "Which ways a prince or a republic must use to flee this vice of ingr
 rubric_source: Canestrini 1857, printed p. 48 — his setting of the chapter title over the reply
 translated: 2026-10-20
 open_for_david: none
-standfirst: "Machiavelli holds that a prince, to escape having either to live in suspicion or to be ungrateful, must go on his expeditions in person, because victory then leaves the glory and the acquisition all his; for the prince who stays at home through negligence or little prudence he has no precept. Guicciardini answers only the prince. He praises a prince's going in person, because the expeditions then carry more reputation and the prince is better served than through captains. He believes the advice perhaps necessary to a tyrant or to whoever does not hold his state well secured, but of little use to a great and natural king: although our princes commonly make war through captains, these mishaps do not therefore happen to them, or very seldom."
-model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
+standfirst: "Machiavelli holds that a prince who would escape living in suspicion or being ungrateful must go on his expeditions in person, so that victory leaves the glory his alone. Guicciardini praises a prince's going in person, but believes the counsel perhaps necessary only to a tyrant or to a prince not firm in his state. He distinguishes: to a great and natural king it is of little use."  # D264 as amended by D516
+gist: "Should a prince lead his wars in person?"
+move: "distinguishes"
+themes: "war, statecraft"
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes; claude-opus-5-5, 2026-12-05, review pass 5: editor's summary cut to three sentences ending with the move; gist, move, themes added"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Consideration on chapter XXX of Book I

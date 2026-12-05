@@ -13,8 +13,11 @@ rubric_en: "A people used to living under a prince, if by some accident it becom
 rubric_source: Canestrini 1857, printed p. 31 — his setting of the chapter title over the reply, without a terminal stop
 translated: 2026-10-11
 open_for_david: none
-standfirst: "Machiavelli holds that a people used to a prince keeps a liberty won by accident only with difficulty, since the new free state makes enemies of the tyranny's beneficiaries and no friends, and its strongest remedy is to kill the sons of Brutus. Guicciardini makes a very great difference between a people that has never known liberty and one that has lost it, and prescribes a tempered government: rigid against plotters, persecuting none on mere suspicion, and ready to receive the tyranny's friends when their conduct or condition gives hope they will not be liberty's enemies. In such cases, he grants, blood must be shed, but it would have been better had Brutus had no sons than to have them and have to kill them."
-model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
+standfirst: "Machiavelli holds that a people used to a prince keeps a liberty won by accident only with difficulty, and that its strongest remedy is to kill the sons of Brutus. Guicciardini prescribes a tempered government, rigid against plotters, persecuting none on suspicion, and grants that blood must sometimes be shed. He distinguishes a people that has never known liberty from one that has lost it."  # D264 as amended by D516
+gist: "Can a people used to a prince keep the liberty it wins?"
+move: "distinguishes"
+themes: "tyranny, florence"
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes; claude-opus-5-5, 2026-12-05, review pass 5: editor's summary cut to three sentences ending with the move; gist, move, themes added"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Consideration on chapter XVI of Book I

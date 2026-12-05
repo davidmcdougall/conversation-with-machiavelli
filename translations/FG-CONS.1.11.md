@@ -13,8 +13,11 @@ rubric_en: "Of the religion of the Romans"
 rubric_source: Canestrini 1857, printed p. 26 — his setting of the chapter title over the reply, without a terminal stop
 translated: 2026-10-11
 open_for_david: none
-standfirst: "Machiavelli holds that Rome owed more to Numa than to Romulus, since where there is religion arms are easily introduced, while where there are arms without religion, religion comes hard. Guicciardini has no doubt that arms and religion are principal foundations, but does not know whether Numa deserves the first praise or faced the greater difficulties, and would incline rather to the contrary, which it seems to him can be shown: had Numa come first, the city would surely have been crushed by its neighbours, nor would he have left Romulus room for arms as Romulus left him room for religion. Therefore at the beginnings Romulus was more necessary; and the people, still fierce, chose of themselves a king known for religion, so Numa found minds already disposed."
-model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes; claude-opus-5-5, 2026-12-05, review pass 5: a working file named in a note replaced by the glossary"}  # DEC-011; backfilled 2026-11-24 from git history
+standfirst: "Machiavelli holds that Rome owed more to Numa than to Romulus, since where there is religion arms are easily introduced. Guicciardini says it is certain that arms and religion are both principal foundations, but does not know whether Numa deserves the first praise, and inclines to the contrary. He corrects the evidence: without Romulus the city would have been crushed, and the people itself chose a religious king."  # D264 as amended by D516
+gist: "Did Rome owe more to Romulus's arms or to Numa's religion?"
+move: "corrects the evidence"
+themes: "religion, founding, rome"
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes; claude-opus-5-5, 2026-12-05, review pass 5: a working file named in a note replaced by the glossary; claude-opus-5-5, 2026-12-05, review pass 5: editor's summary cut to three sentences ending with the move; gist, move, themes added"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Consideration on chapter XI of Book I

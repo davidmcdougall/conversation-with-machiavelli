@@ -13,8 +13,11 @@ rubric_en: "How much the founders of a republic or of a kingdom are laudable, so
 rubric_source: Canestrini 1857, printed p. 23 — his setting of the chapter title over the reply, without a terminal stop
 translated: 2026-10-07
 open_for_david: none
-standfirst: "Machiavelli ranks founders of religions and states highest and holds that a prince able to reform a corrupt city while keeping power merits no excuse if he does not. Guicciardini calls the title most true, but cases vary, and the author confounds the examples: whoever founds a tyranny from appetite to rule, like Caesar, merits utmost reproach, while a citizen driven to it to save himself merits much excuse, the more so where what is called liberty is not. Heirs to a tyranny merit less blame, and very few or perhaps none have left it without necessity; some legitimate kings govern justly, but he does not know which have made succession elective. Such things are painted more easily in books than done, and therefore those who do not do them merit less reproof."
-model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes; claude-opus-5-5, 2026-12-05, review pass 5: a working file named in a note replaced by the glossary"}  # DEC-011; backfilled 2026-11-24 from git history
+standfirst: "Machiavelli ranks the founders of religions and states highest, and holds that a prince able to reform a corrupt city who does not merits no excuse. Guicciardini calls the title most true, but says the author confounds the examples. He distinguishes: a tyranny founded from ambition, like Caesar's, merits utmost reproach; one forced on a citizen, or inherited, less; and such reforms are easier painted in books than done."  # D264 as amended by D516
+gist: "How to judge founders, tyrants, and princes who keep their power"
+move: "distinguishes"
+themes: "founding, tyranny, florence"
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes; claude-opus-5-5, 2026-12-05, review pass 5: a working file named in a note replaced by the glossary; claude-opus-5-5, 2026-12-05, review pass 5: editor's summary cut to three sentences ending with the move; gist, move, themes added"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Consideration on chapter X of Book I

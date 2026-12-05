@@ -13,8 +13,12 @@ rubric_en: "The multitude is wiser and more constant than a prince"
 rubric_source: Canestrini 1857, printed p. 54 — his setting of the chapter title over the reply
 translated: 2026-11-12
 open_for_david: none  # O39 ruled 2026-11-13 as D401
-standfirst: "Machiavelli argues that a people regulated by the laws is more prudent, more stable and of better judgment than a prince, and errs less when both are unbound. Guicciardini answers that the Roman example is not to the purpose, since Rome's most important deliberations were made by the senate, consuls and principal magistrates, and believes without doubt that a prince matched in virtù would proceed with more prudence and constancy. Between the unbound, he grants the prince perhaps more vices of other kinds, but commonly more prudence and constancy. He grants that popular growth goes on more continuously, since successors are not always alike, and that popular government can well be a city's better fortune, a point outside the dispute; yet ordinarily, he says, a people has more imprudence and inconstancy."
-model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
+standfirst: "Machiavelli argues that a people regulated by laws is more prudent and constant than a prince, and errs less when both are unbound. Guicciardini answers that Rome's important deliberations were made by the senate and magistrates, and believes without doubt that a prince of equal *virtù* would be more prudent and constant. He rejects as impertinent the arguments from other vices and from growth."  # D264 as amended by D516
+gist: "Is the multitude wiser and more constant than a prince?"
+move: "rejects as impertinent"
+themes: "people, rome"
+start_here: 3
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes; claude-opus-5-5, 2026-12-05, review pass 5: editor's summary cut to three sentences ending with the move; gist, move, themes added"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Consideration on chapter LVIII of Book I

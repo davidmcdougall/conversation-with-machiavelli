@@ -25,10 +25,14 @@ Per batch: edit, `build.py --all`, `validate`, `state --check`,
       and 5.6; 7.5 and 5.1). Every other text colour already passed. The
       toggle opens itself when a marker or a URL points into it (checked
       in headless Chrome).
-- [ ] 3. Editor's summaries cut to three lines ending with Guicciardini's
-      move; a one-line gist, a move and theme tags for each pair (front
-      matter of the Guicciardini translation); pairs I.1 to I.26.
-- [ ] 4. The same for I.28 to III.24.
+- [x] 3–4. Editor's summaries cut to three sentences (at most 75 words)
+      ending with Guicciardini's move; a one-line gist, a move and theme
+      tags for each pair, in the front matter of the Guicciardini
+      translation; five pairs marked `start_here`. Done for all 39 in one
+      commit, since they were drafted together. Rule recorded as D516 and in
+      `register.md`; themes named in `apparatus/themes.md`. Moves: 21
+      distinguishes, 14 corrects the evidence, 3 concedes, 1 rejects as
+      impertinent. Cold check owed.
 - [ ] 5. Index: gists, moves, a start-here set, theme tags, Pagefind
       search (index built at deploy, not committed).
 - [ ] Cold check by a separate subagent (model recorded)

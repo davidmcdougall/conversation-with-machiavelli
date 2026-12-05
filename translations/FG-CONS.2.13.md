@@ -13,8 +13,11 @@ rubric_en: "That one comes from low to great fortune more with fraud than with f
 rubric_source: Canestrini 1857, printed p. 66 — his setting of the chapter title over the reply
 translated: 2026-11-21
 open_for_david: none
-standfirst: "Machiavelli holds that men of small fortune seldom or never rise high without force and without fraud, unless their rank is given or inherited; he does not believe force alone is ever enough, says fraud alone will be, and calls fraud, which Rome used in its first growth, always necessary to those rising from small beginnings. Guicciardini grants that, if fraud means any craft or dissimulation even without guile, it can be true that force alone most rarely raises men from low fortune, though he will not say never; but if fraud is properly breaking faith or other guileful dealing, he believes many have won kingdoms and empires without it. Rome's good treatment of the Latins was, he says, prudence, not fraud. Whether fraud is always a good instrument for greatness he leaves open: deceit often brings off fine strokes, and a name for fraud often spoils one's chances."
-model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
+standfirst: "Machiavelli holds that men rise from small to great fortune seldom or never without force and fraud, and that fraud alone will be enough. Guicciardini grants that, if fraud means any craft or dissimulation, force alone most rarely raises men. He distinguishes: if fraud is properly breaking faith, he believes many have won kingdoms and empires without it, Alexander and Caesar among them."  # D264 as amended by D516
+gist: "Does anyone rise from low to great fortune without fraud?"
+move: "distinguishes"
+themes: "statecraft, rome"
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes; claude-opus-5-5, 2026-12-05, review pass 5: editor's summary cut to three sentences ending with the move; gist, move, themes added"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Consideration on chapter XIII

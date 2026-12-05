@@ -13,8 +13,11 @@ rubric_en: "Whether, to govern a multitude, compliance is more necessary than pe
 rubric_source: Canestrini 1857, printed p. 75 — his setting of the chapter title over the reply
 translated: 2026-11-24
 open_for_david: O49
-standfirst: "Machiavelli holds that one's ordinary companions cannot be governed wholly by penalty, but that whoever commands subjects must turn rather to penalty than to compliance, moderating it to avoid hatred. Guicciardini holds that severity and humanity, each alone, are useless in a governor, and the two equally mixed, seldom if ever found, most precious; the doubt which should prevail concerns only men with enough of both. He has no doubt that one must suit the nature of the governed, and distinguishes the prince, who he believes should seek his peoples' goodwill, from a minister: in an army love would be more necessary; in cities, he believes, somewhat more terror than ordinary princes use. He says therefore that in good and legitimate governments fear and love can hardly be supposed apart."
-model: {drafting: "Claude Opus 5.5 (claude-opus-5-5), the session that drafted and committed this file", cold_review: "subagent of that session; model inherited from it, not separately recorded", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011
+standfirst: "Machiavelli holds that whoever commands subjects must turn rather to penalty than to compliance, moderating it to avoid hatred. Guicciardini holds that severity alone, or humanity alone, is useless in a governor, and the two equally mixed most precious but seldom if ever found. He distinguishes by the governed and the governor: a prince, an army's captain and a city's minister need different measures."  # D264 as amended by D516
+gist: "Should a ruler govern by severity or by humanity?"
+move: "distinguishes"
+themes: "statecraft"
+model: {drafting: "Claude Opus 5.5 (claude-opus-5-5), the session that drafted and committed this file", cold_review: "subagent of that session; model inherited from it, not separately recorded", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes; claude-opus-5-5, 2026-12-05, review pass 5: editor's summary cut to three sentences ending with the move; gist, move, themes added"}  # DEC-011
 ---
 
 # Consideration on chapter XIX

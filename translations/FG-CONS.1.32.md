@@ -13,8 +13,11 @@ rubric_en: "A republic or a prince must not defer benefiting men until their nec
 rubric_source: Canestrini 1857, printed p. 48 — his setting of the chapter title over the reply
 translated: 2026-10-20
 open_for_david: none
-standfirst: "Machiavelli holds that a republic or a prince must not wait for danger to win the people, because benefits given then are credited to the enemy, create no debt, and hasten the giver's ruin; Rome succeeded for causes that seldom recur. Guicciardini distinguishes. With new benefits in a time of necessity, it is much easier to bind closer a man ordinarily your friend, as with the Romans, than to gain one wholly your enemy, which is very hard; yet even in the easier case it is incomparably more useful to have done it before the need. In either case he does not blame the man who was imprudent not to provide beforehand if, brought to necessity, he tries this late remedy: it has little hope of helping, but no danger of harm."
-model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
+standfirst: "Machiavelli holds that a republic or a prince must not wait for danger to win the people, since late benefits are credited to the enemy and create no debt. Guicciardini finds it much easier to bind a friend closer than to gain an enemy, though in both it is incomparably more useful done before the need. He distinguishes, and does not blame the late remedy: it has little hope of helping, but no danger of harm."  # D264 as amended by D516
+gist: "Is it too late to win friends once danger has come?"
+move: "distinguishes"
+themes: "statecraft"
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes; claude-opus-5-5, 2026-12-05, review pass 5: editor's summary cut to three sentences ending with the move; gist, move, themes added"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Consideration on chapter XXXII of Book I

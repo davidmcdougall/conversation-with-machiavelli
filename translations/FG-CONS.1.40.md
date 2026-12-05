@@ -13,8 +13,11 @@ rubric_en: "The creation of the decemvirate in Rome, and what is to be noted in 
 rubric_source: Canestrini 1857, printed p. 51 — his setting of the chapter title over the reply
 translated: 2026-10-21
 open_for_david: none
-standfirst: "Machiavelli holds that when a people gives a wise man reputation to beat those it hates, he becomes tyrant; Appius erred in leaving the people, whose favour keeps a tyrant more secure, for the nobles. Guicciardini is persuaded that the decemvirs' principal error was their persuasion that a tyranny could be founded in the Rome of those times, so well ordered and so ardent for liberty. He does not believe it would have been more stable had they beaten the nobility with the plebs' favour, because that people was too great a friend of the name of liberty. Between people and nobility the examples differ and each side has its reasons; no firm rule decides, and the conclusion is to be drawn from the city's humours and the condition of the times."
-model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
+standfirst: "Machiavelli holds that Appius erred in leaving the people, whose favour keeps a tyrant more secure, for the nobles. Guicciardini is persuaded the decemvirs' principal error was believing a tyranny could be founded in the Rome of their time, and does not believe the plebs' favour would have made it more stable. He distinguishes: between people and nobles no firm rule decides; the city's humours and the times do."  # D264 as amended by D516
+gist: "Why the decemvirs' tyranny fell, and whether a tyrant should court the people"
+move: "distinguishes"
+themes: "tyranny, people, rome"
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes; claude-opus-5-5, 2026-12-05, review pass 5: editor's summary cut to three sentences ending with the move; gist, move, themes added"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Consideration on chapter XL of Book I

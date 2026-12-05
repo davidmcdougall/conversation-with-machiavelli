@@ -65,7 +65,20 @@ one before. Everything else is exposition (D19), and plain English order
 wins. The test: would a plain English writer front this, because the order
 is doing something? If not, normalise.
 
-## Editor's summaries (D264)
+## Editor's summaries (D264, amended by D516)
+
+**Amended 2026-12-05 (D516, review pass 5).** The summary is cut to three
+sentences, at most 75 words: one fair sentence for Machiavelli, with his
+claim and its reason or condition; one for Guicciardini's position, his acts
+marked in the fixed words below; and a last sentence that names his move in
+one of four words, `move:` in the front matter: **concedes**,
+**distinguishes**, **corrects the evidence**, or **rejects as impertinent**.
+The move is the reply's main turn, not its only one. A one-line `gist:`
+(a question or phrase of at most fourteen words, plain English, no verdict)
+and `themes:` from `apparatus/themes.md` go with it, for the contents page.
+The rules below on acts, hedges and `però` stand; the length rule in the
+next paragraph is replaced.
+
 
 The pair page carries no title of the editor's: the witness gives the reply
 none but Canestrini's heading and Machiavelli's rubric, and an editorial line

@@ -13,8 +13,11 @@ rubric_en: "How it is necessary to be alone in wishing to order a republic anew,
 rubric_source: Canestrini 1857, printed p. 22 — his setting of the chapter title over the reply, without a terminal stop
 translated: 2026-10-04
 open_for_david: none
-standfirst: "Machiavelli holds that a state is seldom if ever well ordered except by one man holding authority alone, and that Romulus, acting for the common good, merits excuse for killing his brother. Guicciardini has no doubt that one man orders better than many, and that he deserves praise who reorders a disordered city by violence and fraud when there is no other way; but one must pray republics never need it, since the founder must hold power until the laws settle, and its sweetness may turn a good intention bad. It is a medicine to be wished for when there is no other hope, but dangerous and of ill example; of one who keeps such power for life, though he governs rightly, he does not know how far he is to be praised."
-model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
+standfirst: "Machiavelli holds that a state is seldom if ever well ordered except by one man alone, and that Romulus, acting for the common good, merits excuse for killing his brother. Guicciardini has no doubt that one man orders better than many, but one must pray republics never need it, since the sweetness of power can turn a good intention bad. He concedes it as a medicine for when there is no other hope."  # D264 as amended by D516
+gist: "Must a founder rule alone, and may he use violence?"
+move: "concedes"
+themes: "founding, tyranny"
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes; claude-opus-5-5, 2026-12-05, review pass 5: editor's summary cut to three sentences ending with the move; gist, move, themes added"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Consideration on chapter IX of Book I

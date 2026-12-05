@@ -13,8 +13,12 @@ rubric_en: "Fortresses generally are much more damaging than useful"
 rubric_source: Canestrini 1857, printed p. 70 — his setting of the chapter title over the reply
 translated: 2026-11-23
 open_for_david: none
-standfirst: "Machiavelli holds that fortresses are generally much more damaging than useful: against subjects they invite hatred through ill treatment and fail in war; against outside enemies they are unnecessary with good armies and useless without them. Guicciardini warns against praising antiquity so far as to blame every modern practice Rome lacked. Since peoples, even well treated, are often not very reasonable and eager for change, every ruler, loved or not, needs, he says, some foundation in force; the charge that fortresses make princes insolent he calls very frivolous. He grants that in many cases fortresses do not help and other remedies are perhaps sometimes more useful, but holds them often useful against conspiracies and rebellions and for recovering lost towns; therefore our times use them not without cause."
-model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
+standfirst: "Machiavelli holds that fortresses are generally much more damaging than useful, against subjects and against outside enemies alike. Guicciardini warns against praising antiquity so far as to blame every modern practice Rome lacked, and holds that every ruler needs some foundation in force. He corrects the evidence: fortresses are often useful against conspiracy and rebellion and for recovering lost towns, as at Brescia."  # D264 as amended by D516
+gist: "Are fortresses more harmful than useful?"
+move: "corrects the evidence"
+themes: "war, statecraft"
+start_here: 5
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes; claude-opus-5-5, 2026-12-05, review pass 5: editor's summary cut to three sentences ending with the move; gist, move, themes added"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Consideration on chapter XXIV

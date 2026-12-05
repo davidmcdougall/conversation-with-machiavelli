@@ -13,8 +13,11 @@ rubric_en: "Weak states will always be ambiguous in resolving themselves and alw
 rubric_source: Canestrini 1857, printed p. 68 — his setting of the chapter title over the reply
 translated: 2026-11-22
 open_for_david: none
-standfirst: "Machiavelli holds that weak states will always be ambiguous in resolving and that slow deliberations are always harmful, since slowness helps no one and harms oneself; it comes from weakness of spirit and forces or from the malice of those who deliberate. Guicciardini finds two causes of ambiguity: weakness of prudence and mind, which he believes is what the chapter meant by weak states, though weak forces can in part add to irresolution; and, in republics alone, varied opinions, from malice or honest difference. He grants that suspension is commonly harmful, its occasional use more by chance than otherwise. But neutrality and delay can come from resolution: neutrality is then useful or harmful by the case, and deliberate delay can be laudable; delay from irresolution is always to be condemned."
-model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
+standfirst: "Machiavelli holds that weak states are always ambiguous in resolving, and that slow deliberations are always harmful. Guicciardini traces ambiguity to weakness of prudence or, in republics, to divided opinions, and grants that suspension is commonly harmful. He distinguishes: neutrality or delay chosen by resolution can be useful or laudable; from irresolution, it is always to be condemned."  # D264 as amended by D516
+gist: "Are slow and neutral decisions always harmful?"
+move: "distinguishes"
+themes: "statecraft"
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes; claude-opus-5-5, 2026-12-05, review pass 5: editor's summary cut to three sentences ending with the move; gist, move, themes added"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Consideration on chapter XV

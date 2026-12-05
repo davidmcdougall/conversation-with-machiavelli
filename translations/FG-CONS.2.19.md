@@ -13,8 +13,11 @@ rubric_en: "That acquisitions in republics not well ordered, and that do not pro
 rubric_source: Canestrini 1857, printed p. 69 — his setting of the chapter title over the reply
 translated: 2026-11-22
 open_for_david: none
-standfirst: "Machiavelli holds that acquisitions ruin republics not well ordered and not proceeding by Roman *virtù*, since one can acquire empire without forces: Venice and Florence grew weaker as they acquired. Guicciardini asks who doubts that the two would be weaker within small borders: dominion makes them harder to assail, richer, and able to hire foreign soldiers, better than no defence. He grants that a republic with its own arms is more powerful and gains more from acquiring, but will not grant that a disarmed one grows weaker the more it acquires, or that Venice would be safer without dominion. If so, he does not know why the Discourse speaks only of republics: an unarmed prince would grow weaker by acquiring, which reasons and experience show to be most false."
-model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
+standfirst: "Machiavelli holds that acquisitions ruin republics not well ordered, so that Venice and Florence grew weaker as they acquired. Guicciardini asks who doubts the two would be weaker within small borders, and grants only that a republic with its own arms gains more by acquiring. He corrects the evidence: dominion makes them richer and harder to assail, for princes as for republics."  # D264 as amended by D516
+gist: "Do conquests weaken a republic that has no arms of its own?"
+move: "corrects the evidence"
+themes: "war, florence"
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes; claude-opus-5-5, 2026-12-05, review pass 5: editor's summary cut to three sentences ending with the move; gist, move, themes added"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Consideration on chapter XIX

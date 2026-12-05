@@ -13,8 +13,12 @@ rubric_en: "Money is not the sinew of war, as is the common opinion"
 rubric_source: Canestrini 1857, printed p. 61 — his setting of the chapter title over the reply
 translated: 2026-11-20
 open_for_david: none
-standfirst: "Machiavelli argues that good soldiers, not money as the common opinion holds, are the sinew of war, since good soldiers can find gold and gold cannot find good soldiers; money is necessary in the second place. Guicciardini answers that the sentence's author did not mean money alone is enough, or more necessary than soldiers, but that without it war cannot be sustained; armies that sometimes find it by *virtù* and victory are very rare, above all in our times. He grants that soldiers of one's own make war with less money, but money is still required, not everyone has such soldiers, and it is much easier to find soldiers with money than money with soldiers; read as meant, and as commonly understood, the sentence is not to be condemned."
-model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
+standfirst: "Machiavelli argues that good soldiers, not money, are the sinew of war, since good soldiers can find gold but gold cannot find good soldiers. Guicciardini grants that soldiers of one's own need less money, but money is still required, and it is much easier to find soldiers with money than money with soldiers. He distinguishes: the saying never meant that money alone was enough."  # D264 as amended by D516
+gist: "Is money the sinew of war?"
+move: "distinguishes"
+themes: "war"
+start_here: 4
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes; claude-opus-5-5, 2026-12-05, review pass 5: editor's summary cut to three sentences ending with the move; gist, move, themes added"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Consideration on chapter X of Book II

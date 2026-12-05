@@ -13,8 +13,11 @@ rubric_en: "That one not offend someone, and then send that same [one] into admi
 rubric_source: Canestrini 1857, printed p. 74 — his setting of the chapter title over the reply
 translated: 2026-11-24
 open_for_david: none
-standfirst: "Machiavelli holds that a republic must take care not to put anyone notably injured by others in an important office, since Claudius Nero, disgraced at Rome, as consul almost gambled its liberty, saying that had he failed he would avenge himself on the city. Guicciardini holds that a prince must beware of trusting a man he has injured much more than a republic, whose injured citizen blames some particular man more than the city and would harm himself by its ruin; therefore he would not be quick to shun such a citizen, above all where the injury was not very atrocious. He calls it ridiculous to believe that Nero, calumniated with some reason, could wish for defeat: the words were Salinator's, and it is to be believed that Salinator meant otherwise."
-model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
+standfirst: "Machiavelli holds that a republic must not give an important office to a man it has notably injured, as Claudius Nero's words against Rome show. Guicciardini holds that a prince must beware of this much more than a republic, whose injured citizen blames particular men rather than the city. He corrects the evidence: the words were Salinator's, and it is to be believed he meant otherwise."  # D264 as amended by D516
+gist: "Is it unsafe to employ a citizen the state has injured?"
+move: "corrects the evidence"
+themes: "statecraft, rome"
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes; claude-opus-5-5, 2026-12-05, review pass 5: editor's summary cut to three sentences ending with the move; gist, move, themes added"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Consideration on chapter XVII of book III

@@ -13,8 +13,11 @@ rubric_en: "Whether it is better, fearing to be assailed, to bring, or to await,
 rubric_source: Canestrini 1857, printed p. 62 — his setting of the chapter title over the reply
 translated: 2026-11-20
 open_for_david: none
-standfirst: "Machiavelli argues that a prince with armed peoples should await a powerful war at home, and one with disarmed subjects keep it away, because his *virtù* lies in money, which war at home impedes most. Guicciardini finds the case too doubtful to resolve easily: Machiavelli's distinction, armed or disarmed subjects, is not enough; the subjects' faith, the towns' strength, revenues and the enemy's condition also matter. He judges that whoever has war at home should, given the chance, begin it in the enemy's country too; against a stronger enemy, he says, one cannot think of attacking abroad, and with even means and the forces needed he would be inclined to counsel not awaiting war at home. He is not moved by the Roman counterfactual, which he calls an impossible case."
-model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
+standfirst: "Machiavelli argues that a prince with armed peoples should await a powerful war at home, and one with disarmed subjects keep it away. Guicciardini finds the case too doubtful to resolve by that one distinction: his subjects' faith, his towns, his revenues and the enemy also matter. He distinguishes, and with even forces would be inclined to counsel not awaiting war at home."  # D264 as amended by D516
+gist: "Should a ruler carry war abroad or await it at home?"
+move: "distinguishes"
+themes: "war, rome"
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes; claude-opus-5-5, 2026-12-05, review pass 5: editor's summary cut to three sentences ending with the move; gist, move, themes added"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Consideration on chapter XII

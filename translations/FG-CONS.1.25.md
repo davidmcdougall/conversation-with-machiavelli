@@ -13,8 +13,11 @@ rubric_en: "Whoever wishes to reform an ancient state in a free city, let him re
 rubric_source: Canestrini 1857, printed p. 40 — his setting of the chapter title over the reply; its stop faint
 translated: 2026-10-17
 open_for_david: none — O28 ruled 2026-10-17 as D278
-standfirst: "Machiavelli holds that whoever reforms the state of a free city must, to have it accepted, keep at least the shadow of the ancient ways, because men feed as much on what seems as on what is; so Rome kept the kings' number of lictors and a king for the sacrifices, whereas whoever makes a tyranny must renew everything. Guicciardini says the conclusion is more necessary where a government is reformed than where its kind is changed: when a kingdom is made free, as at Rome, men already think the old way of living not good, and the ancient orders need not be kept so exactly. The Roman examples, he says, matter little: one allowed for superstition, and in the other greater insignia would not have been tolerable."
-model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
+standfirst: "Machiavelli holds that whoever reforms a free city's state must keep at least the shadow of the ancient ways, as Rome kept the kings' lictors and a king for the sacrifices. Guicciardini says the conclusion matters more to whoever reforms a government than to whoever changes its kind, and the Roman examples matter little. He distinguishes: where a kingdom is made free, the old orders need not be kept so exactly."  # D264 as amended by D516
+gist: "Must a reformer keep at least the shadow of the old ways?"
+move: "distinguishes"
+themes: "founding, rome"
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes; claude-opus-5-5, 2026-12-05, review pass 5: editor's summary cut to three sentences ending with the move; gist, move, themes added"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Consideration on chapter XXV of Book I

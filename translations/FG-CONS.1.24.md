@@ -13,8 +13,11 @@ rubric_en: "Well-ordered republics constitute rewards and penalties for their ci
 rubric_source: Canestrini 1857, printed p. 39 — his setting of the chapter title over the reply, without a terminal stop
 translated: 2026-10-16
 open_for_david: none
-standfirst: "Machiavelli holds that Rome's trial of Horatius for killing his sister shows no ingratitude: a well-ordered republic never cancels demerits with merits, and the people deserves more blame for absolving him than for wishing to condemn him. Guicciardini says it can perhaps be said he was absolved less for his merits than so that killing a sister who lamented the city's deliverance should not seem an error; yet it seems the truth is that the killing was a crime, since, if she had done wrong, punishing her was for the magistrates, not private men, and that the memory of his merits caused it. In such a case, condemning him would have been more reprehensible than absolving him: not that offsetting crimes with merits should be a rule, which, as the Discourse says, would be pernicious, but where so many circumstances concur it is very fitting to depart from the rule."
-model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011; backfilled 2026-11-24 from git history
+standfirst: "Machiavelli holds that a well-ordered republic never cancels demerits with merits, so the people deserved more blame for absolving Horatius than for wishing to condemn him. Guicciardini says the truth seems to be that the killing was a crime and that his merits caused the absolution. He distinguishes: offsetting crimes with merits should be no rule, but where so many circumstances concur it is very fitting to depart from it."  # D264 as amended by D516
+gist: "Should Horatius's merits have saved him from punishment for killing his sister?"
+move: "distinguishes"
+themes: "justice, rome"
+model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes; claude-opus-5-5, 2026-12-05, review pass 5: editor's summary cut to three sentences ending with the move; gist, move, themes added"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
 # Consideration on chapter XXIV of Book I
