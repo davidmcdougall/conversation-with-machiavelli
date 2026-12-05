@@ -170,7 +170,7 @@ A close-out pass: no new reference entries.
   dell'Arte Antica*, *Storia di Venezia* and *Storia della civiltà europea*
   entries; the *Dizionario di Storia*'s "Venezia"). SBN gives the 1929-37
   *Enciclopedia Italiana* imprint as Milano: Treves, Treccani, Tumminelli,
-  where the rows say Rome: Istituto della Enciclopedia Italiana.
+  where the rows say Rome: Istituto della Enciclopedia Italiana. Ruled 2026-12-05: use SBN's imprint where a record of the first printing gives it. Vol. 14 (1932) now reads Milan: Treves, Treccani, Tumminelli; SBN confirms Rome for 1934-35; nine 1929-32 rows are marked "imprint to check".
 
 ### Secondary literature in the commentary: sixth pass (claude-opus-5-5, 2026-12-05)
 
