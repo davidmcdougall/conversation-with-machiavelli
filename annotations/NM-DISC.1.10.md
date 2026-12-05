@@ -6,7 +6,7 @@ format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-10-07, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D197, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
 secondary_sources: "claude-opus-5-5, 2026-12-05 (fifth pass): Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); 2026-12-05: sixth pass (claude-opus-5-5), Treccani citations (Dizionario di Storia); 2026-12-05: seventh pass (claude-opus-5-5), classical loci for claims marked as the editor's, cold-checked by a separate reader; see apparatus/bibliography.md"
-argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text"
+argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
 ---
 
 ## NM-DISC.1.10.01

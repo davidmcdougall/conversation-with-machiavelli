@@ -6,7 +6,7 @@ format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-11-12, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D405, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
 secondary_sources: "claude-opus-5-5, 2026-12-05 (fifth pass): Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); 2026-12-05: sixth pass (claude-opus-5-5), 'conventionally dated' wording under the DEC-013 ruling of 2026-12-05 and Treccani citations (Enciclopedia Italiana); see apparatus/bibliography.md"
-argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text"
+argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
 ---
 
 ## NM-DISC.1.58.01
@@ -41,7 +41,7 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## NM-DISC.1.58.07
 
-**Argument.** From equality the chapter turns to superiority, and the voice of God is given a natural ground: a universal opinion that only seems to foresee by an occult *virtù*.
+**Argument.** The people's judgment is claimed only between speakers "of equal virtù", and its admitted errors in hard or seemingly useful things are met not by denial but by the prince's greater errors in his passions.
 
 **Cross-reference.** Guicciardini answers `non senza cagione si assomiglia la voce d'un Popolo a quella di Dio` with `non sanza cagione è assomigliata la moltitudine alle onde del mare` [[FG-CONS.1.58.01]]. The place where the people errs in `cose gagliarde` is presumably I.53, which this edition does not translate.
 
@@ -59,7 +59,7 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## NM-DISC.1.58.10
 
-**Argument.** The physician's figure turns a comparison of errors into a comparison of remedies, words against steel.
+**Argument.** The remedies are evidence for the errors: from words being enough for the people and steel being needed for the prince, Machiavelli conjectures (his word) that the prince's illness is the graver.
 
 ## NM-DISC.1.58.11
 

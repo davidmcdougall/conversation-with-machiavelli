@@ -6,12 +6,12 @@ format: as annotations/FG-CONS.1.12.md
 cold_review: "2026-11-25, commentary reviewed by a separate reviewer (D515)"
 model: {drafting: "claude-opus-5-5", cold_review: "claude-opus-5-5"}  # DEC-011
 secondary_sources: "2026-12-05: sixth pass (claude-opus-5-5), 'conventionally dated' wording under the DEC-013 ruling of 2026-12-05 and Treccani citations (Dizionario di Storia, Enciclopedia Italiana); see apparatus/bibliography.md"
-argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text"
+argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
 ---
 
 ## FG-CONS.3.24.01
 
-**Argument.** Guicciardini grants prorogation as an occasion and relocates the cause in the corruption of the city, of which prorogation becomes as much an effect as a means; so the same practice is "useful and holy" while Rome was sound. He does not deny that prorogation did harm, only that it was the foundation, and his closing counterfactual answers Machiavelli's: without it, such men would have found another path.
+**Argument.** Guicciardini grants prorogation as an occasion but places the foundation of the ills in the city's corruption, from which the extraordinary prorogations themselves arose, so that in an uncorrupted Rome, in difficult times, the same practice was "useful and holy". His closing counterfactual answers Machiavelli's: without prorogation such men would still not have lacked the thought or the means to trouble the republic.
 
 **History.** Caesar held his Gallic command from 58 BC (*Dizionario di Storia* 2010c for the campaigns of 58-51); it was extended for five years by the agency of Pompey and Crassus, consuls in the year conventionally dated 55 BC (Suetonius, *Divus Iulius* 24; the editor's reference). Pompey, Crassus and Caesar made their compact in the years conventionally dated 60-59 BC (Suetonius 19). Catiline's conspiracy is of 63 BC, Catiline holding no magistracy (*Dizionario di Storia* 2010o for the year; the rest is the editor's); Sulla's first march on Rome, against Marius and the tribune Sulpicius, is of 88 BC, Sulla then consul (Levi 1936; dates as in the standard chronology; the editor's). Canestrini prints `decemvirale`, decemviral, where the 1933 edition prints `decennale`, decennial; the ten years of Caesar's command support the 1933's reading (the editor's reading), and the edition keeps Canestrini's provisionally (O50).
 

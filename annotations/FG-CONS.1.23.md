@@ -6,7 +6,7 @@ format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-10-16, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D244, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
 secondary_sources: "2026-12-05: sixth pass (claude-opus-5-5), 'conventionally dated' wording under the DEC-013 ruling of 2026-12-05 and Treccani citations (Enciclopedia machiavelliana, Dizionario Biografico); see apparatus/bibliography.md"
-argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text"
+argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
 ---
 
 ## FG-CONS.1.23.01
@@ -17,7 +17,7 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## FG-CONS.1.23.02
 
-**Argument.** He replaces Machiavelli's rule with a judgment of cases, and his account of Marignano moves the Swiss defeat from fright and lost favour to their own disorders.
+**Argument.** He replaces the rule with a judgment of cases, which he believes needs a good eye, and carries 1515 past where Machiavelli stopped: not fright but the Swiss's own disorders lost Marignano, which with all of them fighting they "perhaps" would have won.
 
 **History.** In the year conventionally dated 198 BC Titus Quinctius Flamininus faced Philip V of Macedon, entrenched in the gorge of the Aous in Epirus, for some forty days before a shepherd's path let him turn the position (Livy 32.9-12). The pass was lost as Machiavelli says passes are lost, by a path known to the people of the place; Guicciardini claims for it only the delay. In the winter of 1503 Gonzalo Fernández de Córdoba held the line of the Garigliano against the French and on 29 December crossed it and routed them, after the waiting had worn the French down with rain, sickness and want; a case of delay, and of difficulties that weigh on the one who would pass, more than of a crossing barred. The victory secured the kingdom of Naples for Spain (Fournel and Zancarini 2014b for the Garigliano in the autumn of 1503, fought as a war of position, and Gonzalo's conquest of the kingdom in 1502-03; the winter, the crossing and its day, the rout, the rain, sickness and want, and the victory as what secured the kingdom are the editor's). At Marignano, on 13-14 September 1515, the Swiss who fought were the part of their army that had refused the terms some of their captains had made with the French at Gallarate (Benzoni 2008 for the part of the Swiss open to terms, the ten thousand of Bern who accepted the peace, and the battle from 13 September into the next day; Gallarate, the captains and the refusal by those who fought are the editor's), which is most likely what his "disorders among themselves" refers to; the "other disorders" he leaves unnamed.
 
@@ -25,7 +25,7 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## FG-CONS.1.23.03
 
-**Argument.** The tests make the captain's judgment decide, not a rule, and the Roman example is turned against its author.
+**Argument.** The tests rest on hope, not certainty ("hoping", "as can easily happen"), so the defence of the passes is reasonable, not safe; and the retort about Hannibal is offered as likely, not proved.
 
 **History.** In the year conventionally dated 218 BC the mountain peoples harried Hannibal's column in the passes (Livy 21.32-35). Cisalpine Gaul, on both banks of the Po, was Gallic country, where Rome had only just planted the colonies of Placentia and Cremona; the Boii and Insubres rose against them that year (Livy 21.25).
 

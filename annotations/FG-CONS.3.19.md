@@ -6,12 +6,12 @@ format: as annotations/FG-CONS.1.12.md
 cold_review: "2026-11-25, commentary reviewed by a separate reviewer (D507)"
 model: {drafting: "Claude Opus 5.5 (claude-opus-5-5), the session that drafted and committed this file", cold_review: "subagent of that session; model inherited from it, not separately recorded", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011
 secondary_sources: "claude-opus-5-5, 2026-12-05 (fifth pass): Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); see apparatus/bibliography.md"
-argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text"
+argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
 ---
 
 ## FG-CONS.3.19.01
 
-**Argument.** Guicciardini moves the question from what the governed need to what qualities the governor has, and grants that the perfect blend is seldom or never found. His first distinction, by the nature of the governed, makes insolence a matter of nation and temperament where Machiavelli made it a matter of station (the editor's reading).
+**Argument.** His question is narrower than Machiavelli's, only between rulers in whom both qualities are present and one merely predominates, since either alone he calls useless. His first distinction, by the nature of the governed, makes insolence a matter of nation and temperament where Machiavelli made it a matter of station (the editor's reading).
 
 **History.** Frederick I, called Barbarossa, King of Germany and emperor (crowned 1155, died 1190), spent much of his reign in Italian campaigns against the Lombard cities and the papacy (*Dizionario di Storia* 2010e); "had long conversed in Italy", lived among and dealt with Italians, may refer to these (the editor's reading). No source for the saying attributed to him is traced here (the editor's note). The pairing of `Germani` and `Tedeschi`, the learned and the vernacular names, is Guicciardini's.
 
@@ -19,7 +19,7 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## FG-CONS.3.19.02
 
-**Argument.** Dividing by who governs, prince or minister, and where, he reaches cases close to Machiavelli's but from a different principle. His conclusion dissolves the opposition for good and legitimate governments, where justice makes fear and love carry each other, without saying how often such governments are found (the editor's reading).
+**Argument.** Dividing by who governs, prince or minister, and where, he reaches by belief ("I believe") cases close to Machiavelli's from a different principle. For good and legitimate governments he holds that one can hardly presuppose fear without love, since justice joins them.
 
 **History.** Canestrini's `per la città loro` and `le genti`, as printed, stand against the 1933 edition's `per la vita loro` and `le grazie`; the edition keeps Canestrini where his reading construes (D38), and both readings are given in the variant notes. On the 1933's readings the soldiers are conducted to actions dangerous to their lives, and the peoples know that the favours come from another, not from the governor; the argument is close, on the editor's reading, and more plainly put.
 

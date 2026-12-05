@@ -5,12 +5,12 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-11-21, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D455, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
-argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text"
+argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
 ---
 
 ## FG-CONS.2.13.01
 
-**Argument.** Guicciardini splits the word fraud, granting the conclusion for craft and dissimulation and denying it for the breaking of faith, so the disagreement is chiefly about what counts as fraud. Against each of Machiavelli's authorities he substitutes prudence, and he leaves open, rather than denies, whether fraud is always a good instrument.
+**Argument.** Guicciardini splits the word fraud: for craft and dissimulation the conclusion "can be true" (but not "never"), and for broken faith he believes many rose without it. He answers Xenophon and the Roman pacts with prudence, brings in Alexander and Caesar against the rest, and leaves open rather than denies whether fraud is always a good instrument.
 
 **History.** Alexander came to a kingdom his father Philip left him, the case Machiavelli's proviso sets aside, before he acquired an empire; Caesar rose through the offices of the republic to the dictatorship. These are the editor's observations; Guicciardini gives the two names without their histories. Annius' sentence in Livy speaks of an equal treaty (`foederis aequi`), the treaty that bound the Latins to Rome; Guicciardini's "confederation" answers it, and Canestrini's comma, which this edition keeps (D110), sets `equale` with "servitude" rather than with the confederation, where the 1933 edition, without the comma, has it.
 

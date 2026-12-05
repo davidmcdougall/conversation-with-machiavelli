@@ -6,7 +6,7 @@ format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-10-20, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D351, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
 secondary_sources: "claude-opus-5-5, 2026-12-05 (fifth pass): Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); 2026-12-05: sixth pass (claude-opus-5-5), citations relabelled (De Sanctis 1937a); see apparatus/bibliography.md"
-argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text"
+argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
 ---
 
 ## FG-CONS.1.39.01
@@ -19,7 +19,7 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## FG-CONS.1.39.02
 
-**Argument.** The Roman movement was sedition, not correction, because the consuls' authority at home was already moderate: the measure the old Ten had lacked.
+**Argument.** Because the consuls' authority at home was already checked, there was less cause to moderate it; Guicciardini then goes further ("anzi"): the movement aimed at a government wholly popular and licentious, and the moderate authority the old Ten had lacked was what protected the patricians.
 
 **Cross-reference.** Guicciardini's three limits are all limits at home, and he leaves the consuls' authority in the field unjudged; it was outside the city that Machiavelli's people thought the nobles would oppress it under the consuls, and it thought it necessary either to remove the consuls or so to regulate their power that they would have authority over the people neither outside nor at home [[NM-DISC.1.39.03]]. He does not take up Machiavelli's premise that the same humours recur in all peoples [[NM-DISC.1.39.01]]; he denies the likeness of the two examples on which the chapter rests its case. Machiavelli's Romans hated the consular name more than the authority [[NM-DISC.1.39.04]]; Guicciardini speaks only of the authority.
 

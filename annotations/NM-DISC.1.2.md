@@ -6,12 +6,8 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
 secondary_sources: "claude-opus-5-5, 2026-12-01: Dizionario Biografico citations in History notes; 2026-12-05: sixth pass (claude-opus-5-5), Treccani citations (Dizionario di Storia); see apparatus/bibliography.md"
-argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text"
+argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
 ---
-
-## NM-DISC.1.2.01
-
-**Argument.** The shift from how cities began to how they got their laws sets up the chapter's real case, Rome, whose laws came by instalments and by chance.
 
 ## NM-DISC.1.2.02
 
@@ -31,7 +27,7 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## NM-DISC.1.2.05
 
-**Argument.** At each turn of the circle the corruption comes from inheritance, from sons "never having tried ill", not from the form itself.
+**Argument.** Each turn of the circle comes with a new generation, heirs by succession or sons who had "never tried ill", so the instability of the simple forms works through forgetting the ills that produced them.
 
 **Cross-reference.** Guicciardini names the same cause [[FG-CONS.1.2.03]] and aims his remedy for the optimates at it [[FG-CONS.1.2.04]].
 
@@ -49,7 +45,7 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## NM-DISC.1.2.08
 
-**Argument.** Rome is the test case of the second fortune: conflict and chance do what no founder did, and expelling the kings changes the name of royal power, not the power.
+**Argument.** Rome earns its second fortune only because its royal laws, though made for a kingdom, were conformable to free living and never left the right road; that condition from .02 is what lets chance finish the work.
 
 **Cross-reference.** The two fortunes [[NM-DISC.1.2.02]]. Guicciardini takes up the consuls from the other side: their authority, if royal, was annual, where his preferred head, like the Venetian doge, is elected for life with closely limited authority [[FG-CONS.1.2.02]].
 

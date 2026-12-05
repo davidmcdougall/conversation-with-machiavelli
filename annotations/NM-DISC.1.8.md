@@ -6,7 +6,7 @@ format: as annotations/NM-DISC.1.12.md
 cold_review: "date not recorded, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
 secondary_sources: "claude-opus-5-5, 2026-12-04: Dizionario Biografico and Enciclopedia machiavelliana citations in History notes; 2026-12-05: sixth pass (claude-opus-5-5), 'conventionally dated' wording under the DEC-013 ruling of 2026-12-05; see apparatus/bibliography.md"
-argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text"
+argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
 ---
 
 ## NM-DISC.1.8.01
@@ -19,7 +19,7 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## NM-DISC.1.8.02
 
-**Argument.** Proof is the whole difference between accusation and calumny, and a republic that opens its courts to accusers earns the right to punish those who speak only in the loggias.
+**Argument.** The remedy for calumny is more accusation, not less speech; the last sentence ties calumny back to I.7, since irritation without chastisement breeds the hatred that seeks extraordinary ways.
 
 **Cross-reference.** The courts are I.7's — "to the people, or to any magistracy or council" — now in the plural; the irritated who "avail themselves" are I.7's citizens who, without an ordinary outlet, turn to extraordinary ways. Guicciardini grants the conclusion in Machiavelli's own word, `detestabili` [[FG-CONS.1.8.01]].
 
@@ -31,7 +31,7 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## NM-DISC.1.8.04
 
-**Argument.** The one example Machiavelli chooses is a Guicciardini, which gives the reply a personal edge, and "however the case stood" leaves the man's guilt open.
+**Argument.** Machiavelli makes the case one cause among "other like causes", so Guicciardini's reversal, that the discords made the case, answers more than was claimed.
 
 **History.** The war against Lucca of 1429–1432, in which Florence failed to take the city, with Milanese help for Lucca. The accusations against Giovanni Guicciardini, commissary in 1430, are told in Machiavelli's *Istorie fiorentine* (book 4), among the quarrels of the years before the change of regime of 1433–1434 (Arrighi 2004). Giovanni was of Francesco Guicciardini's own family.
 

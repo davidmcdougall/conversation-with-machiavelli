@@ -6,7 +6,7 @@ format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-10-22, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D377, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
 secondary_sources: "claude-opus-5-5, 2026-12-04: Dizionario Biografico and Enciclopedia machiavelliana citations in History notes; see apparatus/bibliography.md"
-argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text"
+argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
 ---
 
 ## NM-DISC.1.47.01
@@ -29,7 +29,7 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## NM-DISC.1.47.04
 
-**Argument.** Pacuvius makes the people judge particular men, and its own judgments undo its general hatred: the deceit is discovered without his asserting anything.
+**Argument.** The particular judgments that undeceive the people are of the replacements, not of the senators: the first senator drawn is shouted down. Pacuvius ends a general hatred by showing the people it has no one better, and adds his own assurance that fear has humbled the senators.
 
 ## NM-DISC.1.47.05
 

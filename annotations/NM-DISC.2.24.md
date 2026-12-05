@@ -6,7 +6,7 @@ format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-11-23, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D491)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
 secondary_sources: "claude-opus-5-5, 2026-12-04: Dizionario Biografico and Enciclopedia machiavelliana citations in History notes; 2026-12-04 (third pass): Dizionario Biografico, Enciclopedia machiavelliana and other Treccani citations in History notes; 2026-12-05: fourth pass, Treccani citations (Dizionario Biografico, Enciclopedia machiavelliana, Enciclopedia Italiana, Dizionario di Storia, Storia di Venezia, Storia della civiltà europea); 2026-12-05: fifth pass (claude-opus-5-5), Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); 2026-12-05: sixth pass (claude-opus-5-5), 'conventionally dated' wording under the DEC-013 ruling of 2026-12-05; see apparatus/bibliography.md"
-argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text"
+argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
 ---
 
 ## NM-DISC.2.24.01
@@ -55,7 +55,7 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## NM-DISC.2.24.07
 
-**Argument.** The examples are chosen in pairs of unmaking and building, so that the princes who trusted to love or to an army are set against one who trusted to a fortress and lost it.
+**Argument.** Two princes unmake fortresses and trust love; the one who builds loses his. Yet Machiavelli concedes that Julius's fortress would have helped him had he behaved otherwise, so the harm here lies in the governing as much as in the fortress.
 
 **History.** Guidobaldo da Montefeltro was driven out by Cesare Borgia in 1502; the "accident" that let him return is, in the editor's reading, Alexander VI's death in 1503, though he had come back briefly in October 1502 (Benzoni 2004). Julius II took Bologna in 1506 (Irace 2014) and built a fortress at the Porta Galliera (Pastore 2001 for the fortress; its site at the Porta Galliera is the editor's, De Caro 1960 having Alidosi fortify the castle there); it was lost and razed when the Bentivoglio returned in 1511 (Pastore 2001); the governor is usually taken to be the legate, Cardinal Alidosi (the editor's identification; De Caro 1960 for Alidosi as legate from 1508). Niccolò Vitelli returned to Città di Castello in 1482 (Licciardello 2020). *The Prince*, chapter 20, gives the examples of Vitelli and Guidobaldo (the editor's reference).
 
@@ -63,7 +63,7 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## NM-DISC.2.24.08
 
-**Argument.** Genoa is offered as the decisive case because it shows both halves at once, the inutility of building and the utility of unmaking, and Ottaviano's maxim that the will of men keeps princes in their states is the chapter's thesis put in an example.
+**Argument.** Genoa's lesson is that the will of men, not the fortress, decided both outcomes: the fortress did not keep Genoa for the king, and Ottaviano has held it without one.
 
 **History.** The fortress is the Briglia, begun by Louis XII on the Capo di Faro in 1507 and surrendered to Ottaviano Fregoso in 1514 (Moretti 2014 for the identification; Alonge 2014 for its building by the king in 1507 and its surrender to Ottaviano after a siege of some months; Louis XII by name, the Capo di Faro and 1514 are the editor's). Ottaviano was doge of Genoa from 1513 and then governor for Francis I until 1522 (Brunelli 1998); "he has held it and holds it" places the writing within those years, and .14's "nearest times" of 1517 agrees (the editor's reading). Machiavelli's account passes over Giano Fregoso, doge in 1512-13 before Ottaviano (the editor's note; Brunelli 1998).
 
@@ -71,7 +71,7 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## NM-DISC.2.24.09
 
-**Argument.** For acquired cities the Roman alternative, companion or ruin, is set against the fortress, and Pisa's fortresses are said to have failed precisely by making Florence rest on them.
+**Argument.** For acquired cities the Roman choice, companion or ruin, is set against the fortress; the counterfactual claims only that the old ways might "perchance" have kept Pisa, and certainly would have done no worse.
 
 **History.** Charles VIII entered Pisa in November 1494; the Florentine fortresses there had been handed to him, and Pisa's revolt followed (Arrighi 2005 for the king at Pisa in mid-November; Fournel and Zancarini 2014a for the fortresses; Ieva 2014 for the revolt). Florence recovered Pisa only in 1509 (Ieva 2014).
 
@@ -85,7 +85,7 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## NM-DISC.2.24.11
 
-**Argument.** Machiavelli answers the objection by making the army, not the fortress, the cause of recovery, and by setting Capua, retaken without one, beside Tarentum.
+**Argument.** The reply is a counterfactual about cause, that the army would have recovered Tarentum anyway, and Guicciardini will claim the opposite causal role for the fortress at Brescia.
 
 **History.** Tarentum fell to Hannibal in the year conventionally dated 212 BC while its citadel held out under Livius, and was retaken by Fabius in 209 (Livy 25.7-11, 27.15-16); Capua was retaken in 211 (Livy 26). "At the end of a year" is Machiavelli's figure (the editor's references).
 
@@ -109,7 +109,7 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## NM-DISC.2.24.14
 
-**Argument.** The concession of a frontier fortress to a prince with good armies is the chapter's only grant, and it is made "not necessary"; the counsel for the weak prince, a fortified and well-disposed city, replaces the fortress with the subjects' goodwill.
+**Argument.** The frontier fortress is granted as sometimes useful to a prince with good armies, never necessary; the weak prince is told to fortify and furnish his own city and keep its citizens well disposed, which is a defence, though not a fortress.
 
 **History.** Francesco Maria della Rovere, deprived of Urbino by Leo X in 1516, recovered it with a mercenary army in 1517, then lost it again (the editor's dates; Benzoni 1998).
 

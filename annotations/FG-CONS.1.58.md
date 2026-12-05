@@ -5,12 +5,12 @@ kinds: argument · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-11-12, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D405, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
-argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text"
+argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
 ---
 
 ## FG-CONS.1.58.01
 
-**Argument.** He answers Machiavelli's reasons with the tradition and with reasons of number: in a lesser number *virtù* is more united, and in a multitude there can be no reasonable discourse.
+**Argument.** He answers Machiavelli's reasons with the tradition and with reasons of number: in a lesser number *virtù* is more united, and in a multitude there can be no reasonable discourse. His charge is against a people "by itself" and "merely popular" governments, the qualification on which his next paragraph's distinction rests.
 
 **Cross-reference.** The editor's reading: the reply's first words answer Machiavelli's doubt about a `provincia dura` [[NM-DISC.1.58.01]] with `sanza dubio`, and `molto aliena dalla opinione degli uomini` takes up Machiavelli's `contro alla comune opinione` [[NM-DISC.1.58.05]]; the two passages share the sense, not the words. `non sanza cagione è assomigliata la moltitudine alle onde del mare` answers Machiavelli's `non senza cagione si assomiglia la voce d'un Popolo a quella di Dio` [[NM-DISC.1.58.07]] in nearly his words: the same ground, the same verb, a different likeness.
 

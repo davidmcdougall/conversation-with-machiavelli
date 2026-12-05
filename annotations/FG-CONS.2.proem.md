@@ -5,12 +5,12 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-11-20, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D425, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
-argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text"
+argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
 ---
 
 ## FG-CONS.2.proem.01
 
-**Argument.** He grants the conclusion and refuses its ground: ages, not only places, differ in *virtù*, and the arts Machiavelli set aside become his first proof.
+**Argument.** He grants both the conclusion and its reasons and disputes only the claim of .04: ages differ in *virtù* or vice universally, "or at least" in some art or discipline, which lets the arts Machiavelli set aside serve as his first proof.
 
 **History.** The *Considerazioni* are dated between late 1529 and the first half of 1530 (Cutinelli-Rendina 2014); counted from then, `da cento cinquanta o dugento anni in qua` sets the revival of painting and sculpture in the fourteenth century, and the longer figure reaches the age the Florentine writers associated with Giotto. The identification is the editor's. The two causes he gives for the ages, the heavens' influence and an occult disposition, are kept as alternatives; he does not choose between them.
 

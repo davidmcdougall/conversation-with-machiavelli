@@ -6,18 +6,18 @@ format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-10-18, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D316, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
 secondary_sources: "claude-opus-5-5, 2026-12-05: fourth pass, Treccani citations (Dizionario Biografico, Enciclopedia machiavelliana, Enciclopedia Italiana, Dizionario di Storia, Storia di Venezia, Storia della civiltà europea); 2026-12-05: sixth pass (claude-opus-5-5), 'conventionally dated' wording under the DEC-013 ruling of 2026-12-05 and Treccani citations (Dizionario di Storia, Enciclopedia Italiana); see apparatus/bibliography.md"
-argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text"
+argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
 ---
 
 ## FG-CONS.1.29.01
 
-**Argument.** Adding ignorance and envy changes the answer, because on those two heads the people loses beyond comparison; on avarice he levels the two.
+**Argument.** Adding ignorance and envy changes the answer, since on those heads he believes the people far worse [[FG-CONS.1.29.03]]; and even on avarice, where Machiavelli acquitted peoples, he tilts the balance towards princes.
 
 **Cross-reference.** Machiavelli's division is the frame [[NM-DISC.1.29.01]]; his two acts, not rewarding and offending, are restated in his words [[NM-DISC.1.29.02]]. Where Machiavelli said it will be seen that peoples never used ingratitude through avarice [[NM-DISC.1.29.09]], Guicciardini believes that, if the people sins little in it, the prince does not sin much either; his "without doubt" is about the princes' rewards.
 
 ## FG-CONS.1.29.02
 
-**Argument.** His prudent prince manages the suspicion he feels, where Machiavelli's cannot, and the one concession, that princes' bites are harder, is a real one.
+**Argument.** His prince, "not wholly imprudent", manages suspicion by sometimes dissembling and by partial trust, where Machiavelli's can think only of securing himself. Granting that princes bite harder concedes the severity of their ingratitude while denying its frequency.
 
 **Cross-reference.** Set beside Machiavelli's mechanism, suspicion arising "at once" and impossible not to grow [[NM-DISC.1.29.03]], Guicciardini's prudent prince manages the suspicion he feels. The excuse Machiavelli granted Rome through suspicion, if its people followed Cato's opinion [[NM-DISC.1.29.08]], is the path Guicciardini closes. His "as will be said below" repeats Machiavelli's closing words [[NM-DISC.1.29.09]]; compare also Machiavelli's peoples who "bite more fiercely", in I.28.
 

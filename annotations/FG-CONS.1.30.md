@@ -6,12 +6,12 @@ format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-10-20, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D328, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
 secondary_sources: "claude-opus-5-5, 2026-12-04 (third pass): Dizionario Biografico, Enciclopedia machiavelliana and other Treccani citations in History notes; see apparatus/bibliography.md"
-argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text"
+argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
 ---
 
 ## FG-CONS.1.30.01
 
-**Argument.** His reasons for the prince's going concern the conduct of war, not gratitude, and his limit on Machiavelli's counsel, needed by tyrants and the insecure, comes from experience rather than argument.
+**Argument.** His reasons for the prince's going concern the conduct of war, not gratitude. He limits Machiavelli's counsel only tentatively ("I believe ... perhaps") to tyrants and those whose state is not firm, and the limit rests on experience ("or very seldom"), not argument.
 
 **Cross-reference.** Machiavelli gives no precept to the prince who stays at home through negligence or little prudence and sends a captain [[NM-DISC.1.30.02]]. Guicciardini's princes commonly make their wars through captains; he gives them no such cause, and reports that the mishaps do not, for that reason, follow, or very seldom.
 

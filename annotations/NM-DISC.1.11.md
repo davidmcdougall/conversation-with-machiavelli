@@ -6,12 +6,12 @@ format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-10-11, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D212, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
 secondary_sources: "claude-opus-5-5, 2026-12-04: Dizionario Biografico and Enciclopedia machiavelliana citations in History notes; 2026-12-05: sixth pass (claude-opus-5-5), 'conventionally dated' wording under the DEC-013 ruling of 2026-12-05 and Treccani citations (Dizionario di Storia); 2026-12-05: seventh pass (claude-opus-5-5), classical loci for claims marked as the editor's, cold-checked by a separate reader; see apparatus/bibliography.md"
-argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text"
+argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
 ---
 
 ## NM-DISC.1.11.01
 
-**Argument.** Religion enters the chapter as an instrument of ordering, chosen by an orderer to bring a ferocious people to obedience.
+**Argument.** Machiavelli frames the choice of Numa providentially ("the heavens judging") and Numa's turn to religion instrumentally, as a means to civil obedience.
 
 **History.** Numa Pompilius, by tradition Rome's second king (reigned 715–673 BC), a Sabine of Cures, chosen after an interregnum (Livy 1.17–21). Livy credits him with the priesthoods, the calendar and the cult of Fides.
 
@@ -39,7 +39,7 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## NM-DISC.1.11.05
 
-**Argument.** The concession that gross men made Numa's work easy becomes a rule for founders in the present.
+**Argument.** "Ben è vero" qualifies the praise: if times full of religion and gross men made Numa's work easy, his claim to the first rank is weakened, and Guicciardini takes the opening.
 
 **Cross-reference.** Guicciardini takes up this concession, "as the writer also says", keeps the times full of religion, drops the gross men, adds the neighbouring cities, and turns it against the ranking: it was easy to dispose the Roman people to religion [[FG-CONS.1.11.01]].
 

@@ -22,5 +22,20 @@ Per batch: edit, `build.py --all`, `validate`, `state --check`,
 - [x] 3. I.25, I.26, I.28, I.29, I.30, I.32, I.39, I.40
 - [x] 4. I.47, I.49, I.58, I.60, II.proem, II.10, II.12, II.13
 - [x] 5. II.14, II.15, II.19, II.24, III.17, III.19, III.24
-- [ ] Cold check by a separate subagent (model recorded)
+- [x] Cold check by a separate subagent (model recorded)
 - [ ] CHANGELOG entry; full diff to `Claude outputs/pass4.diff`
+
+## Cold check (done 2026-12-05)
+
+Four separate reviewers (claude-opus-5-5), none of which had seen the
+drafting, read every Argument note against the Italian and English beside
+it, ten or so pairs each. They checked 307 notes and made about 125
+findings: notes that still paraphrased, notes that dropped a condition or
+hedge in the text (`credo`, `forse`, "almost always", "many times"), a few
+misreadings, and some places where the text needed a note it lacked. No
+note ran over two sentences. The fixes were applied as the reviewers
+proposed, or reworded where a proposal itself overstated. Three more notes
+that only restated the text were deleted (Machiavelli I.1.01, I.2.01,
+III.19.01). The one reading-adjacent point, the reversed "the one ... the
+other" at Machiavelli I.14.04, is glossed in its note and leaves the
+reading unchanged.

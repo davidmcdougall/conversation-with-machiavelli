@@ -6,12 +6,12 @@ format: as annotations/NM-DISC.1.12.md
 cold_review: "date not recorded, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
 secondary_sources: "claude-opus-5-5, 2026-12-01: Dizionario Biografico citations in History notes; 2026-12-04: further Dizionario Biografico and Enciclopedia machiavelliana citations; see apparatus/bibliography.md"
-argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text"
+argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
 ---
 
 ## FG-CONS.1.8.01
 
-**Argument.** He grants the conclusion and doubts the remedy: calumny is natural to a free city and mostly harmless in a well-regulated one. Both examples are turned against Machiavelli, Cosimo's rise put down to prudence and wealth, and Giovanni Guicciardini's case made the product of the city's discords, not their cause.
+**Argument.** He grants the conclusion and doubts the remedy: calumny is natural to a free city and never an important disorder in one "otherwise well regulated". By his own account Florence was most disordered, which concedes the ground of Machiavelli's Florentine examples.
 
 **History.** Fabius Maximus, dictator in 217 BC, was decried at Rome for cowardice, and made suspect of collusion when Hannibal spared his estate; his master of the horse was given equal command (Livy 22.12–26). Cosimo de' Medici, exiled in 1433, returned in 1434 and led Florence until his death in 1464 through his wealth, his bank and his party (Kent 2009); Guicciardini's charge here, corruption and a walk to tyranny, is the conventional one against a rule kept under republican forms. Canestrini's note on Cosimo, which is his and is not carried, glosses Machiavelli's unnamed citizen the same way. Giovanni Guicciardini was commissary at Lucca in 1430 (Arrighi 2004); Canestrini's other note says the calumny was favoured by `nobili venduti a Cosimo`, "nobles sold to Cosimo".
 

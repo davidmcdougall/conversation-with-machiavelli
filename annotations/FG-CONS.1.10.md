@@ -6,12 +6,12 @@ format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-10-07, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D197, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
 secondary_sources: "claude-opus-5-5, 2026-12-01: Dizionario Biografico citations in History notes; 2026-12-05: fifth pass (claude-opus-5-5), Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); see apparatus/bibliography.md"
-argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text"
+argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
 ---
 
 ## FG-CONS.1.10.01
 
-**Argument.** He answers his charge that the author "confounds the examples" by sorting the cases, and the case Machiavelli did not consider, the citizen driven towards a tyranny by necessity, he draws from Florence under the siege government, in the first person.
+**Argument.** He sorts the cases Machiavelli confounds; the rare one Machiavelli did not consider, the citizen driven towards a tyranny by necessity, merits "much excuse", and he draws it from his own city under the siege government.
 
 **History.** The Medici were driven from Florence in May 1527, after the sack of Rome, and the popular government restored. In 1529 Clement VII and Charles V made peace at Barcelona, and from October the imperial army under Philibert of Chalon, prince of Orange, besieged the city; he was killed at Gavinana in August 1530, days before Florence surrendered. The Eight (the Otto di Guardia) were the magistracy of police and security. Guicciardini, who had served the Medici pope, learned in early December 1529 that the Eight had cited him, left for Lucca, and in March 1530 was condemned by the Quarantia to exile and the loss of his property (Jodogne and Benzoni 2004); the citizens of his example are, it seems, men of his own party. The present tenses (`è tirannico`, `ha condotti`) suggest the reply was written while the siege government stood. "Of '26" is as both editions print it; the change came in 1527.
 
@@ -27,7 +27,7 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## FG-CONS.1.10.03
 
-**Argument.** He does not know which king has adopted the succession by choice that his own design for the mixed government prescribed, so he doubts that the remedy he proposes will ever be applied by those who would have to apply it.
+**Argument.** His "I do not know" and "I believe" leave room for exceptions, but succession by election, which he prescribed in I.2, runs against fathers' love of their sons, so where it survives he credits necessity rather than any king's will.
 
 **History.** Sparta had two hereditary kings, of the Agiad and Eurypontid houses (Momigliano et al. 1936). Rome's kings after Romulus were chosen after an interregnum: Numa, the first, by the senate (*Dizionario di Storia* 2010k; in Livy 1.17–18 the people, offered the choice, left it to the senate, as at I.11); Tullus and Ancus, in Livy, by the people with the senate's sanction (Livy 1.22, 1.32).
 
@@ -35,6 +35,6 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## FG-CONS.1.10.04
 
-**Argument.** The rubric's proportion is turned against the book: what is so rarely done is lightly blamed, and the case of "no excuse whatever" is denied to exist.
+**Argument.** What is so rarely done ("very few and perhaps none") merits only lesser reproof when left undone, which softens Machiavelli's "no excuse whatever" into a lesser blame.
 
 **Cross-reference.** "In books": the *Discorsi*, presumably, among them. Machiavelli granted "some excuse" to the prince who would not order the city if ordering meant laying down the principate, and "no excuse whatever" where it did not [[NM-DISC.1.10.08]]. Guicciardini's lesser reproof falls on the first case, close to Machiavelli's "some excuse"; what he denies is that the second is ever met, since tyrants are held back by danger and kings by love of their sons. Compare his reply to I.9, where the founder who lays down his authority is supremely laudable and perhaps Lycurgus alone.

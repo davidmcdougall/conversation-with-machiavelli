@@ -6,7 +6,7 @@ format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-11-20, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D447, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
 secondary_sources: "claude-opus-5-5, 2026-12-04 (third pass): Dizionario Biografico, Enciclopedia machiavelliana and other Treccani citations in History notes; 2026-12-05: fifth pass (claude-opus-5-5), Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); 2026-12-05: sixth pass (claude-opus-5-5), Treccani citations (Dizionario di Storia, Enciclopedia Italiana); 2026-12-05: seventh pass (claude-opus-5-5), classical loci for claims marked as the editor's, cold-checked by a separate reader; see apparatus/bibliography.md"
-argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text"
+argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
 ---
 
 ## NM-DISC.2.12.01
@@ -17,7 +17,7 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## NM-DISC.2.12.02
 
-**Argument.** These authorities are cited by the party that favours assailing, not judged by Machiavelli; he will answer only Hannibal's, and only for the armed case [[NM-DISC.2.12.06]].
+**Argument.** These authorities are cited by the party that favours assailing, not judged by Machiavelli, and he will answer only Hannibal's, and only for the armed case [[NM-DISC.2.12.06]].
 
 **History.** The Croesus story is Herodotus' (1.206-214): Cyrus took the counsel, crossed into the Massagetae's country and was killed there. Machiavelli tells only the counsel. Hannibal's counsel to Antiochus III is in Livy (34.60). Agathocles of Syracuse invaded Africa in 310 BC while Syracuse was besieged (*Dizionario di Storia* 2010b, which dates his defeat at the Ecnomus to 310 and has him break the blockade and carry the war into Africa; 310 for the crossing is the editor's); Scipio Africanus crossed to Africa in 204 BC (*Dizionario di Storia* 2011k), and Hannibal was recalled from Italy in 203 BC (Costanzi 1929a). The identifications are the editor's.
 
@@ -25,7 +25,7 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## NM-DISC.2.12.03
 
-**Argument.** The case for awaiting is also reported, not judged, though its modern example comes closest to Machiavelli's own experience: Ferdinand's counsel is set beside the loss that followed its neglect.
+**Argument.** The awaiting party's modern example sits awkwardly with Machiavelli's own rule for disarmed states (.05), since a disarmed Naples was lost by sending its army out; Guicciardini resolves this by separating carrying war to the enemy's home from meeting him outside one's own country.
 
 **History.** The Athenian expedition to Sicily ended in disaster in 413 BC. Ferdinand I of Naples (Ferrante) died in January 1494; Charles VIII invaded later that year, and Alfonso II sent forces into Romagna under his son Ferrandino before abdicating early in 1495 (Mormone 1960; Brunelli 1996; Fournel and Zancarini 2014a). The identifications are the editor's, and the sequence is Machiavelli's.
 
@@ -47,7 +47,7 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## NM-DISC.2.12.06
 
-**Argument.** For the armed case Hannibal's authority is set aside on the ground of his passion and advantage, and the Roman counterfactual is stated as a certainty, not argued as a probability; it is this certainty that Guicciardini refuses.
+**Argument.** Machiavelli disqualifies Hannibal's authority by its motive rather than answering it, then rests the armed case on a Roman counterfactual; Guicciardini rejects that counterfactual's premise as an impossible case, not its confidence.
 
 **History.** The Cimbri defeated Roman armies beyond the Alps (at Noreia in Noricum, 113 BC; at Arausio in Gaul, 105 BC) and were destroyed by Marius at Vercellae in 101 BC (*Dizionario di Storia* 2010d for the defeat in Noricum in 113 and the battle of Arausio, not for its year; *Dizionario di Storia* 2010j for Marius' victory at the Campi Raudii in 101; Plutarch, *Marius* 25, for Vercellae; the name Noreia is the editor's). The Gallic war after the first Punic war is presumably the invasion of 225 BC, ended at Telamon in Etruria (Mori et al. 1937). The identifications are the editor's.
 
@@ -55,6 +55,6 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## NM-DISC.2.12.07
 
-**Argument.** The counsel is conditioned throughout on the two cases distinguished, so neither half is a general rule about where to fight.
+**Argument.** The counsel depends on the two cases, and the armed half covers only "a powerful and dangerous war", so neither half is a general rule about where to fight.
 
 **Cross-reference.** Guicciardini's reply does not deny either half. It adds conditions the distinction leaves out [[FG-CONS.2.12.01]], and where forces are even and one is ordered with the forces needed, he "should be inclined to counsel" not awaiting war at home [[FG-CONS.2.12.02]].

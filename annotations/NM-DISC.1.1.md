@@ -6,12 +6,8 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 model: {drafting: "Claude Opus 5.5 (model of the session that first committed this file, 201eb14; drafting step not separately recorded)", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
 secondary_sources: "claude-opus-5-5, 2026-12-04 (third pass): Dizionario Biografico, Enciclopedia machiavelliana and other Treccani citations in History notes; 2026-12-05: fourth pass, Treccani citations (Dizionario Biografico, Enciclopedia machiavelliana, Enciclopedia Italiana, Dizionario di Storia, Storia di Venezia, Storia della civiltà europea); 2026-12-05: fifth pass (claude-opus-5-5), Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); see apparatus/bibliography.md"
-argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text"
+argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
 ---
-
-## NM-DISC.1.1.01
-
-**Argument.** The opening states the chapter's premise, that Rome's beginning explains everything that followed.
 
 ## NM-DISC.1.1.02
 
@@ -29,7 +25,7 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## NM-DISC.1.1.05
 
-**Argument.** The two tests of a founder's *virtù* lay out the plan: this chapter takes the site and defers the laws ("as will be said below").
+**Argument.** The two tests, site and laws, are not kept apart: by .06 the laws have to make up for what a fertile site fails to do.
 
 ## NM-DISC.1.1.06
 

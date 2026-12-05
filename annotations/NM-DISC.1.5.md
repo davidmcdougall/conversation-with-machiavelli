@@ -6,7 +6,7 @@ format: as annotations/NM-DISC.1.12.md
 cold_review: "date not recorded, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
 secondary_sources: "claude-opus-5-5, 2026-12-04 (third pass): Dizionario Biografico, Enciclopedia machiavelliana and other Treccani citations in History notes; 2026-12-05: sixth pass (claude-opus-5-5), 'conventionally dated' wording under the DEC-013 ruling of 2026-12-05 and Treccani citations (Dizionario di Storia); 2026-12-05: seventh pass (claude-opus-5-5), classical loci for claims marked as the editor's, cold-checked by a separate reader; see apparatus/bibliography.md"
-argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text"
+argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
 ---
 
 ## NM-DISC.1.5.01
@@ -19,11 +19,11 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## NM-DISC.1.5.02
 
-**Argument.** Judged by its end, duration, the case goes to Sparta and Venice; that Machiavelli argues Rome's side first shows that duration is not his only measure.
+**Argument.** Conceding the verdict of outcomes to Sparta and Venice at the start, Machiavelli rests Rome's case on a reason about appetites: the people want only not to be dominated.
 
 ## NM-DISC.1.5.03
 
-**Argument.** The aristocratic case is given its strongest example, Rome itself, so Machiavelli's preference for the popular guard has to survive Marius.
+**Argument.** The aristocratic case is given its strongest example, Rome itself, where the plebs' guard led from one consul to Marius; Machiavelli's conditional verdict in .04 has to absorb it.
 
 **History.** The Licinian-Sextian laws, conventionally dated 367 BC, required, as Livy reports, that one consul be plebeian; the first, Lucius Sextius, held office in the year conventionally dated 366 (Livy 7.1). Plebeians reached the censorship in 351 and the praetorship in 337 (*Dizionario di Storia* 2011e). Both consulships were open by law from the year conventionally dated 342 (Livy 7.42, who found the law in some of his sources), but two plebeians first held them together in 172 BC (*Dizionario di Storia* 2011e). The defenders' order — one consul, both, then the censorship and praetorship — is rhetorical, not chronological. Marius, consul seven times between 107 and 86 BC, was the popular leader whose rivalry with Sulla ended in civil war (*Dizionario di Storia* 2010j for the seven consulships; the rest is the editor's).
 

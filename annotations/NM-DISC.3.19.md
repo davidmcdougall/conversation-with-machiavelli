@@ -6,12 +6,10 @@ format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-11-25, commentary reviewed by a separate reviewer (D507)"
 model: {drafting: "Claude Opus 5.5 (claude-opus-5-5), the session that drafted and committed this file", cold_review: "subagent of that session; model inherited from it, not separately recorded"}  # DEC-011
 secondary_sources: "2026-12-05: sixth pass (claude-opus-5-5), Treccani citations (Dizionario di Storia); see apparatus/bibliography.md"
-argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text"
+argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
 ---
 
 ## NM-DISC.3.19.01
-
-**Argument.** The chapter begins from a contrast of two commanders sent out at once, so that the difference in outcome can be laid to their manner of commanding (the editor's reading).
 
 **History.** The consuls are Appius Claudius and Titus Quinctius, in the year Livy places after the tribune Volero's law on the election of plebeian magistrates in the tribal assembly, which the patricians answered by making Appius consul (Livy 2.56; traditionally 471 BC). Appius was sent against the Volsci and Quinctius drew the Aequi (2.58). Livy has Appius hate the plebs more than his father had; his army, hostile to him, did everything slowly and obstinately (2.58), broke before the Volsci and fled to camp; he had the men who had lost their arms, the standard-bearers who had lost their standards and the centurions who had left the ranks beaten and beheaded, and decimated the rest (2.59). Quinctius, milder by nature, lived in concord with his soldiers and gave them the whole of the booty (2.60) (the editor's references, checked against the Latin Library text). Machiavelli's "almost routed, he fled from his province" compresses Livy's flight and the withdrawal to friendly ground (2.59) (the editor's reading).
 
@@ -27,7 +25,7 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## NM-DISC.3.19.03
 
-**Argument.** For companions love and compliance work better, with the exception of an excessive *virtù* like Torquatus' kept as a condition; how such captains fared against the loved ones is not said (the editor's reading).
+**Argument.** With companions penalty cannot be used "wholly", and love and compliance did better "many times", not always; an excessive *virtù* like Torquatus' is kept as the exception.
 
 **History.** Titus Manlius Torquatus, consul in 340 BC, who had his own son executed for fighting against orders (*Dizionario di Storia* 2010y for the consulship of 340 and the sentence on the son, which it gives as part of the tradition); Machiavelli sets his harshness beside the humanity of Valerius Corvinus in III.22, a chapter to which Canestrini prints no reply (the editor's cross-reference).
 
@@ -35,7 +33,7 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## NM-DISC.3.19.04
 
-**Argument.** Severity toward subjects is bounded by the need to avoid hatred, and the bound is practical: leave their property alone, since bloodshed without rapine is seldom necessary and with it never ceases.
+**Argument.** The turn to the property of subjects moves the danger from the subjects' response to the ruler's own appetite: severity becomes hateful when rapine lies under it.
 
 **History.** The "other Treatise" is *The Prince*, chapter 17, where a prince is to make himself feared in such a way that, if he does not gain love, he flees hatred, which he does by abstaining from the property of his citizens and subjects, and where pretexts for taking property are said never to fail (the editor's reference). The 1554 edition's `felicità`, happiness, for `facilità`, and its `non necessitato` for `se non necessitato`, are recorded in the variant notes.
 

@@ -6,18 +6,18 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
 secondary_sources: "claude-opus-5-5, 2026-12-04 (third pass): Dizionario Biografico, Enciclopedia machiavelliana and other Treccani citations in History notes; 2026-12-05: fourth pass, Treccani citations (Dizionario Biografico, Enciclopedia machiavelliana, Enciclopedia Italiana, Dizionario di Storia, Storia di Venezia, Storia della civiltà europea); 2026-12-05: sixth pass (claude-opus-5-5), Treccani citations (Enciclopedia Italiana); see apparatus/bibliography.md"
-argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text"
+argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
 ---
 
 ## FG-CONS.1.2.01
 
-**Argument.** "There is no doubt" concedes Machiavelli's conclusion in a line; Guicciardini's interest is the qualification, that the mixture take each form's good and leave its bad, and the reply is a design for doing that.
+**Argument.** Even election, the remedy Machiavelli's cycle implies, gives "not entire security": choosers are deceived and power changes the man, so the design must limit the office as well as fill it differently.
 
 **Cross-reference.** The mixed government in Machiavelli [[NM-DISC.1.2.07]]; the corruption of princes by inheritance [[NM-DISC.1.2.05]].
 
 ## FG-CONS.1.2.02
 
-**Argument.** He prefers less good with security to more good with danger, and that preference, rather than a theory of forms, makes Venice his model against Sparta and Rome.
+**Argument.** The preference for "little good and secure" is what makes Venice his model, and its perpetuity is conditional on election and limited authority ("when it is so").
 
 **History.** The doge of Venice was elected for life. Canestrini's note: he could undertake nothing without the Great Council, the Senate (*Pregadi*) and the *Collegio*. Servius Tullius was the sixth king of Rome, Tarquinius Superbus the seventh and last, expelled in the tradition in 509 BC (*Dizionario di Storia* 2011a; 2011b).
 

@@ -6,7 +6,7 @@ format: as annotations/NM-DISC.1.12.md
 cold_review: "date not recorded, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
 secondary_sources: "claude-opus-5-5, 2026-12-04 (third pass): Dizionario Biografico, Enciclopedia machiavelliana and other Treccani citations in History notes; 2026-12-05: fourth pass, Treccani citations (Dizionario Biografico, Enciclopedia machiavelliana, Enciclopedia Italiana, Dizionario di Storia, Storia di Venezia, Storia della civiltà europea); 2026-12-05: fifth pass (claude-opus-5-5), Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); see apparatus/bibliography.md"
-argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text"
+argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
 ---
 
 ## NM-DISC.1.6.01
@@ -17,7 +17,7 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## NM-DISC.1.6.02
 
-**Argument.** Crediting Venice's quiet to chance more than to prudence makes it a model that cannot simply be copied.
+**Argument.** Venice's quiet rests on conditions: everyone then resident was included, and latecomers were few and never employed where they could gain authority. The last is the one .04 shows Rome could not meet.
 
 **History.** The closing Machiavelli describes is the *Serrata* of the Great Council, begun in 1297 (Descendre 2014) and completed by stages into the 1320s, which made membership hereditary in the families admitted (*Dizionario di Storia* 2011c for the laws of the early fourteenth century that made it hereditary; "into the 1320s" is the editor's); the "gentlemen" are the patricians inscribed in it. It did not admit everyone then living in Venice, as Machiavelli's account has it (Descendre 2014).
 
@@ -45,7 +45,7 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## NM-DISC.1.6.06
 
-**Argument.** The balanced, non-expanding republic is granted only to be withdrawn: since necessity moves what reason would keep still, Machiavelli chooses the "more honourable part" over the safer one.
+**Argument.** Machiavelli believes the balanced republic best but, as he "believes", impossible to hold, because necessity moves what reason would keep still; he orders for expansion as a precaution against necessity, not by preference.
 
 **Cross-reference.** Idleness that makes a city effeminate or divided is the danger I.1 assigns to fertile sites (I.1 .06).
 

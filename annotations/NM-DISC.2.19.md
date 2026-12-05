@@ -6,7 +6,7 @@ format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-11-22, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D483)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
 secondary_sources: "claude-opus-5-5, 2026-12-04 (third pass): Dizionario Biografico, Enciclopedia machiavelliana and other Treccani citations in History notes; 2026-12-05: fourth pass, Treccani citations (Dizionario Biografico, Enciclopedia machiavelliana, Enciclopedia Italiana, Dizionario di Storia, Storia di Venezia, Storia della civiltà europea); 2026-12-05: fifth pass (claude-opus-5-5), Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); 2026-12-05: sixth pass (claude-opus-5-5), 'conventionally dated' wording under the DEC-013 ruling of 2026-12-05 and Treccani citations (Enciclopedia Italiana); 2026-12-05: seventh pass (claude-opus-5-5), classical loci for claims marked as the editor's, cold-checked by a separate reader; see apparatus/bibliography.md"
-argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text"
+argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
 ---
 
 ## NM-DISC.2.19.01
@@ -43,19 +43,19 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## NM-DISC.2.19.06
 
-**Argument.** The emperor's authority without forces is what keeps the German diversity at peace, an exception to Machiavelli's usual rule that reputation follows arms.
+**Argument.** The emperor's unarmed authority damps wars among the German diversity rather than preventing them, and the longest wars, those with the Swiss, are the ones it could not end, since there was never accord "except by force".
 
 **History.** The emperors were Habsburg dukes of Austria from 1438 (Sodano 2014a for the Habsburgs' hold on the imperial crown from Albert II's election in 1438; "dukes of Austria" is the editor's); Maximilian's war with the Swiss (Zanzi 2014 for the Habsburg defeat of 1499), ended at Basel in 1499 (Pincherle et al. 1930), is the editor's example. "Filiburgo" is taken here for Fribourg (the editor's identification; the 1554 prints `Filiborg`).
 
 ## NM-DISC.2.19.07
 
-**Argument.** The conditions that let the German communities stay small are found nowhere else, so for everyone else the choice is narrowed to leagues or the Roman way.
+**Argument.** Only two ways remain; the third, by subjects, silently drops out, and it is the way Guicciardini's Florence and Venice follow.
 
 **Cross-reference.** Discourses II.4 sets out three ways of expanding: leagues, as the Tuscans and the Swiss; companions, as Rome; and subjects, as Sparta and Athens, the last judged useless there. Two remain here (the editor's link). Guicciardini's reply does not consider leagues, and his "many subjects" defend the third way, in the editor's reading [[FG-CONS.2.19.01]].
 
 ## NM-DISC.2.19.08
 
-**Argument.** The paragraph turns the general argument on Florence and Venice: the fault is acquiring empire without forces and without knowing the Roman way, and the blame is greater because the Roman example was there to be followed.
+**Argument.** The charge is fiscal as much as military: a state that pays more for its wars than its acquisitions return gains empire and loses forces. Guicciardini answers on exactly this ground, with revenues and private wealth.
 
 **History.** Venice's dominion on the mainland was checked at Agnadello in 1509 (Ruggiero 2014); Florence's wars for Pisa ran from 1494 to 1509 (Ieva 2014) (the editor's examples, not Machiavelli's).
 
@@ -63,7 +63,7 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## NM-DISC.2.19.09
 
-**Argument.** The damage of soft acquisitions is a second and separate harm, which threatens even a well-ordered republic; Capua is the proof only because its conditions, nearness and an uncorrupted Rome, held.
+**Argument.** Soft acquisitions are a second harm that can "sometimes" reach even a well-ordered republic; Rome escaped at Capua only because the city was near and itself uncorrupted, and without these conditions Machiavelli calls the ruin certain.
 
 **History.** Rome received Capua's surrender in the year conventionally dated 343 BC; the next year part of the Roman garrison there conspired to seize the city, and the mutiny that followed was ended by the dictator Valerius Corvus (Livy 7.38-41; the quotation is 7.38.5). Hannibal wintered in Capua after Cannae, 216-215 BC (Costanzi 1929a for the winter at Capua after Cannae; Livy 23.18 for the winter, in the year conventionally dated 216-215; the references are the editor's). The Juvenal is Satires 6.292-293; Machiavelli's line replaces the poet's `saevior armis` with `gula` (the editor's comparison).
 

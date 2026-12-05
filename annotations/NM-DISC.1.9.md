@@ -6,7 +6,7 @@ format: as annotations/NM-DISC.1.12.md
 cold_review: "date not recorded, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D179, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
 secondary_sources: "2026-12-05: sixth pass (claude-opus-5-5), Treccani citations (Dizionario di Storia, Enciclopedia Italiana); 2026-12-05: seventh pass (claude-opus-5-5), classical loci for claims marked as the editor's, cold-checked by a separate reader; see apparatus/bibliography.md"
-argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text"
+argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
 ---
 
 ## NM-DISC.1.9.01
@@ -33,7 +33,7 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## NM-DISC.1.9.04
 
-**Argument.** Read as a pair, the two kings are the demonstration: the reformer who did not make himself alone was killed, and the one who did, by violence, nearly succeeded.
+**Argument.** Read as a pair, the two kings are the demonstration: the reformer who did not make himself alone was killed in his first beginnings, and the one who did failed only to outside force.
 
 **History.** Agis IV (king c. 244–241 BC) proposed a cancellation of debts and a redistribution of land and was executed on the ephors' order (Costanzi 1929b for the cancellation of debts, decreed, the redistribution promised and not carried out, and his condemnation to death; Plutarch, *Agis* 19 and 21, for his death on the ephors' order; the reign dates are the editor's). Cleomenes III (king c. 235–222) killed four of the five ephors (c. 227; Machiavelli's "all" is his), abolished the ephorate, cancelled debts and redistributed land, and was defeated by Antigonus Doson of Macedon at Sellasia (c. 222; *Dizionario di Storia* 2011m), dying in exile in Egypt (*Dizionario di Storia* 2010q for his accession in 235, the killing of the ephors, the reforms of Agis taken up and the flight to Egypt; Plutarch, *Cleomenes* 8, 10 and 11, for the four ephors killed, the ephorate abolished and land redistributed, and 10 for the cancellation of debts, which Plutarch has him announce; the year 227 is the editor's). Machiavelli's source is probably Plutarch's *Agis and Cleomenes*, perhaps in a Latin version. The 1554 edition has Cleomenes summon the ephors rather than kill them (NM-DISC-I9-D007).
 

@@ -6,12 +6,12 @@ format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-11-21, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D455, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
 secondary_sources: "claude-opus-5-5, 2026-12-05 (fifth pass): Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); 2026-12-05: sixth pass (claude-opus-5-5), 'conventionally dated' wording under the DEC-013 ruling of 2026-12-05; 2026-12-05: seventh pass (claude-opus-5-5), classical loci for claims marked as the editor's, cold-checked by a separate reader; see apparatus/bibliography.md"
-argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text"
+argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
 ---
 
 ## NM-DISC.2.13.01
 
-**Argument.** The proviso confines the claim to rising, not to holding a degree given or inherited, and the asymmetry, that fraud alone can suffice and force alone cannot, is the chapter's real thesis. The proof is offered as what a reader of the lives will see, not argued.
+**Argument.** The proviso confines the claim to rising, not to degrees given or inherited, and the asymmetry, that fraud alone can suffice and force alone cannot, is offered as belief ("Nor do I believe") on the strength of the lives rather than argued.
 
 **History.** Philip II of Macedon (r. 359-336 BC), a younger son of King Amyntas III, spent part of his youth as a hostage at Thebes before he came to the throne (*Dizionario di Storia* 2010f for his father, the years at Thebes and his death in 336, not for the year of his accession; Diodorus 16.2 for Philip as Amyntas' youngest son); Agathocles, a Syracusan of humble birth, made himself tyrant of Syracuse about 316 BC (*Dizionario di Storia* 2010b for 316; "of humble birth" is the editor's). Machiavelli names them without telling their stories here; he tells Agathocles' in *The Prince*, chapter 8. The identifications are the editor's.
 
@@ -43,6 +43,6 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## NM-DISC.2.13.05
 
-**Argument.** The closing claim is about blame, not success, and it is comparative: covered fraud is less vituperable, not blameless.
+**Argument.** The close joins two claims: fraud is always necessary to rise, which Guicciardini questions, and it is less blameworthy the more it is covered. The second is comparative, so covered fraud is less vituperable, not blameless.
 
 **Cross-reference.** Guicciardini's last sentence answers "always necessary" with a question he leaves open: it can be disputable whether fraud is always a good instrument for arriving at greatness, because often with deceit many fine strokes are made, and often also having the name of fraudulent takes away the occasion of attaining one's intents. Against fraud that is less vituperable the more it is covered, his Caesar rises always uncovering his ambition [[FG-CONS.2.13.01]].

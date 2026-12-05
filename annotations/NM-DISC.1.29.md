@@ -6,7 +6,7 @@ format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-10-18, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D316, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
 secondary_sources: "claude-opus-5-5, 2026-12-04: Dizionario Biografico and Enciclopedia machiavelliana citations in History notes; 2026-12-05: fifth pass (claude-opus-5-5), Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); 2026-12-05: sixth pass (claude-opus-5-5), 'conventionally dated' wording under the DEC-013 ruling of 2026-12-05 and Treccani citations (Enciclopedia Italiana); see apparatus/bibliography.md"
-argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text"
+argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
 ---
 
 ## NM-DISC.1.29.01
@@ -25,7 +25,7 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## NM-DISC.1.29.04
 
-**Argument.** Antonius is offered as the victim of his prince, though in Machiavelli's own telling the agent is Mucianus.
+**Argument.** Machiavelli divides the act between Mucianus, who strips Antonius of command, and Vespasian, whose reception leaves him without rank; Guicciardini's reply uses the first and excuses the second.
 
 **History.** Tacitus, *Histories* 3-4. Antonius led the Danube legions into Italy in the autumn of 69, won the second battle of Bedriacum near Cremona, and took Rome in December. Mucianus, governor of Syria, arrived after and took control; Antonius went to Vespasian at Alexandria and was received less warmly than he had hoped, though not with hostility (*Histories* 4.80). Tacitus does not record his death; he is known to have lived on into old age (Columba 1929, which has him live past sixty, a friend of Martial). Vespasian was in Egypt, not Asia.
 
@@ -33,7 +33,7 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## NM-DISC.1.29.05
 
-**Argument.** The conclusion lands on the prince's nature: once suspicion is a necessity, gratitude to victorious captains is called impossible.
+**Argument.** The "impossible" goes beyond the two examples, and it is pitched to prepare the turn in .06: what a prince cannot defend himself from, a people may be forgiven.
 
 **History.** Gonzalo Fernández de Córdoba, the Great Captain, defeated the French at Cerignola and the Garigliano in 1503 and governed Naples as viceroy (Fournel and Zancarini 2014b). Ferdinand came in the autumn of 1506, left in June 1507 taking Gonzalo with him, and did not employ him again; Gonzalo died at Granada in 1515 (Fournel and Zancarini 2014b).
 
@@ -49,7 +49,7 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## NM-DISC.1.29.07
 
-**Argument.** Setting Coriolanus and Camillus aside leaves Scipio as Rome's one example, which the next paragraph excuses.
+**Argument.** Coriolanus and Camillus are set aside under the rule of I.24: exiled for an injury they did, they were punished, not repaid with ingratitude. That leaves Scipio, whose case .08 excuses only on a condition.
 
 **History.** Coriolanus went into exile in the year conventionally dated 491 BC and led the Volsci against Rome (Livy 2.35-40). Camillus was exiled in the year conventionally dated 391 over the spoils of Veii and recalled to save Rome from the Gauls (Livy 5.32, 5.46-55).
 

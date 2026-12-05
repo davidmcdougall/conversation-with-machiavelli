@@ -6,12 +6,12 @@ format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-11-02, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D387, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
 secondary_sources: "claude-opus-5-5, 2026-12-05: fourth pass, Treccani citations (Dizionario Biografico, Enciclopedia machiavelliana, Enciclopedia Italiana, Dizionario di Storia, Storia di Venezia, Storia della civiltà europea); 2026-12-05: fifth pass (claude-opus-5-5), Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); 2026-12-05: sixth pass (claude-opus-5-5), 'conventionally dated' wording under the DEC-013 ruling of 2026-12-05 and Treccani citations (Enciclopedia machiavelliana); see apparatus/bibliography.md"
-argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text"
+argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
 ---
 
 ## NM-DISC.1.49.01
 
-**Argument.** Rome shows that even a city with many lawgivers keeps discovering new necessities; the censors matter as an order that slowed corruption.
+**Argument.** Even Rome's best provision only deferred corruption, and only while Rome was free, so the difficulty of providing laws is permanent even in the most favourable case.
 
 **History.** Livy places the beginning of the censorship in the year conventionally dated 443 BC (4.8). The kings named are four of the seven; the Ten are the decemvirs of the years conventionally dated 451-449 BC, Machiavelli's subject at I.40.
 
@@ -33,7 +33,7 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## NM-DISC.1.49.04
 
-**Argument.** The two Roman provisions answer each other, the ordinary appeal and, where delay was dangerous, the dictator, who is not named here as a danger.
+**Argument.** The dictator is harmless here only on the condition the sentence puts last, that Rome never took refuge in him except through necessity.
 
 **Cross-reference.** The appeal to the plebs is mentioned at I.32 and is at issue with the Ten at I.40; the dictator is the matter of I.34, which this edition does not pair.
 

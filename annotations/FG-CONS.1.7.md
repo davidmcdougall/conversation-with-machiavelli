@@ -6,7 +6,7 @@ format: as annotations/NM-DISC.1.12.md
 cold_review: "date not recorded, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
 secondary_sources: "2026-12-05: sixth pass (claude-opus-5-5), 'conventionally dated' wording under the DEC-013 ruling of 2026-12-05 and Treccani citations (Dizionario di Storia, Dizionario Biografico); 2026-12-05: seventh pass (claude-opus-5-5), classical loci for claims marked as the editor's, cold-checked by a separate reader; see apparatus/bibliography.md"
-argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text"
+argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
 ---
 
 ## FG-CONS.1.7.01
@@ -19,7 +19,7 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## FG-CONS.1.7.02
 
-**Argument.** His reason against the people as judge, that the multitude judges by surfaces and is led into servitude before it sees where it is going, is the view Machiavelli contests in I.58.
+**Argument.** Against Machiavelli's many judges he sets, as his own opinion, a double danger, a narrow bench grown powerful and a broad one grown timid, so "more than fifty" is a compromise; the people are excluded because those who court them cannot be judged by them.
 
 **History.** The Gracchi: Tiberius, tribune in 133 BC, killed by senators in a riot; Gaius, tribune in 123–122, died in 121, hunted down after the senate's decree authorised force (*Dizionario di Storia* 2010x and *Dizionario di Storia* 2010w, which has the consul Opimius given full powers; Cicero, *In Catilinam* 1.4, and Plutarch, *Gaius Gracchus* 14, for the senate's decree; Plutarch, *Gaius Gracchus* 16-17, for the pursuit). Manlius Capitolinus, charged with aiming at kingship, was imprisoned by a dictator named in the year conventionally dated 385; in 384, accused by tribunes, he was condemned by the people and thrown from the Tarpeian rock (Livy 6.11–20). Once the design was out, the people did condemn him, as Guicciardini's `insino` allows. The Quarantia, a court for crimes against the state on the Venetian model (Arrighi 2000 for a special court instituted to judge crimes against the state; "on the Venetian model" is the editor's): by Canestrini's note, Soderini sought to introduce it, and the popular government restored in 1527 re-established it. Its name says forty; Guicciardini has just asked for more than fifty, and says only that much in it was ill disposed.
 

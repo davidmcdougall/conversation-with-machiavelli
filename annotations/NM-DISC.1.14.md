@@ -6,7 +6,7 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 model: {drafting: "Claude Opus 5.5 (model of the session that first committed this file, 4f23a1b; drafting step not separately recorded)", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
 secondary_sources: "2026-12-05: sixth pass (claude-opus-5-5), 'conventionally dated' wording under the DEC-013 ruling of 2026-12-05 and Treccani citations (Enciclopedia Italiana); see apparatus/bibliography.md"
-argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text"
+argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
 ---
 
 ## NM-DISC.1.14.01
@@ -31,10 +31,10 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 **History.** "Appius Pulcher" is Publius Claudius Pulcher, consul in 249 BC, who had the chickens thrown into the sea before the sea-fight off Drepana and lost his fleet (Cicero, *De natura deorum* 2.7; *Enciclopedia Italiana* 1931 for the consulship of 249, Drepana and the chickens). Machiavelli gives him his father's name, Appius (the same entry gives Appius Claudius Caecus as his father on the authority of some sources).
 
-**Argument.** Both consuls went against the auspices, so the judgment falls on the manner, prudent or rash, not on the act.
+**Argument.** Both consuls went against the auspices, and Rome judged them "not so much" by the result as by the manner, so the outcome counts for something but less than prudence or rashness. The second "the one ... the other" runs in the same order as the first but must be read the other way round: Papirius acted prudently, Appius rashly.
 
 ## NM-DISC.1.14.05
 
-**Argument.** The end is functional, confidence in battle, and Guicciardini does not dispute it.
+**Argument.** The effect, confidence from which victory "almost always" comes, is what Guicciardini can grant; what he doubts is the purpose, since he thinks the captains believed in the auspices.
 
 **Cross-reference.** What Guicciardini doubts is the rubric's picture of captains working the auspices knowingly [[FG-CONS.1.14.01]].

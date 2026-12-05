@@ -6,12 +6,12 @@ format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-11-24, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D499)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
 secondary_sources: "2026-12-05: sixth pass (claude-opus-5-5), 'conventionally dated' wording under the DEC-013 ruling of 2026-12-05; see apparatus/bibliography.md"
-argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text"
+argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
 ---
 
 ## NM-DISC.3.17.01
 
-**Argument.** The body names the injurer only as "others", not the republic itself, so the danger lies in the injured man and not in who injured him; that is the point on which Guicciardini replies (the editor's reading).
+**Argument.** Machiavelli treats the danger as lying in the injured man's passion, whoever inflicted the injury, and his example has the city itself as the offender; Guicciardini replies exactly there, by asking who did the injuring.
 
 **Cross-reference.** Guicciardini's reply begins with a comparison: a prince must abstain much more than a republic, because the man a prince injures acknowledges the injury as wholly the prince's, while the man a republic injures acknowledges it more as from some particular man [[FG-CONS.3.17.01]].
 

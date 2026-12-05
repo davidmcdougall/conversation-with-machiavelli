@@ -6,7 +6,7 @@ format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-11-21, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D467)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
 secondary_sources: "2026-12-05: sixth pass (claude-opus-5-5), 'conventionally dated' wording under the DEC-013 ruling of 2026-12-05; see apparatus/bibliography.md"
-argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text"
+argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
 ---
 
 ## NM-DISC.2.14.01
@@ -19,7 +19,7 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## NM-DISC.2.14.02
 
-**Argument.** The counsel is governed by its condition, that the thing cannot be held, and by "almost always" and "most times", so it is a rule about how to lose, not a refusal ever to concede. Its ground is reputation: a cession made from fear invites further demands and cools one's friends.
+**Argument.** The counsel depends on its condition, that the thing cannot be honourably left, and on "almost always", so it is a rule about how to lose, not a refusal ever to concede.
 
 **Cross-reference.** Guicciardini answers this counsel. He reads it as contrary in part to what Machiavelli said in another place, and distinguishes by the measure of forces: where yours are not even with the enemy's, it is better to come to an accord, even leaving something; where they are even or almost even, the beginning of a loss of reputation matters so much that unwillingly one must yield [[FG-CONS.2.14.01]]. "Reputation" is his word for what Machiavelli calls degree and esteem; "base" is this paragraph's word.
 

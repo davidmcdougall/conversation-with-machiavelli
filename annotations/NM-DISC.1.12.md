@@ -6,7 +6,7 @@ kinds: argument · term · history · cross-reference
 format: one "## <paragraph id>" section per paragraph; each note a "**Label.**" block; [[UNIT.ID]] renders as a link to that paragraph on the pair page
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
 secondary_sources: "claude-opus-5-5, 2026-12-04 (third pass): Dizionario Biografico, Enciclopedia machiavelliana and other Treccani citations in History notes; see apparatus/bibliography.md"
-argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text"
+argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
 ---
 
 ## NM-DISC.1.12.01
@@ -31,7 +31,7 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 **Term.** "The Christian republic" is Christendom — the *respublica Christiana* of medieval usage — not a state; "the Christian states and republics" in the same sentence are its members. The Giver is presumably Christ.
 
-**Argument.** The turn applies the test of [[NM-DISC.1.12.01]] to Christianity, and the result is a correlation: the nearer a people is to the Roman Church, the less religion it has.
+**Argument.** The paragraph applies the test of [[NM-DISC.1.12.01]] to Christianity: neglect of worship is the surest sign of ruin, and the conjecture here is the same kind of sign as the indication there, so the Church's nearness becomes the evidence against it.
 
 **Term.** "The scourge" (*il flagello*) echoes the Florentine prophetic preaching of the 1490s, Savonarola's above all, which announced a scourge coming upon Italy before the Church's renewal.
 
@@ -39,13 +39,13 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## NM-DISC.1.12.05
 
-**Argument.** Both debts Italians owe the Church are ironic, and the second, the political charge, is the only one Guicciardini answers.
+**Argument.** Both debts Italians owe the Church are ironic. Guicciardini goes further than Machiavelli on the court's infamy, leaves the loss of religion alone, and argues, with a "I believe", only with the political charge.
 
 **Term.** "I wish to discourse … those reasons which occur to me": *discorrere* and *occorrere*, two compounds of *currere*, to run. Guicciardini's reply turns on a third, *concorrere* [[FG-CONS.1.12.03]]. Whether he meant the echo cannot be shown; the words share a root, and this edition keeps all three in English so that the reader can hear it.
 
 ## NM-DISC.1.12.06
 
-**Argument.** The two halves must be read together: the Church too weak to unify Italy and strong enough to stop anyone else from doing it.
+**Argument.** The charge is one of degree, a Church neither strong enough to rule Italy nor weak enough to let another do it, and "only" makes it the sole cause, which Guicciardini answers with causes older than the Church [[FG-CONS.1.12.03]].
 
 **History.** Charlemagne, at the call of Pope Adrian I, conquered the Lombard kingdom in 773–74 (Bertolini 2000). In Machiavelli's own time the League of Cambrai (December 1508), which Julius II joined in 1509, broke Venetian power on the mainland at Agnadello (Valeri 2014); in 1512 the French were driven out of Lombardy with Swiss arms (Zanzi 2014).
 

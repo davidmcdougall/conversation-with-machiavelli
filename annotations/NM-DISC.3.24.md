@@ -6,7 +6,7 @@ format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-11-25, commentary reviewed by a separate reviewer (D515)"
 model: {drafting: "claude-opus-5-5", cold_review: "claude-opus-5-5"}  # DEC-011
 secondary_sources: "claude-opus-5-5, 2026-12-05 (fifth pass): Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); see apparatus/bibliography.md"
-argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text"
+argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
 ---
 
 ## NM-DISC.3.24.01
@@ -47,6 +47,6 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## NM-DISC.3.24.06
 
-**Argument.** The conclusion is a delay, not an escape, and its stacked conditions, power reached so soon and acquisitions made early, make prolongation one cause of the timing of servitude among others (the editor's reading).
+**Argument.** The conclusion is a delay, not an escape, and a trade-off: without prolongation Rome would have grown more slowly and also fallen into servitude later, so the practice that hastened its servitude also hastened its greatness.
 
 **Cross-reference.** Guicciardini's close is also counterfactual, and turned the other way: therefore, he says, it can be concluded that, had there not been the prorogations as well, neither Caesar nor the others who occupied the republic would have lacked the thought or the capacity to trouble it by another path [[FG-CONS.3.24.01]]. Where Machiavelli delays servitude by removing prolongation, Guicciardini concludes that its removal would not have taken from such men the thought or the means of troubling a corrupted city (the editor's reading).

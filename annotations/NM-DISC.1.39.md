@@ -5,12 +5,12 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-10-20, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D351, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
-argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text"
+argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
 ---
 
 ## NM-DISC.1.39.01
 
-**Argument.** The sameness of humours is the ground of foresight, so the recurring scandals are laid on readers and governors who fail to use it.
+**Argument.** The failure is placed in two steps, readers who do not understand and governors who do not know what readers understand, so the scandals recur because knowledge of history does not reach those who govern, not because foresight is hard.
 
 **Cross-reference.** Guicciardini does not take up this premise. His reply answers the two examples that follow, and separates them [[FG-CONS.1.39.01]] [[FG-CONS.1.39.02]].
 

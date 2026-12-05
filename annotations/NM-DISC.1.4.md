@@ -5,12 +5,12 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
 secondary_sources: "claude-opus-5-5, 2026-12-05 (fifth pass): Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); 2026-12-05: sixth pass (claude-opus-5-5), Treccani citations (Dizionario di Storia); 2026-12-05: seventh pass (claude-opus-5-5), classical loci for claims marked as the editor's, cold-checked by a separate reader; see apparatus/bibliography.md"
-argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text"
+argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
 ---
 
 ## NM-DISC.1.4.01
 
-**Argument.** The chapter's method is to concede and turn: fortune and soldiery are granted a part in Rome's empire, then made the effects of good order.
+**Argument.** The chapter concedes and turns: good soldiery is made to presuppose good order, and fortune, more cautiously, "seldom" to be absent where they are.
 
 **History.** The span first announced, from the death of the Tarquins to the creation of the tribunes, is short: some fifteen years in the tradition (509–494 BC: *Dizionario di Storia* 2011f for the traditional end of the kingship, De Sanctis 1937a for the tribunes from 494). In .02 the argument widens to the whole period from the Tarquins to the Gracchi.
 
@@ -18,7 +18,7 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## NM-DISC.1.4.02
 
-**Argument.** Machiavelli judges the tumults by their effects and their cost, not their noise, and his count of the cost is a low one.
+**Argument.** The claim is universal, every republic having two humours and all laws for liberty arising from their disunion, but the evidence is Rome alone, measured by a low count of exiles and deaths.
 
 **History.** From the expulsion of the Tarquins (509 BC in the tradition) to the tribunate of Tiberius Gracchus, killed in 133 BC (*Dizionario di Storia* 2010x). The count is Machiavelli's own, and a low one: Livy's early books also record the exile of Coriolanus and Camillus and the deaths of Spurius Cassius, Spurius Maelius and Marcus Manlius.
 
@@ -36,6 +36,6 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## NM-DISC.1.4.05
 
-**Argument.** The verdict argues from Rome's results back to its disorders: good effects require good causes.
+**Argument.** The praise is conditional ("if" the tumults made the tribunes), so it stands or falls with the tribunes' worth, which is exactly what Guicciardini attacks; and Machiavelli asks only that they be blamed "more sparingly".
 
 **Cross-reference.** Guicciardini answers the praise of the tribunes in his first paragraph [[FG-CONS.1.4.01]].

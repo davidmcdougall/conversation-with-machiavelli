@@ -6,7 +6,7 @@ format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-10-16, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D258, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
 secondary_sources: "2026-12-05: sixth pass (claude-opus-5-5), 'conventionally dated' wording under the DEC-013 ruling of 2026-12-05; see apparatus/bibliography.md"
-argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text"
+argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
 ---
 
 ## NM-DISC.1.24.01
@@ -23,7 +23,7 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## NM-DISC.1.24.03
 
-**Argument.** The rule's other side, that rewards must be kept, makes it a system of exact accounts, in which even a poor republic's small gift counts.
+**Argument.** Rewards must be kept so that penalties are feared, but they need not match the merit: even a poor republic's small gift is esteemed very great. The accounts are kept separate, not exact.
 
 ## NM-DISC.1.24.04
 

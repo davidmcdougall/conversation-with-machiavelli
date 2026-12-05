@@ -6,7 +6,7 @@ format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-10-20, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D328, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
 secondary_sources: "claude-opus-5-5, 2026-12-05 (fifth pass): Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); 2026-12-05: sixth pass (claude-opus-5-5), Treccani citations (Dizionario di Storia); see apparatus/bibliography.md"
-argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text"
+argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
 ---
 
 ## NM-DISC.1.30.01
@@ -17,13 +17,13 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## NM-DISC.1.30.02
 
-**Argument.** The prince who stays at home is left without advice, and the captain's second course, rebellion, is set out at greater length than the first and judged only as punishment.
+**Argument.** Machiavelli speaks only to a captain who judges that he cannot escape ingratitude, so even the first course is a defence; the second punishes an ingratitude the prince "would" show, so the captain strikes before he is wronged.
 
 **Cross-reference.** Two steps of the captain's second course answer what I.29 showed being taken from victorious captains: Ferdinand removed Consalvo's command of the men-at-arms and then took the fortresses from him, and Mucianus, sent by Vespasian, at once took the army's obedience from Antonius. The army and the fortresses are what the captain of I.30 is told to secure.
 
 ## NM-DISC.1.30.03
 
-**Argument.** Two remedies are offered as the only ones and then shown to be almost never taken, as men are: the captain's half of the rubric is answered by explaining why its remedy fails.
+**Argument.** Machiavelli offers the two courses as the only ones and then says men "always" fail to take either, being neither wholly wicked nor wholly good, so the captain's half of the rubric is answered by a remedy that his nature makes useless.
 
 ## NM-DISC.1.30.04
 

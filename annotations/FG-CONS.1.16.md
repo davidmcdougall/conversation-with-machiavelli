@@ -6,18 +6,18 @@ format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-10-11, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D228, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
 secondary_sources: "claude-opus-5-5, 2026-12-01: Dizionario Biografico citations in History notes; 2026-12-05: fifth pass (claude-opus-5-5), Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); 2026-12-05: sixth pass (claude-opus-5-5), Treccani citations (Dizionario di Storia); 2026-12-05: seventh pass (claude-opus-5-5), classical loci for claims marked as the editor's, cold-checked by a separate reader; see apparatus/bibliography.md"
-argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text"
+argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
 ---
 
 ## FG-CONS.1.16.01
 
-**Argument.** Cutting the case by the people's history rather than by its corruption lets him make equality, not virtue, what disposes a people to liberty.
+**Argument.** He cuts the case by the people's history rather than its corruption. Memory and a sharpened desire help, but what he makes dispose the "matter" is equality, which a long principate destroys.
 
 **Cross-reference.** Machiavelli's chapter is of a people "used to living under a prince" [[NM-DISC.1.16.01]], and he limits it to peoples not altogether corrupted [[NM-DISC.1.16.02]]; Guicciardini cuts the case differently, by the people's history, and takes up Machiavelli's "matter", making equality what disposes it. The rubric's "by some accident" is turned from the getting of liberty to its loss.
 
 ## FG-CONS.1.16.02
 
-**Argument.** Raising Rome against his own distinction, he accounts for its success by fortune, necessity and experience, not by the founders' prudence.
+**Argument.** Raising Rome against his own distinction, he credits its success "not so much" to prudence as to fortune, necessity and experience, with the memory of Tarquinius and free neighbours to sharpen the desire.
 
 **History.** Livy 1.60 has the first two consuls created by the centuriate assembly according to the commentaries of Servius Tullius, Rome's sixth king (*Dizionario di Storia* 2011a for the succession). The tribunes and the other magistracies came later, in the conflicts of the orders (*Dizionario di Storia* 2011e for the tribunate and the plebs' admission to the other magistracies; Livy 2.33 for the first tribunes, created after the secession to the Sacred Mount).
 
@@ -25,7 +25,7 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## FG-CONS.1.16.03
 
-**Argument.** The reply's centre is reconciliation: received and secure, the tyranny's friends content themselves, which is the opposite of Machiavelli's remedy.
+**Argument.** The centre of the reply is conditional reconciliation: a tempered government, vigorous against plotters, receives those friends of the tyranny who give hope, and "many times" they content themselves. This answers Machiavelli's "cannot live content" without dropping his severity against real conspirators.
 
 **History.** The Florentine experience is most likely the republic of 1494–1512, which kept within it many who had served the Medici (Najemy 2014 for the republic, from the Medici's expulsion in November 1494 to the Balìa of 1512, and for the twenty *accoppiatori* named in December 1494, most of whom had sat in the Medicean Council of Seventy; the identification is the editor's).
 
@@ -33,7 +33,7 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## FG-CONS.1.16.04
 
-**Argument.** He keeps the rigour and refuses the appetite for it: the sons of Brutus become a narrow class, and Florence in 1512 and after 1527 shows that indiscriminate persecution makes the tyrant's return desired.
+**Argument.** He keeps the rigour and refuses the appetite for it: divisions in 1512, and persecution without distinction after 1526, each made the Medici's return wanted by men who would otherwise have abhorred it.
 
 **History.** The Medici returned to Florence in September 1512 behind a Spanish army, after Piero Soderini had been forced out by young men of the great families. They were expelled again in May 1527, and the last republic, under pressure of war, proceeded with increasing severity against those suspected of favouring them; Guicciardini, who had served the Medici popes, was himself proceeded against, and in March 1530 condemned in his absence (Jodogne and Benzoni 2004). The Medici returned in 1530 after the siege. Canestrini prints `26`, which the 1933 edition takes as a year; the expulsion was in May 1527, so the figure may be Guicciardini's slip or loose reckoning. The persecution he means is the last republic's.
 

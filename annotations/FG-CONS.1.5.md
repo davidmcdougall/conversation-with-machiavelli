@@ -6,7 +6,7 @@ format: as annotations/NM-DISC.1.12.md
 cold_review: "date not recorded, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
 secondary_sources: "2026-12-05: sixth pass (claude-opus-5-5), Treccani citations (Dizionario di Storia); 2026-12-05: seventh pass (claude-opus-5-5), classical loci for claims marked as the editor's, cold-checked by a separate reader; see apparatus/bibliography.md"
-argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text"
+argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
 ---
 
 ## FG-CONS.1.5.01
@@ -19,6 +19,6 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 
 ## FG-CONS.1.5.02
 
-**Argument.** The forced choice shows his order of preference, the mixture first and the nobles as the lesser error; placing himself with "all those who have written of republics" sets the tradition against Machiavelli.
+**Argument.** His refusal rests on answering a question about who governs, which he himself split in .01 from Machiavelli's question about who guards, and on denying that Rome's mixed government could be evidence for a popular one.
 
 **Cross-reference.** He restates Machiavelli's verdict in the vocabulary of the rubric's second question, acquiring and keeping [[NM-DISC.1.5.04]] [[NM-DISC.1.5.05]], and does not take up that question — which has the greater cause to make tumult — at all.

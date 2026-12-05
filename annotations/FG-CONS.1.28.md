@@ -6,12 +6,12 @@ format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-10-17, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D301, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
 secondary_sources: "2026-12-05: sixth pass (claude-opus-5-5), 'conventionally dated' wording under the DEC-013 ruling of 2026-12-05; see apparatus/bibliography.md"
-argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text"
+argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
 ---
 
 ## FG-CONS.1.28.01
 
-**Argument.** He keeps Machiavelli's mechanism, less cause to suspect, and moves its ground from an accident to an order, the mixed government; the Ten, who fall inside Machiavelli's span, are his evidence that Rome's restraint was not the gift of fortune.
+**Argument.** The Ten, inside Machiavelli's span, let him deny that an accident made Rome the less suspicious; of the two grounds he offers, the Romans' nature or the mixed government, he prefers the second only "as I believe".
 
 **History.** The first board of decemvirs was appointed in the year conventionally dated 451 BC to write the laws; the second, under Appius Claudius, kept office beyond its year and ruled as tyrants until the death of Verginia brought it down in 449 (Livy 3.33-58). Machiavelli discusses the decemvirate at I.35 and I.40-45. Of the ten, Appius Claudius and Spurius Oppius killed themselves in prison before judgment, the rest went into exile and their goods were confiscated; the tribune Marcus Duillius then declared an end to prosecutions (Livy 3.56-59). Guicciardini gives no instances of the humanity he praises.
 
