@@ -506,11 +506,13 @@ def parse_annotations(unit_id):
 
 
 def annot_html(notes):
+    """The commentary under a paragraph (Argument, History, Cross-reference),
+    shown by default (review pass 5)."""
     if not notes:
         return ""
     body = "\n".join(f'<p><span class="lem">{l}.</span> {t}</p>' for l, t in notes)
-    return (f'\n        <details class="annot"><summary>Commentary · {len(notes)}</summary>\n'
-            f'          {body}\n        </details>')
+    return (f'\n        <div class="annot" role="note" aria-label="Commentary">\n'
+            f'          {body}\n        </div>')
 
 
 def rows_html(it_paras, en_paras, notes_raw, annots=None, marks=None):
@@ -1045,6 +1047,38 @@ def sigla_html(work_id):
         f'<span class="sig">{s}</span> {d}' for s, d in SIGLA_TABLE[work_id]) + "</p>")
 
 
+def more_label(notes, variants):
+    """The toggle over the lexical and textual notes: how many of each."""
+    n = len(re.findall(r'<p id="n-', notes))
+    v = len(re.findall(r'<p id="v-', variants))
+    parts = [f"{n} note{'s' if n != 1 else ''}" if n else "", f"{v} variant{'s' if v != 1 else ''}" if v else ""]
+    what = " and ".join(p for p in parts if p) or "sigla"
+    return f'Notes and variants <span class="hint">· {what}</span>'
+
+
+# Opens the notes-and-variants toggle when a marker in the text, or an address
+# in the URL, points inside it.
+OPEN_SCRIPT = """<script>
+(function () {
+  function reveal(id) {
+    var el = id && document.getElementById(id);
+    if (!el) return;
+    for (var d = el.closest("details"); d; d = d.parentElement && d.parentElement.closest("details")) d.open = true;
+    el.scrollIntoView();
+  }
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (!a) return;
+    var id = decodeURIComponent(a.getAttribute("href").slice(1)), el = document.getElementById(id);
+    if (el && el.closest("details:not([open])")) { e.preventDefault(); history.pushState(null, "", "#" + id); reveal(id); }
+  });
+  function fromHash() { reveal(decodeURIComponent(location.hash.slice(1))); }
+  window.addEventListener("hashchange", fromHash);
+  if (location.hash) document.addEventListener("DOMContentLoaded", fromHash);
+})();
+</script>"""
+
+
 def open_items_note(nm_meta, fg_meta):
     items = []
     for label, meta in (("Machiavelli side", nm_meta), ("Guicciardini side", fg_meta)):
@@ -1075,8 +1109,8 @@ img { max-width: 100%; }
   --paper:      #EDEEEC;
   --paper-sunk: #E4E6E3;
   --ink:        #1B1E1C;
-  --ink-muted:  #5C625E;
-  --ink-faint:  #868C87;
+  --ink-muted:  #4A504C;
+  --ink-faint:  #606662;
   --rule:       #C9CDC8;
   --rule-faint: #DCDFDB;
   --nm:         #3A5A6B;
@@ -1090,8 +1124,8 @@ img { max-width: 100%; }
     --paper:      #161917;
     --paper-sunk: #1D211E;
     --ink:        #E3E6E1;
-    --ink-muted:  #A0A6A0;
-    --ink-faint:  #767C77;
+    --ink-muted:  #ABB1AB;
+    --ink-faint:  #8C928D;
     --rule:       #343934;
     --rule-faint: #262B27;
     --nm:         #8FB4C6;
@@ -1102,8 +1136,8 @@ img { max-width: 100%; }
   --paper:      #161917;
   --paper-sunk: #1D211E;
   --ink:        #E3E6E1;
-  --ink-muted:  #A0A6A0;
-  --ink-faint:  #767C77;
+  --ink-muted:  #ABB1AB;
+  --ink-faint:  #8C928D;
   --rule:       #343934;
   --rule-faint: #262B27;
   --nm:         #8FB4C6;
@@ -1206,14 +1240,10 @@ h2 { font-family: var(--serif); font-weight: 500; font-size: 25px; margin: 0; le
   scroll-margin-top: 20px;
 }
 .pair:target { background: var(--paper-sunk); }
-.annot { grid-column: 2 / -1; margin-top: 14px; font-family: var(--sans); font-size: 13.5px;
-  line-height: 1.55; color: var(--ink-muted); }
-.annot summary { cursor: pointer; font-size: 10.5px; font-weight: 600; letter-spacing: .13em;
-  text-transform: uppercase; color: var(--ink-faint); list-style: none; }
-.annot summary::-webkit-details-marker { display: none; }
-.annot summary::before { content: "+ "; }
-.annot[open] summary::before { content: "− "; }
-.annot p { margin: 8px 0 0; max-width: 72ch; }
+.annot { grid-column: 2 / -1; margin-top: 14px; padding: 2px 0 2px 14px; border-left: 2px solid var(--rule);
+  font-family: var(--sans); font-size: 14.5px; line-height: 1.6; color: var(--ink-muted); }
+.annot p { margin: 0 0 8px; max-width: 72ch; }
+.annot p:last-child { margin-bottom: 0; }
 .annot .lem { font-weight: 600; color: var(--ink); }
 .annot .xref { color: inherit; text-decoration: underline; text-decoration-color: var(--rule);
   text-underline-offset: 2px; white-space: nowrap; }
@@ -1270,7 +1300,7 @@ a.aref { color: inherit; text-decoration: underline; text-decoration-color: var(
 /* ---- apparatus ---- */
 .apparatus {
   margin-top: 34px; padding-top: 22px; border-top: 2px solid var(--rule);
-  font-family: var(--sans); font-size: 13.5px; line-height: 1.58;
+  font-family: var(--sans); font-size: 14px; line-height: 1.6;
   color: var(--ink-muted);
 }
 /* Source is a short paragraph; variants and notes run long, so they flow in
@@ -1294,6 +1324,21 @@ a.aref { color: inherit; text-decoration: underline; text-decoration-color: var(
 .apparatus p:last-child { margin-bottom: 0; }
 .apparatus .lem { font-family: var(--serif); font-size: 15px; color: var(--ink); font-style: italic; }
 .sig { font-family: var(--mono); font-size: 12px; color: var(--ink); }
+
+.app-more { margin-top: 26px; }
+.app-more > summary { cursor: pointer; font-family: var(--sans); font-size: 12.5px; font-weight: 600;
+  color: var(--ink); list-style: none; display: inline-block; padding: 6px 12px;
+  border: 1px solid var(--ink-faint); border-radius: 2px; }
+.app-more > summary::-webkit-details-marker { display: none; }
+.app-more > summary::before { content: "+ "; }
+.app-more[open] > summary::before { content: "− "; }
+.app-more > summary .hint { font-weight: 400; color: var(--ink-muted); }
+.app-more[open] > div { margin-top: 22px; }
+.app-more > div + div { margin-top: 30px; }
+.jump { font-family: var(--sans); font-size: 13px; margin: 16px 0 0; }
+.jump a { color: var(--ink); text-decoration-color: var(--ink-faint); text-underline-offset: 3px; }
+.work-head .jump { margin: 0 0 0 auto; align-self: center; }
+.work { scroll-margin-top: 12px; }
 
 /* ---- colophon ---- */
 .pairnav-foot { margin-top: 56px; padding-top: 18px; border-top: 1px solid var(--rule); }
@@ -1444,8 +1489,9 @@ ABOUT = '''    <h2>What this is</h2>
         <p>Under each paragraph is a short commentary, in three kinds: Argument, which says in a sentence or two
           what is at stake in the paragraph, and is left out where the text speaks for itself; History, which identifies the people and events; and Cross-reference, which links the chapter
           and the reply at the point where one meets the other. A link marked “Guicciardini .02” goes to the
-          paragraph of the reply that answers this one; “Machiavelli .02” goes back. At the foot of the page
-          are the notes, numbered, and the variants, lettered.</p>
+          paragraph of the reply that answers this one; “Machiavelli .02” goes back. At the foot of each text,
+          under “Notes and variants”, are the notes on words and renderings, numbered, and the variants,
+          lettered; a number or letter in the Italian opens its entry.</p>
         <p>Variants are given in the conventional form: the edition's reading, a closing bracket, then each
           other reading with the letter of the printing that has it. <i>om.</i> means the printing leaves the
           words out; square brackets mark a letter or word the editor supplies. A letter after the edition's
@@ -1749,6 +1795,7 @@ def build_pair(pair, published):
       </div>
     </div>
 {pairnav_html(published, pair)}
+    <p class="jump"><a href="#reply">Go to Guicciardini's reply ↓</a></p>
   </header>
 
   <div class="langbar" role="group" aria-label="Show which language">
@@ -1758,11 +1805,12 @@ def build_pair(pair, published):
     <button type="button" data-set-lang="both">Both</button>
   </div>
 
-  <section class="work nm">
+  <section class="work nm" id="chapter">
     <div class="work-head">
       <span class="tag" title="{nm_id}">Machiavelli</span>
       <h2>{nm_heading(pair, nm_it_m)}</h2>
       <span class="cite">{reader_ref(nm_id)}</span>
+      <p class="jump"><a href="#reply">The reply ↓</a></p>
     </div>
 {rubric_lines(nm_it_m, nm_en_m)}
 
@@ -1774,22 +1822,26 @@ def build_pair(pair, published):
         <h3>Source</h3>
         {source_html("NM-DISC", nm_id, nm_it_m)}
       </div>
-      <div class="app-variants">
-        <h3>Variants</h3>
-        {nm_variants}
-      </div>
+      <details class="app-more">
+        <summary>{more_label(nm_notes, nm_variants)}</summary>
       <div class="app-notes">
         <h3>Notes</h3>
         {nm_notes}
       </div>
+      <div class="app-variants">
+        <h3>Variants</h3>
+        {nm_variants}
+      </div>
+      </details>
     </div>
   </section>
 
-  <section class="work fg">
+  <section class="work fg" id="reply">
     <div class="work-head">
       <span class="tag" title="{fg_id}">Guicciardini</span>
       <h2>{fg_heading(pair, fg_it_m)}</h2>
       <span class="cite">{reader_ref(fg_id)}</span>
+      <p class="jump"><a href="#chapter">↑ Machiavelli's chapter</a></p>
     </div>
 {rubric_lines(fg_it_m, fg_en_m, fg_rubric_note_html)}
 
@@ -1801,14 +1853,17 @@ def build_pair(pair, published):
         <h3>Source</h3>
         {source_html("FG-CONS", fg_id, fg_it_m)}
       </div>
-      <div class="app-variants">
-        <h3>Variants</h3>
-        {fg_variants}
-      </div>
+      <details class="app-more">
+        <summary>{more_label(fg_notes, fg_variants)}</summary>
       <div class="app-notes">
         <h3>Notes</h3>
         {fg_notes}
       </div>
+      <div class="app-variants">
+        <h3>Variants</h3>
+        {fg_variants}
+      </div>
+      </details>
     </div>
   </section>
 
@@ -1820,6 +1875,7 @@ def build_pair(pair, published):
         {dates_line(pair)} This edition is versioned, not frozen. {open_items_note(nm_en_m, fg_en_m)}</p>
     </div>""")}
 
+{OPEN_SCRIPT}
 </div>'''
 
     pairs_dir = ROOT / "site/pairs"

@@ -17,9 +17,14 @@ Per batch: edit, `build.py --all`, `validate`, `state --check`,
       `register.md` and `problematic.md` stay working files and link to the
       repository. Two notes (FG I.10, I.11) cited `problematic.md` for the
       four acts; they now cite the glossary's `non so già`.
-- [ ] 2. Pair pages: a jump link to the reply and back; commentary
+- [x] 2. Pair pages: a jump link to the reply and back; commentary
       (Argument, History, Cross-reference) shown by default; notes and
-      variants behind a toggle; contrast checked to WCAG AA.
+      variants behind a toggle; contrast checked to WCAG AA. Muted and
+      faint text recoloured: light #4A504C / #606662 (7.1 and 5.1 on the
+      paper, 6.6 and 4.7 on the sunk panels), dark #ABB1AB / #8C928D (8.1
+      and 5.6; 7.5 and 5.1). Every other text colour already passed. The
+      toggle opens itself when a marker or a URL points into it (checked
+      in headless Chrome).
 - [ ] 3. Editor's summaries cut to three lines ending with Guicciardini's
       move; a one-line gist, a move and theme tags for each pair (front
       matter of the Guicciardini translation); pairs I.1 to I.26.
