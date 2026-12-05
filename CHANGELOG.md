@@ -156,11 +156,14 @@ dates. Per-unit text versions are in each unit's front matter.
   the cited ancient author's own dating needs no modern source; the
   classical citation is enough when the note says "traditional" or
   "conventionally dated".
-- Entries that disagree with a note are recorded in the bibliography and
-  the notes are unchanged, pending rulings: Numa's choice by the senate
-  (FG I.10), Philip II's accession (Machiavelli II.13), the year of
-  Arausio (Machiavelli II.12) and the civil war of 88-87 (Machiavelli
-  III.24).
+- Entries that disagree with a note are recorded in the bibliography.
+  The editor's rulings of 2026-12-05: Numa was chosen by the senate, his
+  successors by the people with the senate's sanction (FG I.10, now
+  matching FG I.11); Philip II's accession stays at 359 (Machiavelli
+  II.13) and Arausio at 105 (Machiavelli II.12); "Sulla and Marius fought
+  the first civil war of 88-87" becomes the march of 88 and Marius'
+  return with Cinna in 87 (Machiavelli III.24); "much of his legislation
+  outlived him" is cut (FG I.10 .02).
 - Not sourced: notes that report a textual
   fact or supply nothing (FG I.39 .01, III.19 .02; Machiavelli I.39 .02,
   I.40 .09 and others), and the Otto di Guardia (Machiavelli I.49 .05), for
