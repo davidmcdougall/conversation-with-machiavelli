@@ -9,3 +9,7 @@ written to `build/artifact-input/`, which is not committed or published.
 
 Versioned, not frozen. Publish v0.3, be wrong, fix it, publish v0.4, and date
 every page.
+
+Search is Pagefind. Its index (`site/pagefind/`) is built from the checked
+site at deploy (`.github/workflows/pages.yml`) and is not committed; the
+contents page shows the search box only when the index is there.

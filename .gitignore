@@ -11,3 +11,6 @@ Claude outputs/
 
 # Build by-products not published (Artifact input pages)
 build/
+
+# Pagefind search index, built at deploy (review pass 5)
+site/pagefind/

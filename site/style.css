@@ -288,6 +288,31 @@ a { color: inherit; }
 .toc-row .unpublished { color: var(--ink-faint); font-style: italic; font-size: 14px; }
 .toc-row .ids { color: var(--ink-faint); font-size: 12px; font-family: var(--sans); margin-top: 3px; }
 .toc-row .dated { color: var(--ink-faint); font-size: 12px; text-align: right; }
+.toc-row .gist { font-family: var(--serif); font-style: italic; font-size: 16px; color: var(--ink-muted); margin-top: 3px; }
+.toc-row .move { color: var(--ink-muted); }
+.toc-row .tags { margin-top: 6px; display: flex; flex-wrap: wrap; gap: 4px 6px; }
+.toc-row:target { background: var(--paper-sunk); }
+a.tag-theme { font-family: var(--sans); font-size: 11.5px; color: var(--ink-muted); text-decoration: none;
+  border: 1px solid var(--rule); border-radius: 2px; padding: 1px 7px; }
+a.tag-theme:hover, a.tag-theme:focus { color: var(--ink); border-color: var(--ink-faint); }
+.wayin { font-family: var(--sans); font-size: 14px; color: var(--ink-muted); margin: 18px 0 0; max-width: 70ch; }
+.search { margin-top: 22px; max-width: 760px; font-family: var(--sans);
+  --pagefind-ui-scale: .85; --pagefind-ui-primary: var(--nm); --pagefind-ui-text: var(--ink);
+  --pagefind-ui-background: var(--paper); --pagefind-ui-border: var(--ink-faint);
+  --pagefind-ui-tag: var(--paper-sunk); --pagefind-ui-font: var(--sans); }
+.start { padding-top: 40px; }
+.start h2, .themes h2 { margin-bottom: 8px; }
+.start > p, .themes > p { font-family: var(--sans); font-size: 14px; color: var(--ink-muted); max-width: 70ch; margin: 0 0 14px; }
+.start ol { margin: 0; padding-left: 22px; }
+.start li { margin-bottom: 10px; }
+.start li a { font-size: 18px; text-decoration-color: var(--rule); text-underline-offset: 3px; }
+.start .ids { display: block; font-family: var(--sans); font-size: 12px; color: var(--ink-faint); }
+.themes { padding-top: 56px; }
+.theme { padding: 12px 0; border-bottom: 1px solid var(--rule-faint); scroll-margin-top: 20px; }
+.theme:target { background: var(--paper-sunk); }
+.theme h3 { font-family: var(--serif); font-weight: 500; font-size: 19px; margin: 0 0 2px; }
+.theme p { margin: 0; font-family: var(--sans); font-size: 14px; color: var(--ink-muted); max-width: 80ch; }
+.theme-pairs { display: block; margin-top: 4px; color: var(--ink); }
 
 /* ---- language toggle: on phones the facing columns stack, so the reader picks
    one language (English by default), or both; desktop always shows both ---- */

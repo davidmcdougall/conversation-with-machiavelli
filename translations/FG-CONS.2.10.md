@@ -17,7 +17,6 @@ standfirst: "Machiavelli argues that good soldiers, not money, are the sinew of 
 gist: "Is money the sinew of war?"
 move: "distinguishes"
 themes: "war"
-start_here: 4
 model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes; claude-opus-5-5, 2026-12-05, review pass 5: editor's summary cut to three sentences ending with the move; gist, move, themes added"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 

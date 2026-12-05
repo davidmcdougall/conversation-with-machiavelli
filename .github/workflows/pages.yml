@@ -45,6 +45,13 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      # Search: Pagefind indexes the checked site/ here, so the index is
+      # published but never committed (review pass 5).
+      - run: pip install 'pagefind[extended]==1.6.0'
+      - run: python3 -m pagefind --site site
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

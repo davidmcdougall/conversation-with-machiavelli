@@ -1390,6 +1390,31 @@ a { color: inherit; }
 .toc-row .unpublished { color: var(--ink-faint); font-style: italic; font-size: 14px; }
 .toc-row .ids { color: var(--ink-faint); font-size: 12px; font-family: var(--sans); margin-top: 3px; }
 .toc-row .dated { color: var(--ink-faint); font-size: 12px; text-align: right; }
+.toc-row .gist { font-family: var(--serif); font-style: italic; font-size: 16px; color: var(--ink-muted); margin-top: 3px; }
+.toc-row .move { color: var(--ink-muted); }
+.toc-row .tags { margin-top: 6px; display: flex; flex-wrap: wrap; gap: 4px 6px; }
+.toc-row:target { background: var(--paper-sunk); }
+a.tag-theme { font-family: var(--sans); font-size: 11.5px; color: var(--ink-muted); text-decoration: none;
+  border: 1px solid var(--rule); border-radius: 2px; padding: 1px 7px; }
+a.tag-theme:hover, a.tag-theme:focus { color: var(--ink); border-color: var(--ink-faint); }
+.wayin { font-family: var(--sans); font-size: 14px; color: var(--ink-muted); margin: 18px 0 0; max-width: 70ch; }
+.search { margin-top: 22px; max-width: 760px; font-family: var(--sans);
+  --pagefind-ui-scale: .85; --pagefind-ui-primary: var(--nm); --pagefind-ui-text: var(--ink);
+  --pagefind-ui-background: var(--paper); --pagefind-ui-border: var(--ink-faint);
+  --pagefind-ui-tag: var(--paper-sunk); --pagefind-ui-font: var(--sans); }
+.start { padding-top: 40px; }
+.start h2, .themes h2 { margin-bottom: 8px; }
+.start > p, .themes > p { font-family: var(--sans); font-size: 14px; color: var(--ink-muted); max-width: 70ch; margin: 0 0 14px; }
+.start ol { margin: 0; padding-left: 22px; }
+.start li { margin-bottom: 10px; }
+.start li a { font-size: 18px; text-decoration-color: var(--rule); text-underline-offset: 3px; }
+.start .ids { display: block; font-family: var(--sans); font-size: 12px; color: var(--ink-faint); }
+.themes { padding-top: 56px; }
+.theme { padding: 12px 0; border-bottom: 1px solid var(--rule-faint); scroll-margin-top: 20px; }
+.theme:target { background: var(--paper-sunk); }
+.theme h3 { font-family: var(--serif); font-weight: 500; font-size: 19px; margin: 0 0 2px; }
+.theme p { margin: 0; font-family: var(--sans); font-size: 14px; color: var(--ink-muted); max-width: 80ch; }
+.theme-pairs { display: block; margin-top: 4px; color: var(--ink); }
 
 /* ---- language toggle: on phones the facing columns stack, so the reader picks
    one language (English by default), or both; desktop always shows both ---- */
@@ -1575,7 +1600,7 @@ COLOPHON = '''  <footer class="colophon">
 {state}
 '''
 COLOPHON += LICENCE_LINE + '''
-    <p class="links"><a href="{root}introduction.html">Introduction</a><a href="{about}">About this edition</a><a href="{root}glossary.html">Glossary</a><a href="{root}names.html">Names</a><a href="{root}latin.html">Latin words</a><a href="{dlog}">Decision log</a><a href="{about}#licence">Licence</a><a href="https://github.com/davidmcdougall/conversation-with-machiavelli">Source and data on GitHub</a></p>
+    <p class="links"><a href="{root}introduction.html">Introduction</a><a href="{about}">About this edition</a><a href="{root}glossary.html">Glossary</a><a href="{root}names.html">Names</a><a href="{root}latin.html">Latin words</a><a href="{dlog}">Decision log</a><a href="{root}index.html#search">Search</a><a href="{about}#licence">Licence</a><a href="https://github.com/davidmcdougall/conversation-with-machiavelli">Source and data on GitHub</a></p>
   </footer>'''
 
 
@@ -1641,7 +1666,7 @@ def build_shared(published):
 
 </div>'''
     (site / "404.html").write_text(
-        wrap(content, "Page not found.", "404.html", "Page not found — " + SITE_NAME, root=base),
+        wrap(content, "Page not found.", "404.html", "Page not found — " + SITE_NAME, root=base, search=False),
         encoding="utf-8")
 
     entries = [(SITE_URL, None)] + [(SITE_URL + p, None) for p in (
@@ -1673,7 +1698,7 @@ FAVICON = ("data:image/svg+xml," + "%3Csvg xmlns='http://www.w3.org/2000/svg' vi
            "%3Crect x='17' y='5' width='12' height='22' rx='1.5' fill='%236E5A3C'/%3E%3C/svg%3E")
 
 
-def wrap(content, description, path, title, root=None, jsonld=""):
+def wrap(content, description, path, title, root=None, jsonld="", search=True):
     """A full document: the content's <title> and style go in <head>, the rest in
     <body>. `path` is the page's path under the site root, for its canonical URL.
     The inline <style> of the content is replaced by a link to site/style.css;
@@ -1703,6 +1728,12 @@ def wrap(content, description, path, title, root=None, jsonld=""):
         f'Considerazioni on the Discorsi. Italian and English, facing.">\n'
         f'<meta name="twitter:card" content="summary_large_image">\n'
     )
+    if search:   # Pagefind indexes only pages marked so (review pass 5)
+        sep = sep.replace('<div class="wrap">', '<div class="wrap" data-pagefind-body>')
+    body = (body.replace('<footer class="colophon">', '<footer class="colophon" data-pagefind-ignore>')
+                .replace('<nav class="pairnav', '<nav data-pagefind-ignore class="pairnav')
+                .replace('<div class="langbar"', '<div data-pagefind-ignore class="langbar"')
+                .replace('<p class="eyebrow">', '<p class="eyebrow" data-pagefind-ignore>'))
     return (
         '<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
         + LANG_SCRIPT +
@@ -1892,9 +1923,58 @@ def build_pair(pair, published):
 # Build the index
 # ---------------------------------------------------------------------------
 
+@functools.lru_cache(maxsize=None)
+def themes():
+    """apparatus/themes.md: key -> (name, description), in table order."""
+    text = (ROOT / "apparatus/themes.md").read_text(encoding="utf-8")
+    out = {}
+    for m in re.finditer(r'^\|\s*([a-z]+)\s*\|\s*([^|]+?)\s*\|\s*([^|]+?)\s*\|\s*$', text, re.M):
+        if m.group(1) != "key":
+            out[m.group(1)] = (m.group(2), m.group(3))
+    return out
+
+
+def pair_meta(pair):
+    """What the contents page needs of a pair: rubric heading, gist, move,
+    themes and start-here place, all from the translations' front matter."""
+    nm_en_m, _, _ = parse_translation(f"NM-DISC.{pair}", "NM-DISC")
+    fg_en_m, _, _ = parse_translation(f"FG-CONS.{pair}", "FG-CONS")
+    keys = [t.strip() for t in fg_en_m.get("themes", "").split(",") if t.strip()]
+    unknown = [k for k in keys if k not in themes()]
+    assert not unknown, f"FG-CONS.{pair}: themes not in apparatus/themes.md: {unknown}"
+    move = fg_en_m.get("move", "")
+    assert move in MOVES or not move, f"FG-CONS.{pair}: move {move!r} is not one of {MOVES}"
+    return dict(title=page_title(nm_en_m, fg_en_m), gist=fg_en_m.get("gist", ""), move=move,
+                themes=keys, start=int(fg_en_m["start_here"]) if fg_en_m.get("start_here") else None)
+
+
+MOVES = ("concedes", "distinguishes", "corrects the evidence", "rejects as impertinent")
+
+# Search (review pass 5): Pagefind's index is built from site/ at deploy, after
+# the check job, and is not committed (.gitignore). The page loads it only if it
+# is there, so a local copy of the site without the index simply shows no box.
+SEARCH_SCRIPT = """<script>
+(function () {
+  var box = document.getElementById("search"); if (!box) return;
+  var root = box.getAttribute("data-root") || "";
+  var css = document.createElement("link"); css.rel = "stylesheet"; css.href = root + "pagefind/pagefind-ui.css";
+  var js = document.createElement("script"); js.src = root + "pagefind/pagefind-ui.js";
+  js.onload = function () {
+    document.head.appendChild(css);
+    box.hidden = false;
+    new PagefindUI({ element: "#search-ui", showSubResults: true, showImages: false,
+                     translations: { placeholder: "Search the Italian, the English and the notes" } });
+  };
+  document.head.appendChild(js);
+})();
+</script>"""
+
+
 def build_index(published):
     published_by_nm = {p["nm"]: p for p in published}
     rows = pairing_map()
+    meta = {p["pair"]: pair_meta(p["pair"]) for p in published}
+    theme_tag = lambda k: f'<a class="tag-theme" href="#theme-{k}">{html.escape(themes()[k][0])}</a>'
 
     toc = []
     revised_dates = []
@@ -1909,16 +1989,19 @@ def build_index(published):
             toc.append(f'''      <h2 class="book" id="book-{b}">{label} <span>{n_pub} of {n_book} pairs published</span></h2>''')
         pub = published_by_nm.get(r["nm"])
         if pub:
-            nm_en_m, _, _ = parse_translation(r["nm"], "NM-DISC")
-            fg_en_m, _, _ = parse_translation(r["fg"], "FG-CONS")
-            title = page_title(nm_en_m, fg_en_m)
-            pub_d, rev_d = pair_dates(pub["pair"])
+            m = meta[pub["pair"]]
+            _, rev_d = pair_dates(pub["pair"])
             revised_dates.append(rev_d)
+            gist = f'<div class="gist">{html.escape(m["gist"])}</div>' if m["gist"] else ""
+            move = f'<span class="move">Guicciardini {html.escape(m["move"])}</span>' if m["move"] else ""
+            tags = "".join(theme_tag(k) for k in m["themes"])
             toc.append(
-                f'''      <div class="toc-row">
+                f'''      <div class="toc-row" id="pair-{pub['pair']}">
         <div class="n">{r['n']:02d}</div>
-        <div><a href="pairs/{pub['pair']}.html">{html.escape(title)}</a>
-          <div class="ids">{reader_ref(r['nm'])} · {reader_ref(r['fg'])}</div></div>
+        <div><a href="pairs/{pub['pair']}.html">{html.escape(m["title"])}</a>
+          {gist}
+          <div class="ids">{reader_ref(r['nm'])} · {reader_ref(r['fg'])}{" · " + move if move else ""}</div>
+          <div class="tags">{tags}</div></div>
       </div>''')
         else:
             toc.append(
@@ -1928,6 +2011,21 @@ def build_index(published):
           <div class="ids">{reader_ref(r['nm'])} · {reader_ref(r['fg'])}</div></div>
         <div></div>
       </div>''')
+
+    starts = sorted((m["start"], p) for p, m in meta.items() if m["start"])
+    start_html = "\n".join(
+        f'''      <li><a href="pairs/{p}.html">{html.escape(meta[p]["gist"] or meta[p]["title"])}</a>
+        <span class="ids">{reader_ref("NM-DISC." + p)} · Guicciardini {html.escape(meta[p]["move"])}</span></li>'''
+        for _, p in starts)
+    theme_html = []
+    for k, (name, desc) in themes().items():
+        ps = [p for p in meta if k in meta[p]["themes"]]
+        if not ps:
+            continue
+        links = ", ".join(f'<a href="#pair-{p}" title="{html.escape(meta[p]["gist"])}">'
+                          f'{reader_ref("NM-DISC." + p).replace("<i>Discorsi</i> ", "")}</a>' for p in ps)
+        theme_html.append(f'''      <div class="theme" id="theme-{k}"><h3>{html.escape(name)}</h3>
+        <p>{html.escape(desc)} <span class="theme-pairs">{links}</span></p></div>''')
 
     CONTENT = f'''<title>A Conversation with Machiavelli</title>
 {style("")}
@@ -1940,12 +2038,31 @@ def build_index(published):
       <span class="sub">A free, bilingual, hyperlinked edition</span></h1>
     <p class="standfirst">Guicciardini's working notes on the <i>Discorsi</i> survive as 39 replies. Each pair below
       puts the chapter and the reply on one screen, Italian and English facing, with a transparent apparatus.</p>
+    <p class="wayin">New here? Read the <a href="introduction.html">introduction</a>, then start with one of the
+      pairs below. <a href="about.html#apparatus">How to read a page</a> · <a href="#themes">Themes</a> ·
+      <a href="glossary.html">Glossary</a></p>
+    <div id="search" class="search" data-root="" hidden><div id="search-ui"></div></div>
   </header>
+
+  <section class="start" aria-labelledby="start-here">
+    <h2 id="start-here">Start here</h2>
+    <p>Five disputes that need no background: each is complete on its page, and together they show
+      the four ways Guicciardini answers.</p>
+    <ol>
+{start_html}
+    </ol>
+  </section>
 
   <section class="work">
     <div class="toc">
 {chr(10).join(toc)}
     </div>
+  </section>
+
+  <section class="themes" aria-labelledby="themes">
+    <h2 id="themes">Themes</h2>
+    <p>The same questions come back across the three books. Each pair is listed under one to three.</p>
+{chr(10).join(theme_html)}
   </section>
 
 {COLOPHON.format(about="about.html", dlog="decisions.html", root="", state=f"""
@@ -1956,13 +2073,14 @@ def build_index(published):
         Edited by David McDougall. AI-assisted English translation edited by David McDougall.</p>
     </div>""")}
 
+{SEARCH_SCRIPT}
 </div>'''
 
     site = ROOT / "site"
     artifact_input("index-content.html", CONTENT)
     (site / "index.html").write_text(
         wrap(CONTENT, "A free, bilingual, hyperlinked edition of Guicciardini's Considerazioni "
-                      "and the Discorsi chapters they answer.", "", SITE_NAME),
+                      "and the Discorsi chapters they answer.", "", SITE_NAME, search=False),
         encoding="utf-8",
     )
     print("site/index.html", (site / "index.html").stat().st_size, "bytes —",
@@ -2157,7 +2275,7 @@ def build_decisions(published):
     site = ROOT / "site"
     (site / "decisions.html").write_text(
         wrap(CONTENT, "The edition's decision log: every ruling on a reading or a rendering, numbered.",
-             "decisions.html", "Decision log — " + SITE_NAME), encoding="utf-8")
+             "decisions.html", "Decision log — " + SITE_NAME, search=False), encoding="utf-8")
     print("site/decisions.html", (site / "decisions.html").stat().st_size, "bytes")
 
 

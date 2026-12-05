@@ -33,7 +33,11 @@ Per batch: edit, `build.py --all`, `validate`, `state --check`,
       `register.md`; themes named in `apparatus/themes.md`. Moves: 21
       distinguishes, 14 corrects the evidence, 3 concedes, 1 rejects as
       impertinent. Cold check owed.
-- [ ] 5. Index: gists, moves, a start-here set, theme tags, Pagefind
-      search (index built at deploy, not committed).
+- [x] 5. Index: gists, moves, a start-here set (I.4, I.7, I.12, I.58,
+      II.24: one pair for each move), theme tags with a Themes section,
+      Pagefind search (index built at deploy, not committed; pinned
+      pagefind 1.6.0; tested locally: 44 pages indexed, a query returns
+      pair pages and glossary rows). The index, 404 and decision log are
+      not indexed.
 - [ ] Cold check by a separate subagent (model recorded)
 - [ ] CHANGELOG entry; full diff to `Claude outputs/pass5.diff`

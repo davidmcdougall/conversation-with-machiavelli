@@ -17,6 +17,7 @@ standfirst: "Machiavelli holds that the power to accuse citizens is the most use
 gist: "Who should judge accusations against citizens in a free city?"
 move: "concedes"
 themes: "justice, people, florence"
+start_here: 2
 model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-12-05, review pass 5: editor's summary cut to three sentences ending with the move; gist, move, themes added"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 
