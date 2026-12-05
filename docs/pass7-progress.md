@@ -6,8 +6,8 @@ Started 2026-12-05 from 4c7d5b4 (tree clean). Model: claude-opus-5-5.
 ## Tasks
 
 - [x] 3. DEC-013 "Amended 2026-12-05" paragraph (BC-date ruling).
-- [ ] 2. Machiavelli I.23 .04 (Costanzi 1929a gives only "nel settembre", "Flaminio").
-- [ ] 1. Classical loci for the editor's residue (53 annotation files mention "the editor's").
+- [x] 2. Machiavelli I.23 .04: year, Flaminius and the Ticinus defeat now cite Livy 21.15, 21.38, 21.46, 21.57, 21.63, 22.2-6 (read in the Latin, Perseus lat2). Cold check owed (task 5).
+- [ ] 1. Classical loci for the editor's residue. Inventory: `Claude outputs/pass7-editors-residue.txt` (122 marked phrases in History notes). Done files listed below.
 - [ ] 4. Volumes and pages, 117 bibliography rows. Ruling owed by David on
       2026-12-05: SBN OPAC and RI OPAC do not index encyclopedia articles,
       so print pages cannot come from library records for most rows.
@@ -19,3 +19,7 @@ Started 2026-12-05 from 4c7d5b4 (tree clean). Model: claude-opus-5-5.
 ## Rows done (task 4)
 
 None yet.
+
+## Files done (task 1)
+
+NM-DISC.1.23 (via task 2).
