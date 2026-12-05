@@ -5,6 +5,7 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-11-02, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D387, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+secondary_sources: "claude-opus-5-5, 2026-12-05: fourth pass, Treccani citations (Dizionario Biografico, Enciclopedia machiavelliana, Enciclopedia Italiana, Dizionario di Storia, Storia di Venezia, Storia della civiltà europea); see apparatus/bibliography.md"
 ---
 
 ## NM-DISC.1.49.01
@@ -41,7 +42,7 @@ model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026
 
 **Cross-reference.** The cause said "at other times" is said at I.7, among other places: `pochi sempre fanno a modo de' pochi`, of accusing a powerful man before eight judges. Guicciardini's reply does not take up the Florentine or Venetian examples.
 
-**History.** The eight citizens are presumably the Otto di Guardia; Machiavelli does not name the magistracy. The ten citizens of Venice are its Council of Ten. The Pregadi were the Venetian senate; Machiavelli's `il Consiglio maggiore` may be comparative, larger than the Ten and the Forty, and is not Venice's Great Council (*Maggior Consiglio*).
+**History.** The eight citizens are presumably the Otto di Guardia; Machiavelli does not name the magistracy. The ten citizens of Venice are its Council of Ten. The Pregadi were the Venetian senate (*Dizionario di Storia* 2011c for the Ten and the Pregadi); Machiavelli's `il Consiglio maggiore` may be comparative, larger than the Ten and the Forty, and is not Venice's Great Council (*Maggior Consiglio*).
 
 ## NM-DISC.1.49.06
 

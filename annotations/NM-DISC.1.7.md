@@ -5,7 +5,7 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "date not recorded, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
-secondary_sources: "claude-opus-5-5, 2026-12-01: Dizionario Biografico citations in History notes; 2026-12-04: further Dizionario Biografico and Enciclopedia machiavelliana citations; see apparatus/bibliography.md"
+secondary_sources: "claude-opus-5-5, 2026-12-01: Dizionario Biografico citations in History notes; 2026-12-04: further Dizionario Biografico and Enciclopedia machiavelliana citations; 2026-12-05: fourth pass, Treccani citations (Dizionario Biografico, Enciclopedia machiavelliana, Enciclopedia Italiana, Dizionario di Storia, Storia di Venezia, Storia della civiltà europea); see apparatus/bibliography.md"
 ---
 
 ## NM-DISC.1.7.01
@@ -34,7 +34,7 @@ secondary_sources: "claude-opus-5-5, 2026-12-01: Dizionario Biografico citations
 
 **Argument.** The modern counter-example. Florence had no ordinary way to vent the multitude's spirit against Francesco Valori, a citizen who stood as prince of the city; so he gathered supporters, his enemies thought of extraordinary paths, and it came to arms. What an accusation would have extinguished with damage to him alone cost many noble citizens.
 
-**History.** Francesco Valori led the party of Savonarola and was gonfaloniere in early 1497. In August 1497 five citizens condemned for conspiring to restore the Medici were refused their appeal to the Great Council and executed, Valori pressing for it (Montevecchi 2014; Tripodi 2020). On 8 April 1498, when the crowd attacked San Marco, Valori was killed in the street by kinsmen of the executed men.
+**History.** Francesco Valori led the party of Savonarola and was gonfaloniere in early 1497. In August 1497 five citizens condemned for conspiring to restore the Medici were refused their appeal to the Great Council and executed, Valori pressing for it (Montevecchi 2014; Tripodi 2020). On 8 April 1498, when the crowd attacked San Marco, Valori, having fled the convent, was found and killed while being taken to the palace of the Priors, and his wife died when their house was attacked (Tripodi 2020; Montevecchi 2014 has him killed in the house, with his wife).
 
 ## NM-DISC.1.7.06
 

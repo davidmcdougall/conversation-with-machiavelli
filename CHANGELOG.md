@@ -137,6 +137,34 @@ dates. Per-unit text versions are in each unit's front matter.
   death (FG I.29), Guidobaldo's fortresses (FG II.24) and Venice's recovery
   after 1509 (Machiavelli I.6, FG II.19).
 
+### Secondary literature in the commentary: fourth pass (claude-opus-5-5, 2026-12-05)
+
+- Nineteen History notes in nine pairs (I.1, I.2, I.6, I.7, I.29, I.49,
+  II.12, II.19, II.24) now cite 19 more entries, each read in full online and
+  checked by a separate reader. Most are
+  *Dizionario Biografico* entries; the others come from the *Enciclopedia
+  machiavelliana*, the *Enciclopedia Italiana*, the *Dizionario di Storia*,
+  the *Storia di Venezia* and the *Storia della civiltà europea*.
+- The editor's rulings on pass 3's contradictions: Valori was killed while
+  being taken to the palace of the Priors (Tripodi 2020, with Montevecchi
+  2014's version beside it), and "by kinsmen of the executed men" is withdrawn
+  (Machiavelli I.7); Guidobaldo had the fortresses pulled down in December
+  1502, as he left Urbino, not on his return (FG II.24); Philip I's death
+  stays in September 1506, now cited (FG I.29); Venice's recovery by 1517 is
+  now cited to Mallett 1996 (Machiavelli I.6, FG II.19); Francis I's crossing
+  stays in August 1515, and the entry that puts it in September is recorded
+  and not used (Machiavelli I.23).
+- FG II.12: Paolo Orsini's action against Ladislaus is identified, on the
+  editor's reading, as the battle of Roccasecca, 1411.
+- The renumbered notes on unchanged pages (pairs 1.7 and 1.16 in pass 3) are
+  traced to `find_end` in `scripts/build.py`. It placed word-list lemmas such
+  as "riposare, riposano" from a set, whose order changed with
+  `PYTHONHASHSEED`. When two words were the same length, a marker could land
+  on either word, and the notes, which are sorted by marker position, swapped
+  numbers. The ordering committed with pass 3 (1364e09) removes the cause.
+  The earlier code swaps notes 48 and 49 on pair 1.16; the current code
+  builds 1.7 and 1.16 the same as the committed pages under different seeds.
+
 ## 0.3 — 2026
 
 Released as `v0.3.0`: 38 of 39 pairs published (76 of 78 units). III.24 is

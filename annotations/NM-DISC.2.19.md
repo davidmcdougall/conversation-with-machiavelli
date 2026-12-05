@@ -5,7 +5,7 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-11-22, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D483)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
-secondary_sources: "claude-opus-5-5, 2026-12-04 (third pass): Dizionario Biografico, Enciclopedia machiavelliana and other Treccani citations in History notes; see apparatus/bibliography.md"
+secondary_sources: "claude-opus-5-5, 2026-12-04 (third pass): Dizionario Biografico, Enciclopedia machiavelliana and other Treccani citations in History notes; 2026-12-05: fourth pass, Treccani citations (Dizionario Biografico, Enciclopedia machiavelliana, Enciclopedia Italiana, Dizionario di Storia, Storia di Venezia, Storia della civiltà europea); see apparatus/bibliography.md"
 ---
 
 ## NM-DISC.2.19.01
@@ -44,7 +44,7 @@ secondary_sources: "claude-opus-5-5, 2026-12-04 (third pass): Dizionario Biograf
 
 **Argument.** In the same times certain communities subject to the Duke of Austria rebelled, Filiburgo and the Swiss among them, and grew until, far from returning under Austria's yoke, they are held in fear by all their neighbours. The province is partitioned into Swiss, republics which they call Free Lands, princes and emperor. What keeps wars from arising among so many diversities of living, or from lasting, is the emperor's sign: without forces, he has such reputation that, as mediator, he extinguishes at once every scandal. The greatest and longest wars have been between the Swiss and the Duke of Austria; though emperor and duke have for many years been one, he has never overcome the Swiss, with whom there has been no accord but by force; nor has the rest of Germany given him many aids, the communities because they do not know how to offend those who wish to live free as they do, the princes because some are poor and some envy his power.
 
-**History.** The emperors were Habsburg dukes of Austria from 1438 (the editor's note); Maximilian's war with the Swiss (Zanzi 2014 for the Habsburg defeat of 1499), ended at Basel in 1499, is the editor's example. "Filiburgo" is taken here for Fribourg (the editor's identification; the 1554 prints `Filiborg`).
+**History.** The emperors were Habsburg dukes of Austria from 1438 (Sodano 2014 for the Habsburgs' hold on the imperial crown from Albert II's election in 1438; "dukes of Austria" is the editor's); Maximilian's war with the Swiss (Zanzi 2014 for the Habsburg defeat of 1499), ended at Basel in 1499 (Pincherle et al. 1930), is the editor's example. "Filiburgo" is taken here for Fribourg (the editor's identification; the 1554 prints `Filiborg`).
 
 ## NM-DISC.2.19.07
 

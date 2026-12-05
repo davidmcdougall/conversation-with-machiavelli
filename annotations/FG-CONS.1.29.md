@@ -5,6 +5,7 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-10-18, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D316, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+secondary_sources: "claude-opus-5-5, 2026-12-05: fourth pass, Treccani citations (Dizionario Biografico, Enciclopedia machiavelliana, Enciclopedia Italiana, Dizionario di Storia, Storia di Venezia, Storia della civiltà europea); see apparatus/bibliography.md"
 ---
 
 ## FG-CONS.1.29.01
@@ -29,7 +30,7 @@ Then avarice, which very seldom causes ingratitude except in not rewarding. If t
 
 **Argument.** The examples. Antonius Primus is not a case of a prince's ingratitude to a subject but of two men under one prince, each drawing the credit to himself; Vespasian's failure to act arose not from suspicion but from dislike of Antonius' insolence and, much more, respect for Mucianus. Consalvo is no better: Ferdinand rewarded him with states, took the government from him for just suspicion over the succession, and, he says it is certain, Consalvo ruled with such authority that the king had only the royal name. A prince is not ungrateful who prevents his benefactor from harming him and keeps what he has acquired through him, provided he does it as Ferdinand did: Consalvo lived on in Spain, rich and most honoured.
 
-**History.** Philip I of Castile, Ferdinand's son-in-law and his rival for the government of Castile, died in September 1506; Gonzalo was suspected of leaning to Philip's side, and with the succession open a viceroy of his standing was a danger. Ferdinand came to Naples in November 1506 and left in June 1507 with Gonzalo, who never again held a command and died in 1515. Machiavelli says he died "unhonoured"; Guicciardini, that he lived "rich and most honoured among the other great".
+**History.** Philip I of Castile, Ferdinand's son-in-law and his rival for the government of Castile, died in September 1506 (Cortese 1932: at Burgos, on 25 September); Gonzalo was suspected of leaning to Philip's side, and with the succession open a viceroy of his standing was a danger (the editor's account). Ferdinand was at Naples from 1 November 1506 to 4 June 1507 (Vecce 2017) and left with Gonzalo, who never again held a command and died in 1515 (Fournel and Zancarini 2014b for Gonzalo's return to Spain on 4 June 1507 and his death in 1515; that he never again held a command is the editor's). Machiavelli says he died "unhonoured"; Guicciardini, that he lived "rich and most honoured among the other great".
 
 **Cross-reference.** Against Machiavelli's two proofs [[NM-DISC.1.29.04]] [[NM-DISC.1.29.05]]. Guicciardini disputes chiefly what the events show, though against Machiavelli's "unhonoured" he sets a Consalvo rich and most honoured. His rule, that a prince who secures himself against his benefactor is not ungrateful if he does it as Ferdinand did, rewarding and honouring him, stands against Machiavelli's prince who can think only of securing himself [[NM-DISC.1.29.03]].
 
