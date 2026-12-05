@@ -7,7 +7,7 @@ the original.
 | Witness | English | Note |
 |---|---|---|
 | `T. Livio` | Livy | NM .03. Printed with the abbreviation point. |
-| `Delo` | Delos | NM .01. The 1554 witness reads `Delfo` (Delphi) — recorded as NM-DISC-I12-D002. Governing witness retained; variant goes in the note. |
+| `Delo` | Delos | NM .01. The 1554 printing reads `Delfo` (Delphi), given in the variants; the governing 1824 reading is kept. |
 | `Giove Ammone` | Jupiter Ammon | |
 | `Vejenti` | Veientes | NM .03, the people of Veii. |
 | `Giunone` | Juno | |

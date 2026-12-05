@@ -400,7 +400,10 @@ def parse_notes(notes_raw):
         if lemma and lemma.strip().rstrip(".").lower() == "the rubric":
             rubric_note = link_refs(notes_esc(text))
             continue
-        entries.append((notes_esc(lemma.rstrip(".")) if lemma else None, link_refs(notes_esc(text)), lemma or ""))
+        lem_html = notes_esc(lemma.rstrip(".")) if lemma else None
+        its = re.findall(r'<i\b[^>]*>(.*?)</i>', lem_html or "")
+        lem_term = its[-1] if its else (lemma or None)
+        entries.append((lem_html, link_refs(notes_esc(text), term=lem_term), lemma or ""))
     return entries, rubric_note
 
 
@@ -692,7 +695,7 @@ def strip_record_ids(s):
     return s.replace("\x04", "")
 
 
-def link_refs(s, dlog=DLOG):
+def link_refs(s, dlog=DLOG, term=None):
     """D- and O-numbers become links to their rows in the decision log; DEC-
     records link to their files in the repository; a mention of the log's
     file becomes a link to the published log. Applied to escaped HTML."""
@@ -702,9 +705,73 @@ def link_refs(s, dlog=DLOG):
         f'<a class="dref" href="{REPO_URL}/blob/HEAD/decisions/{dec_files()[m.group(0)]}">{m.group(0)}</a>'
         if m.group(0) in dec_files() else m.group(0)), s)
     ids = dlog_ids()
-    return DREF.sub(lambda m: (
+    s = DREF.sub(lambda m: (
         f'<a class="dref" href="{dlog}#{m.group(1)}{int(m.group(2)):02d}">{m.group(0)}</a>'
         if f"{m.group(1)}{int(m.group(2)):02d}" in ids else m.group(0)), s)
+    root = dlog[:-len("decisions.html")] if dlog.endswith("decisions.html") else ""
+    return link_apparatus(s, root, term)
+
+
+# Review pass 5: the reference files the notes cite are published pages, and
+# every mention of one on a page links to it, to the row of the term the note
+# has just named where that row exists. Files that are working papers rather
+# than reader pages link to the repository.
+MENTION = re.compile(
+    r'\b(?:apparatus/)?(?P<g>[Gg]lossary)(?:\.md)?\b'
+    r'|\b(?:apparatus/)?(?P<n>names)\.md\b'
+    r'|\b(?:apparatus/)?(?P<l>latin)\.md\b'
+    r'|\b(?:apparatus/)?(?P<r>[Rr]egister|[Pp]roblematic)\.md\b')
+REPO_FILES = {"register": "apparatus/register.md", "problematic": "apparatus/problematic.md"}
+
+
+def link_apparatus(s, root="", term=None):
+    """Link mentions of the glossary, the names and the Latin list in escaped
+    HTML. The anchor is the row of the italic term the mention follows (or,
+    for "glossary <i>term</i>", precedes), when the page lists it."""
+    parts = re.split(r'(<[^>]+>)', s)
+    out, depth_a, in_i, last, seen = [], 0, False, term, []
+    for k, part in enumerate(parts):
+        if part.startswith("<"):
+            if re.match(r'<a\b', part):
+                depth_a += 1
+            elif part.startswith("</a"):
+                depth_a = max(0, depth_a - 1)
+            elif re.match(r'<i\b', part):
+                in_i = True
+            elif part.startswith("</i"):
+                in_i = False
+            out.append(part)
+            continue
+        if in_i:
+            last = part
+        if depth_a or in_i or not part:
+            out.append(part)
+            seen.append(part)
+            continue
+
+        def repl(m, k=k):
+            kind = next(g for g in "gnlr" if m.group(g))
+            word = m.group(kind)
+            if kind == "r":
+                return (f'<a class="aref" href="{REPO_URL}/blob/HEAD/{REPO_FILES[word.lower()]}">'
+                        f'{word.lower()}</a>')
+            page = {"g": "glossary", "n": "names", "l": "latin"}[kind]
+            term = last
+            if (kind == "g" and part[m.end():] in ("", " ") and k + 2 < len(parts)
+                    and re.match(r'<i\b', parts[k + 1])):
+                term = parts[k + 2]      # "glossary <i>grado</i>": the term follows
+            anchor = ref_anchor(page, term) if term else None
+            if kind == "n" and not anchor:
+                pat, forms = names_english()
+                before = html.unescape("".join(seen) + part[:m.start()])
+                hits = pat.findall(before) if pat else []
+                anchor = forms[hits[-1]] if hits else None
+            frag = f"#{anchor}" if anchor else ""
+            text = {"g": word, "n": "names", "l": "Latin words"}[kind]
+            return f'<a class="aref" href="{root}{page}.html{frag}">{text}</a>'
+        out.append(MENTION.sub(repl, part))
+        seen.append(part)
+    return "".join(out)
 
 
 def find_end(needle, raw):
@@ -1164,11 +1231,28 @@ sup.mk a:hover, sup.mk a:focus { text-decoration: underline; }
 .apparatus .sigla { column-span: all; margin-bottom: 14px; }
 a.dref { color: inherit; text-decoration: underline; text-decoration-color: var(--rule);
   text-underline-offset: 2px; white-space: nowrap; }
-.dlog table { border-collapse: collapse; width: 100%; font-family: var(--sans); font-size: 13px;
+.refpage, .intro { padding-block: 34px 0; }
+.refpage table, .dlog table { border-collapse: collapse; width: 100%; font-family: var(--sans); font-size: 13px;
   line-height: 1.5; margin: 0 0 24px; }
-.dlog th, .dlog td { text-align: left; vertical-align: top; padding: 7px 10px 7px 0;
+.refpage th, .refpage td, .dlog th, .dlog td { text-align: left; vertical-align: top; padding: 7px 10px 7px 0;
   border-bottom: 1px solid var(--rule-faint); }
 .dlog td:first-child { font-family: var(--mono); font-size: 12px; white-space: nowrap; }
+.refpage td:first-child { font-family: var(--serif); font-size: 15.5px; }
+.refpage td:nth-child(2) { font-family: var(--serif); font-size: 15.5px; }
+.refpage tr:target { background: var(--paper-sunk); }
+.refpage h2 { margin: 36px 0 12px; }
+.refpage > p { max-width: 72ch; }
+.ref-filter { font-family: var(--sans); font-size: 13px; color: var(--ink-muted); }
+.ref-filter input { font: inherit; font-size: 15px; margin-left: 8px; padding: 6px 9px; width: min(320px, 70vw);
+  color: var(--ink); background: var(--paper); border: 1px solid var(--rule); border-radius: 2px; }
+.masthead .sections { margin-top: 18px; font-family: var(--sans); font-size: 13px; color: var(--ink-muted); }
+a.aref { color: inherit; text-decoration: underline; text-decoration-color: var(--rule);
+  text-underline-offset: 2px; }
+.intro blockquote { margin: 18px 0 18px 0; padding-left: 18px; border-left: 2px solid var(--rule);
+  font-style: italic; color: var(--ink-muted); }
+.intro .fnotes { font-family: var(--sans); font-size: 13.5px; line-height: 1.55; color: var(--ink-muted); padding-left: 20px; }
+.intro .fnotes li { margin-bottom: 8px; }
+.intro sup.mk a { color: var(--nm); }
 .dlog tr:target { background: var(--paper-sunk); }
 .dlog code { font-family: var(--serif); font-size: 14.5px; font-style: italic; }
 .dlog h2 { margin: 36px 0 12px; }
@@ -1374,7 +1458,10 @@ ABOUT = '''    <h2>What this is</h2>
         <p>Where Palmarocchi's Nota (pp. 339–342) names a reading of Canestrini's as an error against the
           autograph, the entry marks his reading “autograph, per its Nota”. Numbers and letters in the Italian
           lead to the notes and variants. A ruling's number, such as D38, opens its row in the
-          <a href="decisions.html">decision log</a>.</p>
+          <a href="decisions.html">decision log</a>. The English the translation keeps for its key words,
+          the English forms of names, and the Latin it prints are listed in the
+          <a href="glossary.html">glossary</a>, the <a href="names.html">names</a> and the
+          <a href="latin.html">Latin words</a>; a note that cites one links to its entry.</p>
         <p>Existing English translations of the <i>Considerazioni</i> — Grayson (1965), Atkinson &amp; Sices
           (2002) — are never used as translation inputs.</p>
     <h2 id="data">The text as data</h2>
@@ -1442,7 +1529,7 @@ COLOPHON = '''  <footer class="colophon">
 {state}
 '''
 COLOPHON += LICENCE_LINE + '''
-    <p class="links"><a href="{about}">About this edition</a><a href="{about}#licence">Licence</a><a href="{about}#method">Method</a><a href="{dlog}">Decision log</a><a href="https://github.com/davidmcdougall/conversation-with-machiavelli">Source and data on GitHub</a></p>
+    <p class="links"><a href="{root}introduction.html">Introduction</a><a href="{about}">About this edition</a><a href="{root}glossary.html">Glossary</a><a href="{root}names.html">Names</a><a href="{root}latin.html">Latin words</a><a href="{dlog}">Decision log</a><a href="{about}#licence">Licence</a><a href="https://github.com/davidmcdougall/conversation-with-machiavelli">Source and data on GitHub</a></p>
   </footer>'''
 
 
@@ -1511,7 +1598,8 @@ def build_shared(published):
         wrap(content, "Page not found.", "404.html", "Page not found — " + SITE_NAME, root=base),
         encoding="utf-8")
 
-    entries = [(SITE_URL, None), (SITE_URL + "about.html", None), (SITE_URL + "decisions.html", None)]
+    entries = [(SITE_URL, None)] + [(SITE_URL + p, None) for p in (
+        "introduction.html", "about.html", "glossary.html", "names.html", "latin.html", "decisions.html")]
     revised = []
     for row in published:
         _, rev = pair_dates(row["pair"])
@@ -1726,7 +1814,7 @@ def build_pair(pair, published):
 
 {pairnav_html(published, pair).replace('class="pairnav"', 'class="pairnav pairnav-foot"')}
 
-{COLOPHON.format(about="../about.html", dlog="../decisions.html", state=f"""
+{COLOPHON.format(about="../about.html", dlog="../decisions.html", root="../", state=f"""
     <div class="state">
       <p><strong>Version {edition_version()} · {len(published)} of {len(rows)} pairs published.</strong>
         {dates_line(pair)} This edition is versioned, not frozen. {open_items_note(nm_en_m, fg_en_m)}</p>
@@ -1804,7 +1892,7 @@ def build_index(published):
     </div>
   </section>
 
-{COLOPHON.format(about="about.html", dlog="decisions.html", state=f"""
+{COLOPHON.format(about="about.html", dlog="decisions.html", root="", state=f"""
     <div class="state">
       <p><strong>Version {edition_version()} · {len(published)} of {len(rows)} pairs published.</strong>
         Last updated {long_date(max(revised_dates)) if revised_dates else "—"}. Each pair is dated on its page, by its last revision.
@@ -1825,6 +1913,9 @@ def build_index(published):
           len(published), "of", len(rows), "pairs listed")
     build_about(published)
     build_decisions(published)
+    for kind in REF_PAGES:
+        build_reference(kind, published)
+    build_introduction(published)
     build_shared(published)
     build_data(published)
 
@@ -1913,7 +2004,7 @@ def build_about(published):
 
   <nav class="pairnav pairnav-foot"><a href="index.html">← All {len(rows)} pairs</a></nav>
 
-{COLOPHON.format(about="about.html", dlog="decisions.html", state=f"""
+{COLOPHON.format(about="about.html", dlog="decisions.html", root="", state=f"""
     <div class="state">
       <p><strong>Version {edition_version()} · {len(published)} of {len(rows)} pairs published.</strong>
         This edition is versioned, not frozen.</p>
@@ -1940,10 +2031,12 @@ def _dlog_inline(text):
 def build_decisions(published):
     """site/decisions.html: apparatus/decision-log.md as a page, one anchor per
     D- or O-number, so that every ruling cited on a pair page can be opened.
-    Minimal by design (review pass 3); pass 5 decides its final form."""
+    Its final form (review pass 5): the rows as written, with a short account
+    of what the log is, links to its sections, and every mention of a
+    reference page linked to it."""
     rows = pairing_map()
     src = (ROOT / "apparatus/decision-log.md").read_text(encoding="utf-8")
-    out, table, header = [], [], None
+    out, table, header, sections = [], [], None, []
 
     def flush():
         nonlocal table
@@ -1969,7 +2062,9 @@ def build_decisions(published):
             continue
         if line.startswith("## "):
             flush()
-            out.append(f"<h2>{_dlog_inline(line[3:].strip())}</h2>")
+            head = line[3:].strip()
+            sections.append((slug(head), _dlog_inline(head)))
+            out.append(f'<h2 id="{slug(head)}">{_dlog_inline(head)}</h2>')
         elif line.strip():
             flush()
             out.append(f"<p>{_dlog_inline(line.strip())}</p>")
@@ -1983,8 +2078,11 @@ def build_decisions(published):
   <header class="masthead">
     <p class="eyebrow"><a href="index.html">A Conversation with Machiavelli</a> · Decision log</p>
     <h1>Decision log</h1>
-    <p class="standfirst">Every ruling the edition has made on a reading or a rendering, numbered. The notes
-      on each pair cite these numbers; each opens its row here. Open questions are listed at the end.</p>
+    <p class="standfirst">Every ruling the edition has made on a reading or a rendering, numbered, with the
+      words it concerns, what was decided and why. The notes on each pair cite these numbers, and each opens
+      its row here. This is the edition's working record, kept as it was written: it names the
+      transcription passes and the files the work was done in, which the reading pages leave out.</p>
+    <nav class="sections">{" · ".join(f'<a href="#{i}">{t}</a>' for i, t in sections)}</nav>
   </header>
 
   <section class="dlog">
@@ -1993,10 +2091,10 @@ def build_decisions(published):
 
   <nav class="pairnav pairnav-foot"><a href="index.html">← All {len(rows)} pairs</a></nav>
 
-{COLOPHON.format(about="about.html", dlog="decisions.html", state=f"""
+{COLOPHON.format(about="about.html", dlog="decisions.html", root="", state=f"""
     <div class="state">
       <p><strong>Version {edition_version()} · {len(published)} of {len(rows)} pairs published.</strong>
-        Generated from <span class="sig">apparatus/decision-log.md</span> with the site.</p>
+        {sum(1 for x in out for _ in re.finditer(r'<tr id=', x))} rulings, generated from <span class="sig">apparatus/decision-log.md</span> with the site.</p>
     </div>""")}
 
 </div>'''
@@ -2005,6 +2103,323 @@ def build_decisions(published):
         wrap(CONTENT, "The edition's decision log: every ruling on a reading or a rendering, numbered.",
              "decisions.html", "Decision log — " + SITE_NAME), encoding="utf-8")
     print("site/decisions.html", (site / "decisions.html").stat().st_size, "bytes")
+
+
+# ---------------------------------------------------------------------------
+# Reference pages (review pass 5): the glossary, the names, the Latin words and
+# the introduction, published from apparatus/ so that every mention on a page
+# can link to them. Rendered from the files as they stand; nothing is retyped.
+# ---------------------------------------------------------------------------
+
+REF_PAGES = {
+    "glossary": dict(
+        src="apparatus/glossary.md", title="Glossary", prefix="g-", col0="Italian",
+        description="The edition's fixed English for the words that carry the argument.",
+        standfirst=(
+            "The English the translation gives a word each time it carries weight, so that a word in "
+            "one text can be found again in the other. The first sections hold the families ruled "
+            "at the start; the rest were added pair by pair, as each word appeared a second time. "
+            "Where a rendering was ruled, its number opens the ruling in the "
+            '<a href="decisions.html">decision log</a>. “NM” is Machiavelli and “FG” Guicciardini; '
+            "“.03” is a paragraph of the pair the section names.")),
+    "names": dict(
+        src="apparatus/names.md", title="Names", prefix="n-", col0="Italian",
+        description="How the edition gives the names of people, peoples and places in English.",
+        standfirst=(
+            "Names are given in an established English form where one exists, and otherwise as the "
+            "Italian prints them. Classical names take their standard English form, since the facing "
+            "Italian shows the original. The notes on each pair identify the people; this list keeps "
+            "the English forms the same across the edition.")),
+    "latin": dict(
+        src="apparatus/latin.md", title="Latin words and phrases", prefix="la-", col0="Latin",
+        description="The Latin words and phrases the edition prints in italic.",
+        standfirst=(
+            "Both authors write Italian with Latin in it: a phrase of Livy's, a legal formula, a "
+            "word of the schools. These are the Latin words and phrases the edition prints in "
+            "italic and marks as Latin for browsers and screen readers. The notes on each pair "
+            "translate them where they stand.")),
+}
+
+
+def slug(term):
+    import unicodedata
+    t = unicodedata.normalize("NFKD", html.unescape(term)).encode("ascii", "ignore").decode().lower()
+    return re.sub(r'[^a-z0-9]+', '-', t).strip('-') or "x"
+
+
+def ref_heading(text):
+    """Section headings without the working dates and file names."""
+    text = re.sub(r'^Ruled in SCOPE §\d+\s*[—-]\s*', '', text)
+    text = re.sub(r'\s*\(\d{4}-\d{2}-\d{2}\)$', '', text)
+    text = re.sub(r'^Added from (?:FG-CONS|NM-DISC)\.(\d+)\.(\w+)', lambda m:
+                  f"From the {roman(int(m.group(1)))}.{m.group(2)} pair", text)
+    text = re.sub(r'^Added from ', 'From ', text)
+    if re.fullmatch(r'Added \d{4}-\d{2}-\d{2}', text):
+        text = "Further terms"
+    return text[:1].upper() + text[1:]
+
+
+@functools.lru_cache(maxsize=None)
+def ref_blocks(kind):
+    """(blocks, term map) for a reference page. Blocks are ("h", text),
+    ("p", text) or ("t", header, [(anchor, cells)]). The term map takes each
+    `term` in a row's first cell, folded, to that row's anchor."""
+    cfg = REF_PAGES[kind]
+    src = (ROOT / cfg["src"]).read_text(encoding="utf-8")
+    src = re.sub(r'^---\n.*?\n---\n', '', src, count=1, flags=re.S)
+    lines = src.splitlines()
+    start = next((i for i, l in enumerate(lines) if l.startswith("|") or l.startswith("## ")), 0)
+    blocks, terms, used = [], {}, set()
+    table, header, para = None, None, []
+
+    def flush_para():
+        if para:
+            blocks.append(("p", " ".join(para)))
+            para.clear()
+
+    body = lines[start:] + [""]
+    sep = lambda l: l.startswith("|") and set(l.replace("|", "")) <= set("-: ")
+    for i, line in enumerate(body):
+        if line.startswith("|"):
+            flush_para()
+            cells = [c.strip() for c in line.strip().strip("|").split("|")]
+            if sep(line):
+                continue
+            if table is None:
+                table = []
+                if i + 1 < len(body) and sep(body[i + 1]):
+                    header = cells          # a header row, with its rule under it
+                    blocks.append(("t", header, table))
+                    continue
+                blocks.append(("t", header or ["", "English", "Note"], table))
+            found = re.findall(r'`([^`]+)`', cells[0]) or [re.sub(r'[*`]', '', cells[0])]
+            base = cfg["prefix"] + slug(found[0])
+            anchor, n = base, 2
+            while anchor in used:
+                anchor, n = f"{base}-{n}", n + 1
+            used.add(anchor)
+            for t in found:
+                terms.setdefault(fold(html.unescape(t)).lower().strip(), anchor)
+            table.append((anchor, cells))
+            continue
+        table = None
+        if line.startswith("## "):
+            flush_para()
+            blocks.append(("h", ref_heading(line[3:].strip())))
+        elif line.startswith("#"):
+            flush_para()
+        elif line.strip().startswith("<!--"):
+            continue
+        elif line.strip():
+            para.append(line.strip())
+        else:
+            flush_para()
+    return blocks, terms
+
+
+def ref_anchor(kind, term):
+    """The row a term has on a reference page, or None. Tries the term as
+    given, its first "..." segment, without an article, then its words, then
+    a listed term that differs only in its final vowels (corrotta, corrotto)."""
+    if kind not in REF_PAGES or not term:
+        return None
+    terms = ref_blocks(kind)[1]
+    t = fold(html.unescape(re.sub(r'<[^>]+>', '', term))).lower().strip(" .,;:\"“”'")
+    first = re.split(r'\s*(?:\.\.\.|…)\s*', t)[0].strip()
+    bare = re.sub(r"^(?:il|la|lo|le|gli|i|l'|un|una|uno|questo|questa|quel|quella)\s+", '', first)
+    cands = [t, first, bare] + sorted(bare.split(), key=len, reverse=True)
+    for c in cands:
+        if c in terms:
+            return terms[c]
+    for c in cands:
+        if " " in c or len(c) < 6:
+            continue
+        stem = c[:-1].rstrip("aeiou")
+        if len(stem) >= 5:
+            hits = sorted(k for k in terms if " " not in k and k[:-1].rstrip("aeiouj") == stem)
+            if hits:
+                return terms[hits[0]]
+    return None
+
+
+@functools.lru_cache(maxsize=None)
+def names_english():
+    """English forms on the names page, longest first, as one pattern, and
+    each form's row."""
+    blocks, _ = ref_blocks("names")
+    forms = {}
+    for b in blocks:
+        if b[0] != "t":
+            continue
+        for anchor, cells in b[2]:
+            if len(cells) < 2:
+                continue
+            for f in re.split(r'\s*[/;,]\s*|\s+\(|\)', re.sub(r'[*`]', '', cells[1])):
+                f = f.strip()
+                if len(f) >= 4 and f[0].isupper():
+                    forms.setdefault(f, anchor)
+    if not forms:
+        return None, {}
+    pat = re.compile(r'\b(' + "|".join(re.escape(f) for f in sorted(forms, key=len, reverse=True)) + r')\b')
+    return pat, forms
+
+
+def md_inline(text, root=""):
+    """Markdown in an apparatus file, for a page: escaped; `term` and *emphasis*
+    italic (Latin where the Latin list has it); **bold**; [text](url) links;
+    record identifiers dropped; rulings and reference files linked."""
+    links = []
+
+    def keep(m):
+        links.append((m.group(1), m.group(2)))
+        return f"\x02{len(links) - 1}\x02"
+    t = re.sub(r'\[([^\]]+)\]\(([^)\s]+)\)', keep, text)
+    t = html.escape(t)
+    t = re.sub(r'`([^`]+)`', lambda m: f'<i lang="{term_lang(m.group(1))}">{m.group(1)}</i>', t)
+    t = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', t)
+    t = re.sub(r'\*([^*]+)\*', lambda m: f'<i>{m.group(1)}</i>', t)
+    t = link_refs(t, dlog=root + "decisions.html")
+    return re.sub(r'\x02(\d+)\x02', lambda m: (
+        f'<a href="{html.escape(links[int(m.group(1))][1])}">'
+        f'{html.escape(links[int(m.group(1))][0])}</a>'), t)
+
+
+def ref_state(published, extra=""):
+    rows = pairing_map()
+    return f"""
+    <div class="state">
+      <p><strong>Version {edition_version()} · {len(published)} of {len(rows)} pairs published.</strong>
+        {extra}This edition is versioned, not frozen.</p>
+    </div>"""
+
+
+def simple_page(path, title, eyebrow, standfirst, body, description, published, extra="", cls="refpage"):
+    rows = pairing_map()
+    CONTENT = f'''<title>{html.escape(title)} — A Conversation with Machiavelli</title>
+{style("")}
+
+<div class="wrap">
+
+  <header class="masthead">
+    <p class="eyebrow"><a href="index.html">A Conversation with Machiavelli</a> · {html.escape(eyebrow)}</p>
+    <h1>{html.escape(title)}</h1>
+    {f'<p class="standfirst">{standfirst}</p>' if standfirst else ""}
+  </header>
+
+  <section class="{cls}">
+{body}
+  </section>
+
+  <nav class="pairnav pairnav-foot"><a href="index.html">← All {len(rows)} pairs</a></nav>
+
+{COLOPHON.format(about="about.html", dlog="decisions.html", root="", state=ref_state(published, extra))}
+
+</div>'''
+    out = ROOT / "site" / path
+    out.write_text(wrap(CONTENT, description, path, title + " — " + SITE_NAME), encoding="utf-8")
+    print(f"site/{path}", out.stat().st_size, "bytes")
+
+
+FILTER_SCRIPT = """<script>
+(function () {
+  var box = document.getElementById("ref-filter"); if (!box) return;
+  box.hidden = false;
+  var input = box.querySelector("input"), rows = document.querySelectorAll(".refpage tbody tr"),
+      fold = function (s) { return s.normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").toLowerCase(); };
+  input.addEventListener("input", function () {
+    var q = fold(input.value.trim());
+    rows.forEach(function (r) { r.hidden = q && fold(r.textContent).indexOf(q) < 0; });
+    document.querySelectorAll(".refpage h2, .refpage table, .refpage > p").forEach(function (el) {
+      if (el.tagName === "TABLE") { el.hidden = q && !el.querySelector("tbody tr:not([hidden])"); }
+      else { el.hidden = !!q; }
+    });
+  });
+})();
+</script>"""
+
+
+def build_reference(kind, published):
+    cfg = REF_PAGES[kind]
+    blocks, terms = ref_blocks(kind)
+    out = []
+    for b in blocks:
+        if b[0] == "h":
+            out.append(f'<h2 id="{slug(b[1])}">{md_inline(b[1])}</h2>')
+        elif b[0] == "p":
+            out.append(f"<p>{md_inline(b[1])}</p>")
+        else:
+            _, header, table = b
+            head = [cfg["col0"]] + header[1:]
+            th = "".join(f"<th>{md_inline(c)}</th>" for c in head)
+            trs = "".join(
+                f'<tr id="{a}">' + "".join(f"<td>{md_inline(c)}</td>" for c in cells) + "</tr>"
+                for a, cells in table)
+            out.append(f"<table><thead><tr>{th}</tr></thead><tbody>{trs}</tbody></table>")
+    n = sum(len(b[2]) for b in blocks if b[0] == "t")
+    filt = (f'<p id="ref-filter" class="ref-filter" hidden><label>Find a word '
+            f'<input type="search" autocomplete="off" spellcheck="false"></label></p>')
+    body = filt + "\n" + "\n".join(out) + "\n" + FILTER_SCRIPT
+    simple_page(f"{kind}.html", cfg["title"], cfg["title"], cfg["standfirst"], body,
+                cfg["description"], published,
+                extra=f"{n} entries, generated from <span class=\"sig\">{cfg['src']}</span> with the site. ")
+
+
+def build_introduction(published):
+    """site/introduction.html from apparatus/introduction.md: headings,
+    paragraphs, block quotations and numbered footnotes."""
+    src = (ROOT / "apparatus/introduction.md").read_text(encoding="utf-8")
+    fm = re.match(r'^---\n(.*?)\n---\n', src, re.S)
+    meta = parse_frontmatter(fm.group(1)) if fm else {}
+    body = src[fm.end():] if fm else src
+    notes, order = {}, []
+    for m in re.finditer(r'^\[\^(\w+)\]:\s*(.+)$', body, re.M):
+        notes[m.group(1)] = m.group(2).strip()
+    body = re.sub(r'^\[\^\w+\]:.*$', '', body, flags=re.M)
+    body = re.sub(r'<!--.*?-->', '', body, flags=re.S)
+    sections = re.split(r'\n\s*\n', body.strip())
+    out = []
+
+    def fnref(m):
+        key = m.group(1)
+        if key not in order:
+            order.append(key)
+        k = order.index(key) + 1
+        return f'<sup class="mk"><a id="fr-{key}" href="#fn-{key}">{k}</a></sup>'
+    for block in sections:
+        block = block.strip()
+        if not block or block.startswith("# "):
+            continue
+        if block.startswith("## "):
+            out.append(("h", block[3:].strip()))
+            continue
+        quote = block.startswith(">")
+        text = " ".join(l.lstrip("> ").strip() for l in block.splitlines())
+        out.append(("q" if quote else "p", text))
+    # Drop a heading left with nothing under it (Further reading, until its
+    # entries are catalogue-checked).
+    kept = [b for i, b in enumerate(out)
+            if not (b[0] == "h" and (i + 1 == len(out) or out[i + 1][0] == "h"))]
+    html_out = []
+    for kind, text in kept:
+        t = md_inline(text)
+        t = t.replace("The About page", '<a href="about.html">The About page</a>')
+        t = re.sub(r'\[\^(\w+)\]', fnref, t)
+        if kind == "h":
+            html_out.append(f'<h2 id="{slug(text)}">{t}</h2>')
+        elif kind == "q":
+            html_out.append(f'<blockquote lang="it"><p>{t}</p></blockquote>')
+        else:
+            html_out.append(f"<p>{t}</p>")
+    if order:
+        html_out.append('<h2 id="notes">Notes</h2>\n<ol class="fnotes">' + "".join(
+            f'<li id="fn-{k}">{md_inline(notes.get(k, ""))} <a href="#fr-{k}" title="Back">↩</a></li>'
+            for k in order) + "</ol>")
+    status = meta.get("status", "")
+    extra = ("A draft, to be rewritten by the editor before version 1.0. "
+             if status != "rewritten" else "")
+    simple_page("introduction.html", "Introduction", "Introduction", "", "\n".join(html_out),
+                "An introduction to Guicciardini's Considerazioni on Machiavelli's Discorsi.",
+                published, extra=extra, cls="about intro")
 
 
 # ---------------------------------------------------------------------------

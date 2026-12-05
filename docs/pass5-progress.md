@@ -1,0 +1,30 @@
+# Review pass 5 (amateur navigation): progress note
+
+Resume from here. Prompt: David's review pass 5 prompt of 2026-12-05 (row 5
+of the plan in `docs/review-2026-11-25.md`).
+Started 2026-12-05 from 272308c (tree clean). Model: claude-opus-5-5.
+
+Per batch: edit, `build.py --all`, `validate`, `state --check`,
+`checklinks`, commit, update this note.
+
+## Batches
+
+- [x] 1. Reference pages: glossary, names, Latin words and introduction
+      published; decision log in its final form; every mention of them on
+      a page linked (to the row where the term has one). 836 of 895
+      glossary mentions, 87 of 89 names and 9 of 10 Latin open the row of
+      the term the note has just named; the rest open the page.
+      `register.md` and `problematic.md` stay working files and link to the
+      repository. Two notes (FG I.10, I.11) cited `problematic.md` for the
+      four acts; they now cite the glossary's `non so già`.
+- [ ] 2. Pair pages: a jump link to the reply and back; commentary
+      (Argument, History, Cross-reference) shown by default; notes and
+      variants behind a toggle; contrast checked to WCAG AA.
+- [ ] 3. Editor's summaries cut to three lines ending with Guicciardini's
+      move; a one-line gist, a move and theme tags for each pair (front
+      matter of the Guicciardini translation); pairs I.1 to I.26.
+- [ ] 4. The same for I.28 to III.24.
+- [ ] 5. Index: gists, moves, a start-here set, theme tags, Pagefind
+      search (index built at deploy, not committed).
+- [ ] Cold check by a separate subagent (model recorded)
+- [ ] CHANGELOG entry; full diff to `Claude outputs/pass5.diff`
