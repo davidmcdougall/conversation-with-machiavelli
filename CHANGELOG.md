@@ -137,6 +137,41 @@ dates. Per-unit text versions are in each unit's front matter.
   death (FG I.29), Guidobaldo's fortresses (FG II.24) and Venice's recovery
   after 1509 (Machiavelli I.6, FG II.19).
 
+### Secondary literature in the commentary: seventh pass (claude-opus-5-5, 2026-12-05)
+
+A close-out pass: no new reference entries.
+
+- Claims marked as the editor's now cite the ancient locus that makes
+  them, where one exists, read in the Greek or Latin (Perseus texts), in
+  17 History notes in 16 files: Livy, Thucydides, Cicero (*In Catilinam* 1.3, 1.4),
+  Sallust (*Catiline* 57, 59), Plutarch (*Aristides*, *Themistocles*,
+  *Cimon*, *Timoleon*, *Marius*, *Agis*, *Cleomenes*, *Gaius Gracchus*),
+  Appian (*Civil Wars* 1.7), Diodorus (15.81, 16.2, 16.36) and Pausanias
+  (10.19). Converted BC dates say "conventionally dated". No claim
+  changed. Where no locus was at hand (Sulla's 81, Rutilius' year, the
+  Renaissance identifications), the marking stays.
+- Machiavelli I.23 .04: Costanzi 1929a gives only "nel settembre" and
+  "Flaminio"; the year, Gaius Flaminius and the Roman defeat on the Ticinus
+  now cite Livy 21.15, 21.38, 21.46, 21.57, 21.63 and 22.2-6.
+- DEC-013 point 5 gains an "Amended 2026-12-05" paragraph recording the
+  BC-date ruling.
+- The editor's ruling of 2026-12-05: entries read on treccani.it are cited
+  as read, with URL and date accessed, and the print volume where a record
+  gives it; no print page ranges, since no library catalogue indexes these
+  articles. All 117 rows that said "pages to add" now give their URL, each
+  checked against the entry's author, title and volume line. Eighteen
+  *Enciclopedia Italiana* rows now give the volume from an SBN OPAC record.
+- A separate reader (claude-opus-5-5) cold-checked every new locus, all
+  117 URLs and the 18 volumes. All passed. On its report, 366 (FG I.6) and
+  217 (Machiavelli I.23) now say "conventionally dated", and Cleomenes'
+  cancellation of debts is cited as announced (Plutarch, *Cleomenes* 10).
+- Open: seven rows have no volume from a record (Sparta in the
+  *Enciclopedia Italiana*; the *Enciclopedia dei Papi*, *Enciclopedia
+  dell'Arte Antica*, *Storia di Venezia* and *Storia della civiltà europea*
+  entries; the *Dizionario di Storia*'s "Venezia"). SBN gives the 1929-37
+  *Enciclopedia Italiana* imprint as Milano: Treves, Treccani, Tumminelli,
+  where the rows say Rome: Istituto della Enciclopedia Italiana.
+
 ### Secondary literature in the commentary: sixth pass (claude-opus-5-5, 2026-12-05)
 
 - The History notes whose only citation was classical were rebuilt as a

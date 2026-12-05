@@ -7,7 +7,7 @@ Started 2026-12-05 from 4c7d5b4 (tree clean). Model: claude-opus-5-5.
 
 - [x] 3. DEC-013 "Amended 2026-12-05" paragraph (BC-date ruling).
 - [x] 2. Machiavelli I.23 .04: year, Flaminius and the Ticinus defeat now cite Livy 21.15, 21.38, 21.46, 21.57, 21.63, 22.2-6 (read in the Latin, Perseus lat2). Cold check owed (task 5).
-- [ ] 1. Classical loci for the editor's residue. Inventory: `Claude outputs/pass7-editors-residue.txt` (122 marked phrases in History notes). Done files listed below.
+- [x] 1. Classical loci for the editor's residue. Inventory: `Claude outputs/pass7-editors-residue.txt` (122 marked phrases in History notes). Done files listed below.
 - [x] 4a. Ruled by David 2026-12-05: cite the treccani.it entry with URL and
       read date; print volume where a record gives it; no print pages. All 117
       rows now carry their URL (list: `Claude outputs/pass7-treccani-slugs.txt`),
@@ -17,8 +17,10 @@ Started 2026-12-05 from 4c7d5b4 (tree clean). Model: claude-opus-5-5.
       Papi, Arte Antica, Storia di Venezia, Storia della civiltà europea x2,
       Dizionario di Storia "Venezia"). SBN volume records carry letter ranges,
       e.g. "14: Eno-Feo" (Milano: Treves, Treccani, Tumminelli, 1932).
-- [ ] 5. Cold check by a separate subagent of every added citation, volume or page.
-- [ ] CHANGELOG entry, rebuild touched pairs, validate / state --check / checklinks.
+- [x] 5. Cold check by a separate subagent (claude-opus-5-5): all loci, 117 URLs and 18 volumes passed; three fixes applied (366 and 217 marked, Cleomenes' debts as announced).
+- [x] CHANGELOG entry, full rebuild, validate / state --check / checklinks pass.
+
+Pass complete except the 7 volume-less rows listed below (left open for the editor's catalogue check).
 
 ## Rows done (task 4)
 
