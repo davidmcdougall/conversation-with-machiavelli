@@ -97,6 +97,44 @@ dates. Per-unit text versions are in each unit's front matter.
 - Each annotation file records the cut and the cold check in its
   `argument_cut` line. `docs/pass4-progress.md` lists the batches.
 
+### Review pass 5: amateur navigation (claude-opus-5-5, 2026-12-05)
+
+- The glossary, the names, the Latin words and the introduction are pages
+  of the site, with an anchor on every row and a find-a-word filter. A note
+  that cites one of them links to the row of the term it names where the list has one, otherwise
+  to the page.
+  The introduction is marked as a draft to be rewritten before v1.0.
+- The decision log has a standfirst saying what it is, links to its
+  sections, and fits a phone. `register.md` and `problematic.md` stay
+  working files and link to the repository.
+- Contents page: each row gives a one-line gist of the dispute,
+  Guicciardini's move and theme tags; a Start here list of five pairs (I.4,
+  I.7, I.12, I.58, II.24); a Themes section over nine themes
+  (`apparatus/themes.md`); a line explaining the four moves. Rows stay
+  undated.
+- Search is Pagefind 1.6.0, built at deploy from the checked site; nothing
+  generated is committed.
+- Pair pages: a link from the head to Guicciardini's reply, and between the
+  two section heads; the commentary (Argument, History, Cross-reference)
+  shown under each paragraph; the notes on words and the variants behind
+  one "Notes and variants" toggle, opened by a marker or an address that
+  points inside it; the Source note stays visible. Note markers no longer
+  make pages scroll sideways on phones.
+- Contrast: the muted and faint greys failed WCAG AA (faint 2.9:1 light,
+  4.2:1 dark) and are recoloured; every text colour now passes 4.5:1 on the
+  paper and the sunk panels.
+- Editor's summaries are cut to three sentences, at most 75 words, the last
+  naming Guicciardini's move (D516, amending D264; the acts, hedges and
+  `però` rules stand). Final count: distinguishes 26, corrects the
+  evidence 11, concedes 2, rejects as impertinent 0.
+- Pair pages no longer say "put to David" or "SCOPE §3".
+- Cold check: four separate reviewers (claude-opus-5-5) that had not seen
+  the work. Three read the summaries, gists, moves and themes against the
+  Italian and English (57 findings; 33 summaries revised, five moves
+  changed); one read the built site as a first-time reader on desktop and
+  phone, light and dark (10 findings). All are fixed or listed as open in
+  `docs/pass5-progress.md`.
+
 ### Introduction: the 2026-11-29 critique (claude-opus-5-5)
 
 - The introduction is cut and corrected in one pass against three readings

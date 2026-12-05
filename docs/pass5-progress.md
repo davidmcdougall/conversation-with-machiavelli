@@ -44,7 +44,7 @@ Per batch: edit, `build.py --all`, `validate`, `state --check`,
       against the Italian and English (57 findings), one read the built
       site as a first-time reader, desktop and phone, light and dark (10
       findings). See below.
-- [ ] CHANGELOG entry; full diff to `Claude outputs/pass5.diff`
+- [x] CHANGELOG entry; full diff to `Claude outputs/pass5.diff`
 
 ## Cold check (done 2026-12-05)
 
