@@ -23,7 +23,7 @@ Per batch: edit, `build.py --all`, `validate`, `state --check`,
 - [x] 4. I.47, I.49, I.58, I.60, II.proem, II.10, II.12, II.13
 - [x] 5. II.14, II.15, II.19, II.24, III.17, III.19, III.24
 - [x] Cold check by a separate subagent (model recorded)
-- [ ] CHANGELOG entry; full diff to `Claude outputs/pass4.diff`
+- [x] CHANGELOG entry; full diff to `Claude outputs/pass4.diff`
 
 ## Cold check (done 2026-12-05)
 

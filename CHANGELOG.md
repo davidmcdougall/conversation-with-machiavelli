@@ -74,6 +74,29 @@ dates. Per-unit text versions are in each unit's front matter.
 - Index rows are no longer dated.
 - `scripts/validate` check 6 keeps process off reader pages.
 
+### Review pass 4: Argument notes (claude-opus-5-5, 2026-12-05)
+
+- Every Argument note in the commentary is cut to one or two sentences
+  saying what is at stake in the paragraph, never a retelling of the text
+  beside it. Of 322 notes, 304 remain; the 18 that only restated the text
+  are deleted. Every same-pair link the old notes carried is kept, in the
+  cut note or in the Cross-reference note.
+- Cross-reference and History notes are kept. No History note or citation
+  changed, and no reading changed.
+- The About page now describes the Argument note as saying "in a sentence
+  or two what is at stake in the paragraph", left out "where the text
+  speaks for itself".
+- Cold check: four separate reviewers (claude-opus-5-5) that had not seen
+  the cuts read every note against the Italian and English beside it and
+  made about 125 findings. The commonest was a dropped hedge or condition
+  (`credo`, `forse`, "almost always", "many times"). The rest were notes
+  that still paraphrased, a few misreadings, and paragraphs that needed a
+  note they lacked. All are fixed. The note at Machiavelli I.14.04 now
+  says that the second "the one ... the other" must be read the other way
+  round (Papirius prudent, Appius rash); the reading is unchanged.
+- Each annotation file records the cut and the cold check in its
+  `argument_cut` line. `docs/pass4-progress.md` lists the batches.
+
 ### Introduction: the 2026-11-29 critique (claude-opus-5-5)
 
 - The introduction is cut and corrected in one pass against three readings
