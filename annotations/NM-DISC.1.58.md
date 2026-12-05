@@ -24,7 +24,7 @@ secondary_sources: "claude-opus-5-5, 2026-12-05 (fifth pass): Treccani citations
 
 **Argument.** The Roman people rose against the powerful and obeyed dictators and consuls when the public safety required it. The Manlius case is turned, not denied: if the people desired Manlius after his death, it desired his *virtù*, which the writers agree is praised even in enemies, and had he risen again it would have judged him as it did. Princes held wise did the same with those they had put to death: Alexander with Clitus, Herod with Mariamne.
 
-**History.** In Livy the senate released Manlius from prison under pressure from the plebs (6.17) and the people later condemned him (6.20); Machiavelli gives both acts to the people. Alexander killed Clitus at Maracanda in 328 BC (Arrian, *Anabasis* 4.8-9; Plutarch, *Alexander* 50-52; Nosei 1931 for the quarrel at Maracanda, after his designation to a satrapy in the winter of 328-27; the year 328 is the editor's); Herod had Mariamne put to death about 29 BC (Josephus, *Antiquities* 15.7; Motzo 1932 for her death; the year is the editor's).
+**History.** In Livy the senate released Manlius from prison under pressure from the plebs (6.17) and the people later condemned him (6.20); Machiavelli gives both acts to the people. Alexander killed Clitus at Maracanda in 328 or 327 BC (Arrian, *Anabasis* 4.8-9; Plutarch, *Alexander* 50-52; Nosei 1931 for the quarrel at Maracanda, after his designation to a satrapy in the winter of 328-27; the years are the editor's reckoning from that winter); Herod had Mariamne put to death about 29 BC (Josephus, *Antiquities* 15.7; Motzo 1932 for her death; the year is the editor's).
 
 ## NM-DISC.1.58.04
 

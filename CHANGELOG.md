@@ -164,14 +164,27 @@ dates. Per-unit text versions are in each unit's front matter.
   justice; the identification stays the editor's.
 - FG I.10 .03: Livy 1.22 and 1.32 read in the Latin; both bear out the
   people's choice and the fathers' sanction for Tullus and Ancus. Livy
-  does not choose every later king so (1.41.6, 1.49.3): a ruling is owed.
+  does not choose every later king so (1.41.6, 1.49.3); ruled 2026-12-05,
+  the note now gives Tullus and Ancus.
 - Relabelled: Costanzi 1929 is now 1929a (Machiavelli I.23), De Sanctis
   1937 now 1937a (FG I.3, FG I.39, Machiavelli I.4).
-- Conflicts recorded in the bibliography, the notes unchanged: the
+- Conflicts recorded in the bibliography (see the rulings below): the
   ostracism of Themistocles (470 in the entry, "about 471" in FG I.7
   .01), Pisistratus' tyranny (560 against 561, Machiavelli I.2 .07), the
   Hortensian law (286 against 287, FG I.6 .01 and Machiavelli I.4 .04),
   Clitus' death (the winter of 328-27 against 328, Machiavelli I.58 .03).
+- The editor's rulings of 2026-12-05 on the sixth pass: FG I.10 .03
+  gives the people's choice with the senate's sanction to Tullus and
+  Ancus only; the Hortensian law is 287 or 286 (FG I.6 .01, Machiavelli
+  I.4 .04); Clitus died in 328 or 327 (Machiavelli I.58 .03); FG I.4 .02's
+  unsourced plebeian families become the noble families of Alba taken
+  into the patriciate under Tullus Hostilius (*Dizionario di Storia*
+  2011s); nexum is glossed "whose exact nature is disputed" (FG I.6 .01);
+  FG III.24 .01's unclear "against standard chronology" becomes "dates as
+  in the standard chronology"; Pisistratus' 561 (Machiavelli I.2 .07) and
+  Themistocles' "about 471" (FG I.7 .01) are kept; the II.13 ruling on
+  Philip II's accession applies at I.26 .02; the 2010aa and 2010ab labels
+  stand.
 - Further reading: the Phillips 1977 imprint is settled as Toronto; the
   Manchester printing is the British issue of the same book.
 - Found by the separate reader and left open: Machiavelli I.23 .04
