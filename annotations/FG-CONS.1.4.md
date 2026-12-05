@@ -4,7 +4,7 @@ annotated: 2026-09-29
 kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
-secondary_sources: "claude-opus-5-5, 2026-12-05 (fifth pass): Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); see apparatus/bibliography.md"
+secondary_sources: "claude-opus-5-5, 2026-12-05 (fifth pass): Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); 2026-12-05: sixth pass (claude-opus-5-5), Treccani citations (Dizionario di Storia); see apparatus/bibliography.md"
 ---
 
 ## FG-CONS.1.4.01
@@ -19,7 +19,7 @@ secondary_sources: "claude-opus-5-5, 2026-12-05 (fifth pass): Treccani citations
 
 **Argument.** The denial is explicit, and it turns the chapter's title back on it: it was not the disunion that made Rome free and powerful [[NM-DISC.1.4.02]]. He concedes what can be conceded — Rome's seditions did less damage than other cities', and the patricians did well to yield rather than find a way to do without the plebs — and then gives the reply its image: to praise the disunions is to praise a sick man's sickness for the goodness of the remedy. The disorder was there from Rome's beginning, but the kings held it harmless; it broke out when they were expelled, and no one noticed it then: men were thinking of the present ill, and those without great skill in public things learn them only by experience. So a republic has seldom, or perhaps never, had its ordering perfect from the beginning. The remedy was useful; failing to remove the causes was not.
 
-**History.** Servius Tullius, sixth king, was remembered as the plebs' friend and the author of the census classes. Under the kings, plebeian families were at times enrolled among the patricians. After the expulsion, in the tradition 504 BC, the Sabine Attus Clausus — Appius Claudius — was received into the patriciate with his clients (Livy 2.16): Guicciardini's instance of a stranger preferred over the plebs' own leaders.
+**History.** Servius Tullius, sixth king, was remembered as the plebs' friend and the author of the census classes (*Dizionario di Storia* 2011a for the sixth king and the census classes; "the plebs' friend" is the editor's). Under the kings, plebeian families were at times enrolled among the patricians (the editor's). After the expulsion, in the tradition 504 BC, the Sabine Attus Clausus — Appius Claudius — was received into the patriciate with his clients (Livy 2.16): Guicciardini's instance of a stranger preferred over the plebs' own leaders.
 
 ## FG-CONS.1.4.03
 

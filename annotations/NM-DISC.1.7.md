@@ -5,7 +5,7 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "date not recorded, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
-secondary_sources: "claude-opus-5-5, 2026-12-01: Dizionario Biografico citations in History notes; 2026-12-04: further Dizionario Biografico and Enciclopedia machiavelliana citations; 2026-12-05: fourth pass, Treccani citations (Dizionario Biografico, Enciclopedia machiavelliana, Enciclopedia Italiana, Dizionario di Storia, Storia di Venezia, Storia della civiltà europea); see apparatus/bibliography.md"
+secondary_sources: "claude-opus-5-5, 2026-12-01: Dizionario Biografico citations in History notes; 2026-12-04: further Dizionario Biografico and Enciclopedia machiavelliana citations; 2026-12-05: fourth pass, Treccani citations (Dizionario Biografico, Enciclopedia machiavelliana, Enciclopedia Italiana, Dizionario di Storia, Storia di Venezia, Storia della civiltà europea); 2026-12-05: sixth pass (claude-opus-5-5), 'conventionally dated' wording under the DEC-013 ruling of 2026-12-05; see apparatus/bibliography.md"
 ---
 
 ## NM-DISC.1.7.01
@@ -18,7 +18,7 @@ secondary_sources: "claude-opus-5-5, 2026-12-01: Dizionario Biografico citations
 
 **Argument.** The first example, from Livy. The nobility resented the tribunes; in a famine, with grain sent for from Sicily, Coriolanus counselled that the time had come to chastise the plebs and strip it of its authority by keeping it hungry. The people would have killed him at the senate door had the tribunes not summoned him to trial. The ordinary way, a summons, stood in for a riot.
 
-**History.** Livy 2.34–35. The famine is dated to 491 BC. Coriolanus did not appear; he was condemned in his absence and went over to the Volsci, whom he led against Rome until his mother turned him back (2.39–40). Machiavelli stops at the summons; Guicciardini's reply takes up what came after.
+**History.** Livy 2.34–35. The famine is conventionally dated to 491 BC. Coriolanus did not appear; he was condemned in his absence and went over to the Volsci, whom he led against Rome until his mother turned him back (2.39–40). Machiavelli stops at the summons; Guicciardini's reply takes up what came after.
 
 ## NM-DISC.1.7.03
 

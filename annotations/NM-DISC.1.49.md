@@ -5,14 +5,14 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-11-02, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D387, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
-secondary_sources: "claude-opus-5-5, 2026-12-05: fourth pass, Treccani citations (Dizionario Biografico, Enciclopedia machiavelliana, Enciclopedia Italiana, Dizionario di Storia, Storia di Venezia, Storia della civiltà europea); 2026-12-05: fifth pass (claude-opus-5-5), Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); see apparatus/bibliography.md"
+secondary_sources: "claude-opus-5-5, 2026-12-05: fourth pass, Treccani citations (Dizionario Biografico, Enciclopedia machiavelliana, Enciclopedia Italiana, Dizionario di Storia, Storia di Venezia, Storia della civiltà europea); 2026-12-05: fifth pass (claude-opus-5-5), Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); 2026-12-05: sixth pass (claude-opus-5-5), 'conventionally dated' wording under the DEC-013 ruling of 2026-12-05 and Treccani citations (Enciclopedia machiavelliana); see apparatus/bibliography.md"
 ---
 
 ## NM-DISC.1.49.01
 
 **Argument.** The claim comes first and Rome is its demonstration: how difficult it is, in ordering a republic, to provide for all the laws that may keep it free. Rome had laws from four kings and from the Ten, and still, in handling the city, new necessities kept being discovered and new orders had to be created. The censors are the instance, one of the provisions that aided in holding Rome free for as long as it lived in liberty, and the reason given is that, as arbiters of its customs, they were the principal cause that the Romans deferred longer corrupting themselves.
 
-**History.** Livy places the beginning of the censorship in the year conventionally dated 443 BC (4.8). The kings named are four of the seven; the Ten are the decemvirs of 451-449 BC, Machiavelli's subject at I.40.
+**History.** Livy places the beginning of the censorship in the year conventionally dated 443 BC (4.8). The kings named are four of the seven; the Ten are the decemvirs of the years conventionally dated 451-449 BC, Machiavelli's subject at I.40.
 
 ## NM-DISC.1.49.02
 
@@ -42,7 +42,7 @@ secondary_sources: "claude-opus-5-5, 2026-12-05: fourth pass, Treccani citations
 
 **Cross-reference.** The cause said "at other times" is said at I.7, among other places: `pochi sempre fanno a modo de' pochi`, of accusing a powerful man before eight judges. Guicciardini's reply does not take up the Florentine or Venetian examples.
 
-**History.** The eight citizens are presumably the Otto di Guardia; Machiavelli does not name the magistracy. The ten citizens of Venice are its Council of Ten. The Pregadi were the Venetian senate (*Dizionario di Storia* 2011c for the Ten and the Pregadi); Machiavelli's `il Consiglio maggiore` may be comparative, larger than the Ten and the Forty, and is not Venice's Great Council (*Maggior Consiglio*).
+**History.** The eight citizens are presumably the Otto di Guardia, created in 1378 to oversee justice (Lazzarini 2014; the identification is the editor's); Machiavelli does not name the magistracy. The ten citizens of Venice are its Council of Ten. The Pregadi were the Venetian senate (*Dizionario di Storia* 2011c for the Ten and the Pregadi); Machiavelli's `il Consiglio maggiore` may be comparative, larger than the Ten and the Forty, and is not Venice's Great Council (*Maggior Consiglio*).
 
 ## NM-DISC.1.49.06
 

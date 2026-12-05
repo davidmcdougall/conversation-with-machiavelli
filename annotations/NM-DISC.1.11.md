@@ -5,7 +5,7 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-10-11, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D212, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
-secondary_sources: "claude-opus-5-5, 2026-12-04: Dizionario Biografico and Enciclopedia machiavelliana citations in History notes; see apparatus/bibliography.md"
+secondary_sources: "claude-opus-5-5, 2026-12-04: Dizionario Biografico and Enciclopedia machiavelliana citations in History notes; 2026-12-05: sixth pass (claude-opus-5-5), 'conventionally dated' wording under the DEC-013 ruling of 2026-12-05 and Treccani citations (Dizionario di Storia); see apparatus/bibliography.md"
 ---
 
 ## NM-DISC.1.11.01
@@ -20,7 +20,7 @@ secondary_sources: "claude-opus-5-5, 2026-12-04: Dizionario Biografico and Encic
 
 **Argument.** The proof that the Romans feared God: they feared breaking an oath more than breaking the laws, esteeming the power of God more than that of men. Two examples, both oaths extorted by force. After Cannae, citizens who meant to abandon Italy were made by Scipio, sword in hand, to swear not to abandon the fatherland; Titus Manlius forced the tribune who had indicted his father to swear to drop the charge, and the tribune kept his oath against his hatred, the injury done him and his honour. Oaths extorted by the power of men were kept for fear of the power of God. What love of fatherland and the laws could not do, a forced oath did, and that, Machiavelli says, arose from nothing but Numa's religion.
 
-**History.** The oath Scipio exacted after Cannae (216 BC) is in Livy 22.53; Livy has the conspirators, led by Lucius Caecilius Metellus, plan to go overseas to some king, and Sicily is Machiavelli's. The Manlius story is Livy 7.4–5 (362 BC): Lucius Manlius Imperiosus, indicted by the tribune Marcus Pomponius partly for keeping his son Titus in rustic exile; the son came to the tribune with a knife. Titus took the name Torquatus later, from the torque of a Gaul he killed in single combat.
+**History.** The oath Scipio exacted after Cannae (conventionally dated 216 BC) is in Livy 22.53; Livy has the conspirators, led by Lucius Caecilius Metellus, plan to go overseas to some king, and Sicily is Machiavelli's. The Manlius story is Livy 7.4–5 (conventionally dated 362 BC): Lucius Manlius Imperiosus, indicted by the tribune Marcus Pomponius partly for keeping his son Titus in rustic exile; the son came to the tribune with a knife. Titus took the name Torquatus later, from the torque of a Gaul he killed in single combat (*Dizionario di Storia* 2010y, which has the Gaul overcome; "killed" is the editor's).
 
 ## NM-DISC.1.11.03
 

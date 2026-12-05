@@ -5,14 +5,14 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-11-23, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D491)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
-secondary_sources: "claude-opus-5-5, 2026-12-04: Dizionario Biografico and Enciclopedia machiavelliana citations in History notes; 2026-12-04 (third pass): Dizionario Biografico, Enciclopedia machiavelliana and other Treccani citations in History notes; 2026-12-05: fourth pass, Treccani citations (Dizionario Biografico, Enciclopedia machiavelliana, Enciclopedia Italiana, Dizionario di Storia, Storia di Venezia, Storia della civiltà europea); 2026-12-05: fifth pass (claude-opus-5-5), Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); see apparatus/bibliography.md"
+secondary_sources: "claude-opus-5-5, 2026-12-04: Dizionario Biografico and Enciclopedia machiavelliana citations in History notes; 2026-12-04 (third pass): Dizionario Biografico, Enciclopedia machiavelliana and other Treccani citations in History notes; 2026-12-05: fourth pass, Treccani citations (Dizionario Biografico, Enciclopedia machiavelliana, Enciclopedia Italiana, Dizionario di Storia, Storia di Venezia, Storia della civiltà europea); 2026-12-05: fifth pass (claude-opus-5-5), Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); 2026-12-05: sixth pass (claude-opus-5-5), 'conventionally dated' wording under the DEC-013 ruling of 2026-12-05; see apparatus/bibliography.md"
 ---
 
 ## NM-DISC.2.24.01
 
 **Argument.** The chapter opens on the objection it will answer: to the wise men of the present it will seem ill considered that the Romans, securing themselves of the Latins and of Privernum, built no fortress there as a rein to hold them in faith, the more so since a Florentine saying, which those wise men cite, holds that Pisa and like cities must be held with fortresses. Machiavelli's reply is that the Romans were of another *virtù*, judgment and power: while Rome lived free and kept its orders and virtuous constitutions it never built one to hold cities or provinces, though it saved some already built.
 
-**History.** The settlement of the Latins (338 BC) and of Privernum (329 BC) is Livy 8.13-14 and 8.19-21; the chapter before, II.23, discusses both judgments (the editor's references). The Florentine saying appears in *The Prince*, chapter 20, with Pistoia held by parties beside Pisa held by fortresses (the editor's reference).
+**History.** The settlement of the Latins (conventionally dated 338 BC) and of Privernum (329 BC) is Livy 8.13-14 and 8.19-21; the chapter before, II.23, discusses both judgments (the editor's references). The Florentine saying appears in *The Prince*, chapter 20, with Pistoia held by parties beside Pisa held by fortresses (the editor's reference).
 
 **Cross-reference.** Guicciardini opens on the same comparison, refusing to praise antiquity so much that every modern order the Romans did not use is blamed; the Romans' not building fortresses in the subject cities is not, for him, a reason to blame whoever builds them now [[FG-CONS.2.24.01]]. The Romans' saving "some of those built" is the ground of his last word (Tarentum and the other places where they found fortresses made and did not unwall them), in the editor's reading [[FG-CONS.2.24.03]].
 
@@ -88,7 +88,7 @@ Two reasons follow. First, the fortresses make the ruler more audacious and viol
 
 **Argument.** The objection from Tarentum and Brescia, places recovered from rebellion by means of their fortresses. For Tarentum, Fabius Maximus was sent with a whole army, which could have recovered it without the fortress, and would have found another path; and a fortress that needs a consular army and a Fabius to give you back the town is of no utility Machiavelli can see. Capua, which had no fortress, was retaken all the same by the army's *virtù*.
 
-**History.** Tarentum fell to Hannibal in 212 BC while its citadel held out under Livius, and was retaken by Fabius in 209 (Livy 25.7-11, 27.15-16); Capua was retaken in 211 (Livy 26). "At the end of a year" is Machiavelli's figure (the editor's references).
+**History.** Tarentum fell to Hannibal in the year conventionally dated 212 BC while its citadel held out under Livius, and was retaken by Fabius in 209 (Livy 25.7-11, 27.15-16); Capua was retaken in 211 (Livy 26). "At the end of a year" is Machiavelli's figure (the editor's references).
 
 **Cross-reference.** Guicciardini turns Tarentum the other way: the Romans did not destroy that fortress, or the others they found built, and would have if they had judged them useless [[FG-CONS.2.24.03]].
 

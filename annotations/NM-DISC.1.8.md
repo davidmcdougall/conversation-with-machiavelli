@@ -5,14 +5,14 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "date not recorded, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
-secondary_sources: "claude-opus-5-5, 2026-12-04: Dizionario Biografico and Enciclopedia machiavelliana citations in History notes; see apparatus/bibliography.md"
+secondary_sources: "claude-opus-5-5, 2026-12-04: Dizionario Biografico and Enciclopedia machiavelliana citations in History notes; 2026-12-05: sixth pass (claude-opus-5-5), 'conventionally dated' wording under the DEC-013 ruling of 2026-12-05; see apparatus/bibliography.md"
 ---
 
 ## NM-DISC.1.8.01
 
 **Argument.** The story first. Camillus' *virtù* had made the citizens yield to him without feeling diminished; Manlius, who had saved the Capitol, could not bear it. Unable to sow discord among the Fathers, he turned to the plebs and spread the charge that the gold gathered to ransom Rome from the French had been taken by private citizens, and could be recovered to relieve the plebs of tributes and debts. He gathered a following and made tumults; the senate made a dictator; summoned and asked in public who held the treasure, Manlius would only say that they knew already, and the dictator put him in prison. He would not bring the charge to proof. That is what makes it, in .05, a calumny.
 
-**History.** Livy 6.11–16, under 385 BC. The dictator was Aulus Cornelius Cossus, named ostensibly for a war with the Volsci, which he won, and turned on Manlius on his return; the gold was the ransom being weighed for the Gauls when Camillus arrived (5.48–49). Manlius was released (6.17), and in 384 was accused of aiming at kingship, condemned, and thrown from the Tarpeian rock (6.18–20).
+**History.** Livy 6.11–16, under the year conventionally dated 385 BC. The dictator was Aulus Cornelius Cossus, named ostensibly for a war with the Volsci, which he won, and turned on Manlius on his return; the gold was the ransom being weighed for the Gauls when Camillus arrived (5.48–49). Manlius was released (6.17), and in 384 was accused of aiming at kingship, condemned, and thrown from the Tarpeian rock (6.18–20).
 
 **Cross-reference.** Guicciardini has named Manlius twice already: as one whom the consuls and dictators put down in defence of liberty (his reply to I.5), and as a favourite the people would not condemn until his design was out (his reply to I.7). Here he takes Machiavelli's example and turns it: the scandalous calumny is put down without the order Machiavelli asks for [[FG-CONS.1.8.01]].
 

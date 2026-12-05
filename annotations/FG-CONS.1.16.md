@@ -5,7 +5,7 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-10-11, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D228, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
-secondary_sources: "claude-opus-5-5, 2026-12-01: Dizionario Biografico citations in History notes; 2026-12-05: fifth pass (claude-opus-5-5), Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); see apparatus/bibliography.md"
+secondary_sources: "claude-opus-5-5, 2026-12-01: Dizionario Biografico citations in History notes; 2026-12-05: fifth pass (claude-opus-5-5), Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); 2026-12-05: sixth pass (claude-opus-5-5), Treccani citations (Dizionario di Storia); see apparatus/bibliography.md"
 ---
 
 ## FG-CONS.1.16.01
@@ -18,7 +18,7 @@ secondary_sources: "claude-opus-5-5, 2026-12-01: Dizionario Biografico citations
 
 **Argument.** Inequality, and an objection. Under a principate some are very great, others small, because the prince, from need or from conformity of spirit, has a circle of men who come almost nearer to the prince than to a private man. But such inequality, he says, is found only after very long servitude, since usurpers commonly keep the image of liberty and govern the tyranny after the use of a republic, so that the equality of the citizens is not altogether extinguished. Then he raises Rome against himself: the Romans had never known liberty and kept it. His answer is threefold. They changed nothing but the transfer of the kings' power to the consuls, and if those orders were good, that arose not so much from the Romans' prudence as from the good fortune that the kingdom's orders were such as served liberty as well; the creation of the consuls itself is believed to have come from Servius Tullius' commentaries, and the other orders were made over time, pressed by necessity and taught by experience. They had felt the injuries of tyranny under Tarquinius. And it is a lesser marvel that they inclined to liberty, since almost all their neighbours were free.
 
-**History.** Livy 1.60 has the first two consuls created by the centuriate assembly according to the commentaries of Servius Tullius, Rome's sixth king. The tribunes and the other magistracies came later, in the conflicts of the orders.
+**History.** Livy 1.60 has the first two consuls created by the centuriate assembly according to the commentaries of Servius Tullius, Rome's sixth king (*Dizionario di Storia* 2011a for the succession). The tribunes and the other magistracies came later, in the conflicts of the orders (*Dizionario di Storia* 2011e for the tribunate and the plebs' admission to the other magistracies; their creation later is the editor's).
 
 **Cross-reference.** Machiavelli's Rome kept its liberty because it was not yet corrupted: the sons of Brutus killed, the Tarquins extinguished, and the remedies and orders discussed elsewhere [[NM-DISC.1.16.09]]. Guicciardini accounts for the same success by the kings' orders kept (by fortune more than prudence), by later orders made under necessity and experience, by the experience of Tarquinius, and by free neighbours. He does not dispute that Rome was not yet corrupted.
 

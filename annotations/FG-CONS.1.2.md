@@ -5,7 +5,7 @@ cold_review: 2026-09-28, subagent with no access to the drafting work; web allow
 kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
-secondary_sources: "claude-opus-5-5, 2026-12-04 (third pass): Dizionario Biografico, Enciclopedia machiavelliana and other Treccani citations in History notes; 2026-12-05: fourth pass, Treccani citations (Dizionario Biografico, Enciclopedia machiavelliana, Enciclopedia Italiana, Dizionario di Storia, Storia di Venezia, Storia della civiltà europea); see apparatus/bibliography.md"
+secondary_sources: "claude-opus-5-5, 2026-12-04 (third pass): Dizionario Biografico, Enciclopedia machiavelliana and other Treccani citations in History notes; 2026-12-05: fourth pass, Treccani citations (Dizionario Biografico, Enciclopedia machiavelliana, Enciclopedia Italiana, Dizionario di Storia, Storia di Venezia, Storia della civiltà europea); 2026-12-05: sixth pass (claude-opus-5-5), Treccani citations (Enciclopedia Italiana); see apparatus/bibliography.md"
 ---
 
 ## FG-CONS.1.2.01
@@ -32,7 +32,7 @@ secondary_sources: "claude-opus-5-5, 2026-12-04 (third pass): Dizionario Biograf
 
 **History.** Guicciardini had proposed a similar frame for Florence in the *Discorso di Logrogno*, written in Spain in August 1512 (Jodogne and Benzoni 2004; Cutinelli-Rendina 2014; the month is the editor's): a gonfaloniere for life, as Florence already had in Soderini; the Great Council to elect the magistrates; and a senate of the ablest citizens to prepare laws and handle the weightiest business (Jodogne and Benzoni 2004 for a broadened council, a senate and a gonfaloniere for life as Guicciardini's ideal, the *Discorso* being among the writings in which he worked it out; that the *Discorso* proposes all three, and their functions, are the editor's summary).
 
-**History.** Sparta's council of elders, the gerousia, was twenty-eight men over sixty, elected for life from the full citizens; Aristotle (*Politics* 2.9, 5.6) thought its election narrow. Guicciardini's "whole body of the city" is generous to it.
+**History.** Sparta's council of elders, the gerousia, was twenty-eight men over sixty, elected for life from the full citizens (Momigliano et al. 1936 for twenty-eight elders over sixty, chosen for life by what it calls an apparent election of the assembly; "from the full citizens" is the editor's); Aristotle (*Politics* 2.9, 5.6) thought its election narrow. Guicciardini's "whole body of the city" is generous to it.
 
 ## FG-CONS.1.2.05
 

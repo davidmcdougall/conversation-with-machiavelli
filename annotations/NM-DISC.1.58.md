@@ -5,14 +5,14 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-11-12, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D405, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
-secondary_sources: "claude-opus-5-5, 2026-12-05 (fifth pass): Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); see apparatus/bibliography.md"
+secondary_sources: "claude-opus-5-5, 2026-12-05 (fifth pass): Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); 2026-12-05: sixth pass (claude-opus-5-5), 'conventionally dated' wording under the DEC-013 ruling of 2026-12-05 and Treccani citations (Enciclopedia Italiana); see apparatus/bibliography.md"
 ---
 
 ## NM-DISC.1.58.01
 
 **Argument.** The chapter opens by stating the case against its thesis: Livy and all the other historians affirm that nothing is more vain and inconstant than the multitude, and Livy supplies two texts, the Roman people desiring Manlius after it had condemned him, and the nature of the multitude at Syracuse, either to serve humbly or to dominate proudly. Machiavelli's undertaking is announced as a doubt: he does not know whether he is taking upon himself a hard province, one he may have to abandon with shame or follow with charge. What he stakes is method: he does not judge it a defect to defend an opinion with reasons, without using authority or force.
 
-**History.** Manlius Capitolinus, who had saved the Capitol from the Gauls, was accused of aiming at kingship and condemned in the year conventionally dated 384 BC (Livy 6.20). Hieronymus, grandson of Hiero II, reigned at Syracuse in 215-214 BC; after his murder the Syracusan crowd killed the women of the royal house, and Livy's remark on the nature of the multitude comes in that account (24.25). Livy goes on to say that liberty, the mean between the two extremes, the multitude knows neither how to build with measure nor how to hold; Machiavelli quotes only the extremes.
+**History.** Manlius Capitolinus, who had saved the Capitol from the Gauls, was accused of aiming at kingship and condemned in the year conventionally dated 384 BC (Livy 6.20). Hieronymus, grandson of Hiero II, reigned at Syracuse in the years conventionally dated 215-214 BC; after his murder the Syracusan crowd killed the women of the royal house, and Livy's remark on the nature of the multitude comes in that account (24.25). Livy goes on to say that liberty, the mean between the two extremes, the multitude knows neither how to build with measure nor how to hold; Machiavelli quotes only the extremes.
 
 ## NM-DISC.1.58.02
 
@@ -24,7 +24,7 @@ secondary_sources: "claude-opus-5-5, 2026-12-05 (fifth pass): Treccani citations
 
 **Argument.** The Roman people rose against the powerful and obeyed dictators and consuls when the public safety required it. The Manlius case is turned, not denied: if the people desired Manlius after his death, it desired his *virtù*, which the writers agree is praised even in enemies, and had he risen again it would have judged him as it did. Princes held wise did the same with those they had put to death: Alexander with Clitus, Herod with Mariamne.
 
-**History.** In Livy the senate released Manlius from prison under pressure from the plebs (6.17) and the people later condemned him (6.20); Machiavelli gives both acts to the people. Alexander killed Clitus at Maracanda in 328 BC (Arrian, *Anabasis* 4.8-9; Plutarch, *Alexander* 50-52); Herod had Mariamne put to death about 29 BC (Josephus, *Antiquities* 15.7).
+**History.** In Livy the senate released Manlius from prison under pressure from the plebs (6.17) and the people later condemned him (6.20); Machiavelli gives both acts to the people. Alexander killed Clitus at Maracanda in 328 BC (Arrian, *Anabasis* 4.8-9; Plutarch, *Alexander* 50-52; Nosei 1931 for the quarrel at Maracanda, after his designation to a satrapy in the winter of 328-27; the year 328 is the editor's); Herod had Mariamne put to death about 29 BC (Josephus, *Antiquities* 15.7; Motzo 1932 for her death; the year is the editor's).
 
 ## NM-DISC.1.58.04
 

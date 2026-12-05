@@ -5,6 +5,7 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-10-11, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D228, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+secondary_sources: "2026-12-05: sixth pass (claude-opus-5-5), Treccani citations (Enciclopedia Italiana); see apparatus/bibliography.md"
 ---
 
 ## NM-DISC.1.16.01
@@ -47,7 +48,7 @@ model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026
 
 **Argument.** The first desire, by example. Clearchus was in exile; the optimates, having the worse of a controversy with the people, conspired with him, put him into Heraclea against the popular disposition, and took liberty from the people. Caught between the insolence of the optimates, whom he could neither content nor correct, and the rage of the people, who could not bear the loss of liberty, he resolved at a stroke to free himself of the great and gain the people, and at a fitting occasion cut all the optimates to pieces, to the people's extreme satisfaction. So he satisfied one of the longings peoples have, vengeance. The example is given as an example, without judgment.
 
-**History.** Clearchus, tyrant of Heraclea on the Black Sea from about 364 BC until his murder some twelve years later. Justin (16.4–5) has him recalled from exile by the senate to put down the plebs, and then turn to the plebs and seize and kill the senators. Machiavelli's version compresses the story and supplies the tyrant's motive, to be free of the great and gain the people.
+**History.** Clearchus, tyrant of Heraclea on the Black Sea from about 364 BC until his murder some twelve years later (De Sanctis 1937b for the tyranny he founded in 364-63; his murder and its date are the editor's). Justin (16.4–5) has him recalled from exile by the senate to put down the plebs, and then turn to the plebs and seize and kill the senators. Machiavelli's version compresses the story and supplies the tyrant's motive, to be free of the great and gain the people.
 
 **Cross-reference.** Guicciardini finds it puerile to believe that Clearchus killed the optimates to satisfy the people: had they been his friends he would have gained little; what is to be believed, he implies, is that Clearchus held them suspect, wished to oppress them, and gave the deed the colour of pleasing the people [[FG-CONS.1.16.05]]. That is not far from Machiavelli's first motive, to free himself from the vexation of the great; what Guicciardini refuses is the case as an example of a tyrant gaining a people by satisfying it.
 

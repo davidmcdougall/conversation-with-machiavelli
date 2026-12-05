@@ -5,7 +5,7 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-11-22, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D475)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
-secondary_sources: "claude-opus-5-5, 2026-12-04 (third pass): Dizionario Biografico, Enciclopedia machiavelliana and other Treccani citations in History notes; see apparatus/bibliography.md"
+secondary_sources: "claude-opus-5-5, 2026-12-04 (third pass): Dizionario Biografico, Enciclopedia machiavelliana and other Treccani citations in History notes; 2026-12-05: sixth pass (claude-opus-5-5), 'conventionally dated' wording under the DEC-013 ruling of 2026-12-05; see apparatus/bibliography.md"
 ---
 
 ## NM-DISC.2.15.01
@@ -32,7 +32,7 @@ secondary_sources: "claude-opus-5-5, 2026-12-04 (third pass): Dizionario Biograf
 
 **Argument.** The first example. After the death of Hieronymus, with the war great between the Carthaginians and the Romans, the Syracusans were divided whether to follow Rome or Carthage, and the ardour of the parties left the thing ambiguous and no course taken, until Apollonides showed that neither party was to be blamed, but the ambiguity and tardiness in taking a course was to be detested, since he saw in such ambiguity altogether the ruin of the republic, while any course taken offered some hope of good. Machiavelli judges that Livy could not show more than he does here the damage that "standing suspended" draws behind it.
 
-**History.** Hieronymus was killed in 214 BC; the debate in the Syracusan assembly and Apollonides' speech are in Livy 24.28 (the editor's references). Machiavelli gives the gist of the speech, not its words.
+**History.** Hieronymus was killed in the year conventionally dated 214 BC; the debate in the Syracusan assembly and Apollonides' speech are in Livy 24.28 (the editor's references). Machiavelli gives the gist of the speech, not its words.
 
 **Cross-reference.** "Standing suspended" is the phrase Guicciardini turns into "stand suspended" and the noun "suspension": "these suspensions are commonly pernicious, because while you stand suspended you cannot provide for either the one case or the other" [[FG-CONS.2.15.01]].
 

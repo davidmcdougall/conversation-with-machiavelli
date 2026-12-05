@@ -5,6 +5,7 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-11-25, commentary reviewed by a separate reviewer (D507)"
 model: {drafting: "Claude Opus 5.5 (claude-opus-5-5), the session that drafted and committed this file", cold_review: "subagent of that session; model inherited from it, not separately recorded"}  # DEC-011
+secondary_sources: "2026-12-05: sixth pass (claude-opus-5-5), Treccani citations (Dizionario di Storia); see apparatus/bibliography.md"
 ---
 
 ## NM-DISC.3.19.01
@@ -27,7 +28,7 @@ model: {drafting: "Claude Opus 5.5 (claude-opus-5-5), the session that drafted a
 
 **Argument.** Companions. When those governed are companions to one, penalty cannot be wholly used, nor the severity Tacitus speaks of. Rome is the example: the plebs had equal rule with the nobility, so that a man who became its prince for a time, a magistrate with a term (the editor's reading), could not handle it with cruelty and rudeness. Many times it was seen that the Roman captains who made themselves loved by the armies and handled them with compliance made better fruit than those who made themselves extraordinarily feared, unless these were accompanied by an excessive *virtù*, as was Manlius Torquatus. The exception is kept as a condition: the comparison goes against the captains who made themselves extraordinarily feared, unless they were accompanied by an excessive *virtù*; how such captains fared against the loved ones is not said (the editor's reading).
 
-**History.** Titus Manlius Torquatus, consul in 340 BC, who had his own son executed for fighting against orders; Machiavelli sets his harshness beside the humanity of Valerius Corvinus in III.22, a chapter to which Canestrini prints no reply (the editor's cross-reference).
+**History.** Titus Manlius Torquatus, consul in 340 BC, who had his own son executed for fighting against orders (*Dizionario di Storia* 2010y for the consulship of 340 and the sentence on the son, which it gives as part of the tradition); Machiavelli sets his harshness beside the humanity of Valerius Corvinus in III.22, a chapter to which Canestrini prints no reply (the editor's cross-reference).
 
 **Cross-reference.** Guicciardini's case of the army is the nearest to this one (the editor's reading): in one who commands an army in the name of others, it would be more necessary to abound in love than in fear, because soldiers are conducted to dangerous actions much with love [[FG-CONS.3.19.02]].
 

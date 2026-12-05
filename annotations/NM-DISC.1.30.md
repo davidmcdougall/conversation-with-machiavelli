@@ -5,7 +5,7 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-10-20, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D328, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
-secondary_sources: "claude-opus-5-5, 2026-12-05 (fifth pass): Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); see apparatus/bibliography.md"
+secondary_sources: "claude-opus-5-5, 2026-12-05 (fifth pass): Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); 2026-12-05: sixth pass (claude-opus-5-5), Treccani citations (Dizionario di Storia); see apparatus/bibliography.md"
 ---
 
 ## NM-DISC.1.30.01
@@ -30,4 +30,4 @@ secondary_sources: "claude-opus-5-5, 2026-12-05 (fifth pass): Treccani citations
 
 **Cross-reference.** The republic's remedy takes up a claim of I.29, that among all the peoples that ever had empire Rome was the least ungrateful, and gives a cause for it from the ways of Rome's government. It also anticipates the case of the dictatorship, which Machiavelli argues at I.34. That a city fighting with its own citizens multiplies its men of *virtù* is a thread of the *Discorsi* from I.21 on, where a prince or republic without its own soldiers is blamed.
 
-**History.** The dictatorship was an emergency magistracy, held for six months at most and commonly laid down as soon as its task was done. Livy reports L. Quinctius Cincinnatus resigning on the sixteenth day (3.29); Machiavelli names no dictator here.
+**History.** The dictatorship was an emergency magistracy, held for six months at most and commonly laid down as soon as its task was done (*Dizionario di Storia* 2010t for an extraordinary magistracy held for six months at most; the custom of laying it down early is the editor's). Livy reports L. Quinctius Cincinnatus resigning on the sixteenth day (3.29); Machiavelli names no dictator here.

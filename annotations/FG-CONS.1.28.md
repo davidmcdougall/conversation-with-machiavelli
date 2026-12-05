@@ -5,6 +5,7 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-10-17, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D301, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+secondary_sources: "2026-12-05: sixth pass (claude-opus-5-5), 'conventionally dated' wording under the DEC-013 ruling of 2026-12-05; see apparatus/bibliography.md"
 ---
 
 ## FG-CONS.1.28.01
@@ -15,7 +16,7 @@ He offers two causes and believes one. Either it arose from the nature of the Ro
 
 He does not choose between the causes by refuting the first; he states a belief in the second. Whether the Athenian levity of the first returns in the second, where the popular government oppresses "with more levity", the reader may judge.
 
-**History.** The first board of decemvirs was appointed in 451 BC to write the laws; the second, under Appius Claudius, kept office beyond its year and ruled as tyrants until the death of Verginia brought it down in 449 (Livy 3.33-58). Machiavelli discusses the decemvirate at I.35 and I.40-45. Of the ten, Appius Claudius and Spurius Oppius killed themselves in prison before judgment, the rest went into exile and their goods were confiscated; the tribune Marcus Duillius then declared an end to prosecutions (Livy 3.56-59). Guicciardini gives no instances of the humanity he praises.
+**History.** The first board of decemvirs was appointed in the year conventionally dated 451 BC to write the laws; the second, under Appius Claudius, kept office beyond its year and ruled as tyrants until the death of Verginia brought it down in 449 (Livy 3.33-58). Machiavelli discusses the decemvirate at I.35 and I.40-45. Of the ten, Appius Claudius and Spurius Oppius killed themselves in prison before judgment, the rest went into exile and their goods were confiscated; the tribune Marcus Duillius then declared an end to prosecutions (Livy 3.56-59). Guicciardini gives no instances of the humanity he praises.
 
 **Cross-reference.** Machiavelli's claim rests on a span, from the expulsion of the kings to Sulla and Marius, in which no citizen took Rome's liberty away [[NM-DISC.1.28.02]], and on a counterfactual: had Rome lost its liberty as Athens did, it would have been no more pious [[NM-DISC.1.28.04]]. Guicciardini's opening reverses the counterfactual and names the Ten, who fall within the span. He does not say whether their tyranny is the case Machiavelli's counterfactual imagined, with its Athenian conditions; he says only that Rome, having recovered its liberty from them, proceeded humanely.
 

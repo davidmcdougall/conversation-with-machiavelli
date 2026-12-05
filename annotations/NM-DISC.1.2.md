@@ -5,7 +5,7 @@ cold_review: 2026-09-28, subagent with no access to the drafting work; web allow
 kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
-secondary_sources: "claude-opus-5-5, 2026-12-01: Dizionario Biografico citations in History notes; see apparatus/bibliography.md"
+secondary_sources: "claude-opus-5-5, 2026-12-01: Dizionario Biografico citations in History notes; 2026-12-05: sixth pass (claude-opus-5-5), Treccani citations (Dizionario di Storia); see apparatus/bibliography.md"
 ---
 
 ## NM-DISC.1.2.01
@@ -40,7 +40,7 @@ secondary_sources: "claude-opus-5-5, 2026-12-01: Dizionario Biografico citations
 
 **Argument.** The conclusion: every simple form is harmful, the good ones for their short life and the bad ones for their malignity, so the prudent choose a form that shares in all three, where each part watches the others. Sparta is the example that lasted and Athens the one that did not. Guicciardini grants this at once, and adds that the mixture is best when it takes each form's good and leaves its bad [[FG-CONS.1.2.01]].
 
-**History.** Polybius (6.10) makes Lycurgus the founder of a mixed constitution of kings, elders and people. Solon's laws date from 594 BC; Pisistratus made himself tyrant in 561, and his son Hippias was driven out in 510. The democracy restored after 510 was overthrown by oligarchs in 411 and again in 404, about a hundred years later; restored in 403, it lasted until Macedon ended it in 322. Machiavelli's forty years falls short of the fifty-one from 561 to 510; his hundred fits the span to 411 or 404.
+**History.** Polybius (6.10) makes Lycurgus the founder of a mixed constitution of kings, elders and people. Solon's laws date from 594 BC (*Dizionario di Storia* 2011o, which makes him archon in 594-593 to write them); Pisistratus made himself tyrant in 561 (the editor's), and his son Hippias was driven out in 510 (*Dizionario di Storia* 2010h). The democracy restored after 510 was overthrown by oligarchs in 411 (*Dizionario di Storia* 2010ab for the Four Hundred of 411) and again in 404, about a hundred years later; restored in 403, it lasted until Macedon ended it in 322 (*Dizionario di Storia* 2011r for the Thirty of 404, brought down within a year by Thrasybulus; 403 as a year and 322 are the editor's). Machiavelli's forty years falls short of the fifty-one from 561 to 510; his hundred fits the span to 411 or 404.
 
 ## NM-DISC.1.2.08
 

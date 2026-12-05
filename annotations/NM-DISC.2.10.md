@@ -5,7 +5,7 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-11-20, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D436, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
-secondary_sources: "claude-opus-5-5, 2026-12-04: Dizionario Biografico and Enciclopedia machiavelliana citations in History notes; 2026-12-05: fifth pass (claude-opus-5-5), Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); see apparatus/bibliography.md"
+secondary_sources: "claude-opus-5-5, 2026-12-04: Dizionario Biografico and Enciclopedia machiavelliana citations in History notes; 2026-12-05: fifth pass (claude-opus-5-5), Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); 2026-12-05: sixth pass (claude-opus-5-5), 'conventionally dated' wording under the DEC-013 ruling of 2026-12-05; see apparatus/bibliography.md"
 ---
 
 ## NM-DISC.2.10.01
@@ -38,7 +38,7 @@ secondary_sources: "claude-opus-5-5, 2026-12-04: Dizionario Biografico and Encic
 
 **Argument.** Back to the Spartan king, to take the case away from the opinion. What befell him through want of money has befallen armies through other causes: an army short of victuals takes the course of engaging as more honourable and as the course where fortune may favour it; a captain who sees succour coming to his enemy engages now, or later with a thousand disadvantages; a captain forced to flee or fight always fights, as Hasdrubal did against the two consuls. Want of money is only one of the necessities that make a captain engage against his intention, sometimes, and it no more proves money the sinew of war than any other. The argument removes the example; it does not deny that the want of money can force a battle.
 
-**History.** On the editor's identification, Hasdrubal, Hannibal's brother, was caught by the consuls Gaius Claudius Nero and Marcus Livius Salinator at the Metaurus in 207 BC; Livy tells the battle in Book 27.
+**History.** On the editor's identification, Hasdrubal, Hannibal's brother, was caught by the consuls Gaius Claudius Nero and Marcus Livius Salinator at the Metaurus in the year conventionally dated 207 BC; Livy tells the battle in Book 27.
 
 ## NM-DISC.2.10.06
 

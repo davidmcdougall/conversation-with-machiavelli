@@ -4,7 +4,7 @@ annotated: 2026-09-29
 kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 model: {drafting: "Claude Opus 5.5 (model of the session that first committed this file, f31aee7; drafting step not separately recorded)", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
-secondary_sources: "claude-opus-5-5, 2026-12-05 (fifth pass): Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); see apparatus/bibliography.md"
+secondary_sources: "claude-opus-5-5, 2026-12-05 (fifth pass): Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); 2026-12-05: sixth pass (claude-opus-5-5), citations relabelled (De Sanctis 1937a); see apparatus/bibliography.md"
 ---
 
 ## FG-CONS.1.3.01
@@ -17,4 +17,4 @@ secondary_sources: "claude-opus-5-5, 2026-12-05 (fifth pass): Treccani citations
 
 **Argument.** He grants the cause Machiavelli gives for the tribunes, a defence of the plebs against the patricians, and lists four ways it worked: a public head for the plebs, the veto, the power to propose laws, and the power to summon citizens to trial before the people. Then he takes the tribunes out of the middle. Their powers were not in their first institution; they grew by usurpation and by interpretation; and they checked the nobles without checking the plebs. Machiavelli had promised that the disunion of plebs and senate made Rome perfect (I.2); here Guicciardini finds that its instrument worked on one side only.
 
-**History.** The tribunes' veto (*intercessio*) could block the acts of magistrates and decrees of the senate; their right to convene the plebs and propose measures produced the plebiscites, binding on all citizens after the *lex Hortensia* of 287 BC; and they prosecuted magistrates and citizens before the people's assemblies (De Sanctis 1937, who dates the *lex Hortensia* to about 287).
+**History.** The tribunes' veto (*intercessio*) could block the acts of magistrates and decrees of the senate; their right to convene the plebs and propose measures produced the plebiscites, binding on all citizens after the *lex Hortensia* of 287 BC; and they prosecuted magistrates and citizens before the people's assemblies (De Sanctis 1937a, who dates the *lex Hortensia* to about 287).

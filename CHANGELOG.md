@@ -137,6 +137,50 @@ dates. Per-unit text versions are in each unit's front matter.
   death (FG I.29), Guidobaldo's fortresses (FG II.24) and Venice's recovery
   after 1509 (Machiavelli I.6, FG II.19).
 
+### Secondary literature in the commentary: sixth pass (claude-opus-5-5, 2026-12-05)
+
+- The History notes whose only citation was classical were rebuilt as a
+  list (101 notes; with Machiavelli III.19 .03, which had no citation at
+  all) and audited under the DEC-013 ruling of 2026-12-05: a BC date that
+  only converts the cited ancient author's own dating needs no modern
+  source if it says "traditional" or "conventionally dated".
+- Thirty-eight BC dates in 31 notes now say "conventionally dated" (one
+  qualifier per sentence; later dates in the same Livian sequence follow
+  it).
+- Claims the cited ancient locus does not make are now sourced in 33
+  notes from 39 new entries and 13 already in the bibliography, each read
+  in full on treccani.it and checked by a separate reader
+  (claude-opus-5-5). The reader passed 47 of 66 citations; the other 19
+  claimed more than the entry says, and each is now narrowed to what the
+  entry says, with the rest marked as the editor's. Most are *Dizionario di Storia* entries (2010l–ab,
+  2011h–s), with signed *Enciclopedia Italiana* articles (Columba,
+  Costanzi, De Sanctis, Grosso, Levi, Motzo, Nosei), one unsigned
+  *Enciclopedia Italiana* article, Lazzarini in the *Enciclopedia
+  machiavelliana* and Arrighi in the *Dizionario Biografico*. Where an
+  entry covers only part of a sentence, the note says which part is the
+  editor's; where nothing was found, the claim is marked as the editor's.
+- Machiavelli I.49 .05: the Otto di Guardia now cite Lazzarini 2014
+  ("Albizzi, Rinaldo degli"), which has them created in 1378 to oversee
+  justice; the identification stays the editor's.
+- FG I.10 .03: Livy 1.22 and 1.32 read in the Latin; both bear out the
+  people's choice and the fathers' sanction for Tullus and Ancus. Livy
+  does not choose every later king so (1.41.6, 1.49.3): a ruling is owed.
+- Relabelled: Costanzi 1929 is now 1929a (Machiavelli I.23), De Sanctis
+  1937 now 1937a (FG I.3, FG I.39, Machiavelli I.4).
+- Conflicts recorded in the bibliography, the notes unchanged: the
+  ostracism of Themistocles (470 in the entry, "about 471" in FG I.7
+  .01), Pisistratus' tyranny (560 against 561, Machiavelli I.2 .07), the
+  Hortensian law (286 against 287, FG I.6 .01 and Machiavelli I.4 .04),
+  Clitus' death (the winter of 328-27 against 328, Machiavelli I.58 .03).
+- Further reading: the Phillips 1977 imprint is settled as Toronto; the
+  Manchester printing is the British issue of the same book.
+- Found by the separate reader and left open: Machiavelli I.23 .04
+  (fifth pass) dates the Alpine crossing to September 218 and names
+  Gaius Flaminius, where Costanzi 1929a gives only "nel settembre" and
+  "Flaminio".
+- Not done: volume and page numbers from a library record. The SBN OPAC
+  could not be reached from this session.
+
 ### Secondary literature in the commentary: fifth pass (claude-opus-5-5, 2026-12-05)
 
 - Twenty-seven History notes in twenty-one pairs now cite 25 more

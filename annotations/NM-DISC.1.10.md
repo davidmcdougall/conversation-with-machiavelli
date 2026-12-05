@@ -5,7 +5,7 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-10-07, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D197, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
-secondary_sources: "claude-opus-5-5, 2026-12-05 (fifth pass): Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); see apparatus/bibliography.md"
+secondary_sources: "claude-opus-5-5, 2026-12-05 (fifth pass): Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); 2026-12-05: sixth pass (claude-opus-5-5), Treccani citations (Dizionario di Storia); see apparatus/bibliography.md"
 ---
 
 ## NM-DISC.1.10.01
@@ -22,7 +22,7 @@ secondary_sources: "claude-opus-5-5, 2026-12-05 (fifth pass): Treccani citations
 
 **Argument.** The proof is conditional. It is impossible that private men in a republic, or men become its princes, who read the histories and set store by the memories of ancient things, should not wish, the private men, to be Scipios rather than Caesars, and the princes Agesilauses, Timoleons and Dions rather than Nabises, Phalarises and Dionysiuses: the histories vituperate the second and praise the first. And the good had no less authority than the tyrants, and far more security. By implication, those who choose tyranny have not read the histories, or have not set store by them.
 
-**History.** Scipio Africanus, victor over Hannibal, who withdrew to Liternum rather, as the tradition has it, than set himself above the laws; Julius Caesar. Agesilaus II, king of Sparta; Timoleon of Corinth, who freed Syracuse from its tyrants and laid down his command; Dion, who drove out Dionysius II. Against them Nabis, tyrant of Sparta; Phalaris, tyrant of Acragas, proverbial for the bronze bull; and Dionysius of Syracuse (the elder and the younger both in view). Plutarch wrote lives of Timoleon, Dion and Agesilaus. The examples do not all bear out the claim of security: Dion was murdered in 354 BC, and Dionysius I died in power after nearly four decades.
+**History.** Scipio Africanus, victor over Hannibal, who withdrew to Liternum rather, as the tradition has it, than set himself above the laws (*Dizionario di Storia* 2011k for the victory and the retreat to Liternum; the motive is the editor's); Julius Caesar. Agesilaus II, king of Sparta; Timoleon of Corinth, who freed Syracuse from its tyrants and laid down his command (*Dizionario di Storia* 2011q for his victory over Dionysius II; the laying down is the editor's); Dion, who drove out Dionysius II (*Dizionario di Storia* 2010r, which has him return in arms in 357 and occupy the city; "drove out" is the editor's). Against them Nabis, tyrant of Sparta; Phalaris, tyrant of Acragas, proverbial for the bronze bull (*Dizionario di Storia* 2010u); and Dionysius of Syracuse (the elder and the younger both in view). Plutarch wrote lives of Timoleon, Dion and Agesilaus. The examples do not all bear out the claim of security: Dion was murdered in 354 BC (*Dizionario di Storia* 2010r), and Dionysius I died in power after nearly four decades (*Dizionario di Storia* 2010s, which has him elected general in 407-406 and dead in 367; the reckoning is the editor's).
 
 **Cross-reference.** The private man who becomes prince "by fortune or *virtù*" is the case Guicciardini takes up first: the man who occupies a tyranny in a free fatherland [[FG-CONS.1.10.01]]. His reply turns Machiavelli's "private station" on the heir, for whom "to reduce oneself to private [station]" is the danger [[FG-CONS.1.10.02]].
 
@@ -30,7 +30,7 @@ secondary_sources: "claude-opus-5-5, 2026-12-05 (fifth pass): Treccani citations
 
 **Argument.** Caesar's glory is no counter-example. The writers who praise him were corrupted by his fortune and frightened by the length of the rule that bore his name, and could not speak freely of him. What free writers would say of him can be read in what writers say of Catiline, who only attempted what Caesar did; and the writers who could not blame Caesar, because of his power, praised Brutus, his enemy, instead. The one explicit verdict is a proportion: Caesar is the more detestable as the deed is worse than the wish.
 
-**History.** Catiline's conspiracy of 63 BC, known chiefly through Sallust and Cicero; Marcus Junius Brutus, one of Caesar's assassins in 44 BC.
+**History.** Catiline's conspiracy of 63 BC (*Dizionario di Storia* 2010o), known chiefly through Sallust and Cicero; Marcus Junius Brutus, one of Caesar's assassins in 44 BC (*Dizionario di Storia* 2010n).
 
 **Cross-reference.** Guicciardini agrees on Caesar, though he grants him "many other *virtù*": among the most inhuman and detestable, and named first among those who merit supreme reproof [[FG-CONS.1.10.01]].
 
@@ -38,7 +38,7 @@ secondary_sources: "claude-opus-5-5, 2026-12-05 (fifth pass): Treccani citations
 
 **Argument.** The imperial evidence, offered to the prince who has risen in a republic. The emperors who lived under the laws were defended by their customs, the people's benevolence and the senate's love, and needed no praetorians; the villainous were not saved by the armies of east and west from the enemies their lives made. The count: of twenty-six emperors from Caesar to Maximinus, sixteen killed, ten dead ordinarily. The exceptions are explained inside the same period: the good who were killed (Galba, Pertinax) were killed by the corruption their predecessors left in the soldiery; the villainous one who died ordinarily (Severus) was carried by a fortune and *virtù* few men join.
 
-**History.** Machiavelli's sources for the emperors include the Latin lives of the Caesars and Herodian, whose history runs from the death of Marcus to 238, through the reign of Maximinus Thrax (235–238); the count is his own. Galba was killed in 69, Pertinax in 193 by the praetorians; Septimius Severus died at York in 211. The later part of this set, from Marcus to Maximinus, and the same judgement of Severus' *virtù*, is the matter of *The Prince*, chapter 19.
+**History.** Machiavelli's sources for the emperors include the Latin lives of the Caesars and Herodian, whose history runs from the death of Marcus to 238, through the reign of Maximinus Thrax (235–238; *Dizionario di Storia* 2010z); the count is his own. Galba was killed in 69 (*Dizionario di Storia* 2010v), Pertinax in 193 by the praetorians (*Dizionario di Storia* 2011h); Septimius Severus died at York in 211 (*Dizionario di Storia* 2011n). The later part of this set, from Marcus to Maximinus, and the same judgement of Severus' *virtù*, is the matter of *The Prince*, chapter 19.
 
 ## NM-DISC.1.10.06
 

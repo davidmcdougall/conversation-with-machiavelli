@@ -5,7 +5,7 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-10-18, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D316, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
-secondary_sources: "claude-opus-5-5, 2026-12-04: Dizionario Biografico and Enciclopedia machiavelliana citations in History notes; 2026-12-05: fifth pass (claude-opus-5-5), Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); see apparatus/bibliography.md"
+secondary_sources: "claude-opus-5-5, 2026-12-04: Dizionario Biografico and Enciclopedia machiavelliana citations in History notes; 2026-12-05: fifth pass (claude-opus-5-5), Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); 2026-12-05: sixth pass (claude-opus-5-5), 'conventionally dated' wording under the DEC-013 ruling of 2026-12-05 and Treccani citations (Enciclopedia Italiana); see apparatus/bibliography.md"
 ---
 
 ## NM-DISC.1.29.01
@@ -26,7 +26,7 @@ secondary_sources: "claude-opus-5-5, 2026-12-04: Dizionario Biografico and Encic
 
 **Argument.** The first proof, from antiquity. Antonius Primus took Vespasian's part, broke two Vitellian armies and occupied Rome, so that Mucianus, sent by Vespasian, found the work done. His reward: Mucianus took the army from him and left him in Rome without authority, and Vespasian received him so that he died, in Machiavelli's account, almost in despair.
 
-**History.** Tacitus, *Histories* 3-4. Antonius led the Danube legions into Italy in the autumn of 69, won the second battle of Bedriacum near Cremona, and took Rome in December. Mucianus, governor of Syria, arrived after and took control; Antonius went to Vespasian at Alexandria and was received less warmly than he had hoped, though not with hostility (*Histories* 4.80). Tacitus does not record his death; he is known to have lived on into old age. Vespasian was in Egypt, not Asia.
+**History.** Tacitus, *Histories* 3-4. Antonius led the Danube legions into Italy in the autumn of 69, won the second battle of Bedriacum near Cremona, and took Rome in December. Mucianus, governor of Syria, arrived after and took control; Antonius went to Vespasian at Alexandria and was received less warmly than he had hoped, though not with hostility (*Histories* 4.80). Tacitus does not record his death; he is known to have lived on into old age (Columba 1929, which has him live past sixty, a friend of Martial). Vespasian was in Egypt, not Asia.
 
 **Cross-reference.** Guicciardini does not deny the story; he denies that it shows a prince's ingratitude. Mucianus is a fellow servant, not the prince, and what Vespasian failed to do arose not from suspicion but from his dislike of Antonius' insolent nature and, much more, his respect for Mucianus [[FG-CONS.1.29.04]].
 
@@ -50,7 +50,7 @@ secondary_sources: "claude-opus-5-5, 2026-12-04: Dizionario Biografico and Encic
 
 **Argument.** Rome is the least ungrateful of all peoples that held empire, "for the causes discoursed above", I.28's less cause to suspect. Of its ingratitude, it can be said, there is no example but Scipio's. Coriolanus and Camillus are set aside: each was exiled for an injury he had done to the plebs, and Camillus was recalled and adored as a prince for the rest of his life.
 
-**History.** Coriolanus went into exile in 491 BC and led the Volsci against Rome (Livy 2.35-40). Camillus was exiled in 391 over the spoils of Veii and recalled to save Rome from the Gauls (Livy 5.32, 5.46-55).
+**History.** Coriolanus went into exile in the year conventionally dated 491 BC and led the Volsci against Rome (Livy 2.35-40). Camillus was exiled in the year conventionally dated 391 over the spoils of Veii and recalled to save Rome from the Gauls (Livy 5.32, 5.46-55).
 
 **Cross-reference.** Guicciardini puts Camillus back among Rome's examples, with Fabius Maximus, Cicero, Metellus and Rutilius [[FG-CONS.1.29.05]].
 
@@ -58,7 +58,7 @@ secondary_sources: "claude-opus-5-5, 2026-12-04: Dizionario Biografico and Encic
 
 **Argument.** Scipio's case told as suspicion, with its causes listed: the greatness of the enemy he had vanquished, the reputation of the victory in so long and dangerous a war, its speed, and the favour his youth, prudence and *virtù* won him. The magistrates feared his authority, which displeased wise men as a thing unaccustomed in Rome, and Cato, deemed holy, was the first to act against him, saying that a city could not be called free where a citizen was feared by the magistrates. The excuse is conditional: if the people followed Cato, it merits the excuse of .02.
 
-**History.** The attacks on the Scipios came in 187-184 BC, after the war with Antiochus; Africanus withdrew to Liternum and died there, and his brother Lucius Scipio Asiaticus was condemned and fined (Livy 38.50-60). Livy names Cato among those who pressed them.
+**History.** The attacks on the Scipios came in the years conventionally dated 187-184 BC, after the war with Antiochus; Africanus withdrew to Liternum and died there, and his brother Lucius Scipio Asiaticus was condemned and fined (Livy 38.50-60). Livy names Cato among those who pressed them.
 
 **Cross-reference.** Guicciardini marvels that the case is excused: in his account Scipio's greatness was not fearsome, wise men were never displeased by it, and Cato acted from enmity or his hostility to the nobility, as he showed by pursuing Asiaticus after Scipio's death [[FG-CONS.1.29.05]].
 

@@ -5,6 +5,7 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-10-17, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D286, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+secondary_sources: "2026-12-05: sixth pass (claude-opus-5-5), Treccani citations (Dizionario di Storia); see apparatus/bibliography.md"
 ---
 
 ## NM-DISC.1.26.01
@@ -17,7 +18,7 @@ model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026
 
 **Argument.** The list goes on from offices to the land and the people: build new cities, unmake some of the old, move the inhabitants, leave nothing intact, and, coordinated with these, that there be no degree, order, standing or wealth which its holder does not acknowledge as from the prince. Here the sentence turns to "you", as if the precept were spoken to the prince, and back to the third person for the model, Philip of Macedon, who with these ways rose from a small king to prince of Greece; of whom, Machiavelli reports, one who writes of him says that he used to move men from province to province as herdsmen move their herds. `questi modi`, "these ways", enters here, and the verdict will be pronounced on it.
 
-**History.** Philip II (r. 359-336 BC) won the hegemony of Greece at Chaeronea in 338 BC. Machiavelli does not name the writer; Justin's epitome of Pompeius Trogus (8.5-6) is the likeliest source, where Philip transfers peoples and cities as shepherds drive their flocks now to winter, now to summer pastures. The 1554 edition has the perfect, "transferred", where the 1824 has the imperfect of habit.
+**History.** Philip II (r. 359-336 BC) won the hegemony of Greece at Chaeronea in 338 BC (*Dizionario di Storia* 2010f for Chaeronea, the league of Corinth under his hegemony and his death in 336; the accession year is the editor's). Machiavelli does not name the writer; Justin's epitome of Pompeius Trogus (8.5-6) is the likeliest source, where Philip transfers peoples and cities as shepherds drive their flocks now to winter, now to summer pastures. The 1554 edition has the perfect, "transferred", where the 1824 has the imperfect of habit.
 
 ## NM-DISC.1.26.03
 

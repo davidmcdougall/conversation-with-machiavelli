@@ -5,7 +5,7 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "date not recorded, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
-secondary_sources: "claude-opus-5-5, 2026-12-04 (third pass): Dizionario Biografico, Enciclopedia machiavelliana and other Treccani citations in History notes; see apparatus/bibliography.md"
+secondary_sources: "claude-opus-5-5, 2026-12-04 (third pass): Dizionario Biografico, Enciclopedia machiavelliana and other Treccani citations in History notes; 2026-12-05: sixth pass (claude-opus-5-5), 'conventionally dated' wording under the DEC-013 ruling of 2026-12-05 and Treccani citations (Dizionario di Storia); see apparatus/bibliography.md"
 ---
 
 ## NM-DISC.1.5.01
@@ -22,7 +22,7 @@ secondary_sources: "claude-opus-5-5, 2026-12-04 (third pass): Dizionario Biograf
 
 **Argument.** The other side, in its defenders' voice: giving the guard to the powerful does two good works. It satisfies the ambition of the great, and it takes from the restless plebs an authority that breeds dissension and is apt to drive the nobility to a desperation that in time does harm. Their example is Rome itself: armed with the tribunes, the plebs wanted one consulship, then both, then every degree of command, and in time began to adore whoever could beat the nobility — whence the power of Marius and the ruin of Rome.
 
-**History.** The Licinian-Sextian laws of 367 BC required, as Livy reports, that one consul be plebeian; the first, Lucius Sextius, held office in 366. Plebeians reached the censorship in 351 and the praetorship in 337. Both consulships were open by law from 342, but two plebeians first held them together in 172 BC. The defenders' order — one consul, both, then the censorship and praetorship — is rhetorical, not chronological. Marius, consul seven times between 107 and 86 BC, was the popular leader whose rivalry with Sulla ended in civil war.
+**History.** The Licinian-Sextian laws, conventionally dated 367 BC, required, as Livy reports, that one consul be plebeian; the first, Lucius Sextius, held office in 366 (the editor's). Plebeians reached the censorship in 351 and the praetorship in 337 (*Dizionario di Storia* 2011e). Both consulships were open by law from 342 (the editor's), but two plebeians first held them together in 172 BC (*Dizionario di Storia* 2011e). The defenders' order — one consul, both, then the censorship and praetorship — is rhetorical, not chronological. Marius, consul seven times between 107 and 86 BC, was the popular leader whose rivalry with Sulla ended in civil war (*Dizionario di Storia* 2010j for the seven consulships; the rest is the editor's).
 
 ## NM-DISC.1.5.04
 
@@ -32,6 +32,6 @@ secondary_sources: "claude-opus-5-5, 2026-12-04 (third pass): Dizionario Biograf
 
 **Argument.** The second question, through a Roman case. A plebeian dictator, given power to investigate those who sought office by ambition and extraordinary ways, was charged by the nobles with being such a man himself; he resigned, submitted to the people's judgment, and was acquitted. The dispute it raised was who is more ambitious, the man who would keep or the man who would acquire. Machiavelli grants that either appetite readily causes very great tumults, and then holds that most often they are caused by those who possess: the fear of losing breeds the same longings as wanting; possessing much, they can make alteration with greater power; and their unruly, ambitious conduct kindles in those who do not possess a longing to possess, either to avenge themselves by despoiling them or to enter into the wealth and honours they see ill used. In the Roman case, those who possess are the nobles.
 
-**History.** Livy 9.26: in 314 BC the dictator Gaius Maenius and his master of the horse Marcus Folius, both plebeians, were appointed to investigate conspiracies at Capua, and the inquiry turned on the Roman nobility, who charged the dictator himself. Maenius resigned and was acquitted. Machiavelli's names are Marco Menennio and Marco Fulvio; the 1554 edition prints `Follio`.
+**History.** Livy 9.26: in the year conventionally dated 314 BC the dictator Gaius Maenius and his master of the horse Marcus Folius, both plebeians, were appointed to investigate conspiracies at Capua, and the inquiry turned on the Roman nobility, who charged the dictator himself. Maenius resigned and was acquitted. Machiavelli's names are Marco Menennio and Marco Fulvio; the 1554 edition prints `Follio`.
 
 **Cross-reference.** Guicciardini does not take up this second question; his reply ends with the first [[FG-CONS.1.5.02]].
