@@ -13,7 +13,7 @@ rubric_en: "Whether, to govern a multitude, compliance is more necessary than pe
 rubric_source: Canestrini 1857, printed p. 75 — his setting of the chapter title over the reply
 translated: 2026-11-24
 open_for_david: O49
-standfirst: "Machiavelli holds that whoever commands subjects must turn rather to penalty than to compliance, moderating it to avoid hatred. Guicciardini holds that severity alone, or humanity alone, is useless in a governor, and the two equally mixed most precious but seldom if ever found. He distinguishes by the governed and the governor: a prince, an army's captain and a city's minister need different measures."  # D264 as amended by D516
+standfirst: "Machiavelli holds that companions are better ruled by humanity, but subjects by penalty rather than compliance, lest they grow insolent, moderated to avoid hatred. Guicciardini holds severity alone, or humanity alone, useless in a governor, and the two equally mixed would be most precious but are seldom if ever found. He distinguishes governed and governor: he believes a prince must seek goodwill, and a minister ruling a city does better with somewhat more terror."  # D264 as amended by D516
 gist: "Should a ruler govern by severity or by humanity?"
 move: "distinguishes"
 themes: "statecraft"

@@ -13,7 +13,7 @@ rubric_en: "Of how many species republics are, and of which was the Roman republ
 rubric_source: Canestrini 1857, printed p. 6 — his setting of the chapter title over the reply, without a terminal stop
 translated: 2026-09-28
 open_for_david: none
-standfirst: "Machiavelli holds that every simple form of government slides into its corrupt twin, so prudent lawgivers mix all three, as Rome did by chance. Guicciardini has no doubt the mixture is better and more stable, if each form's good is taken and its ill left. He distinguishes form by form: a limited head for life, as at Venice, a large senate, and a people that elects and confirms."  # D264 as amended by D516
+standfirst: "Machiavelli holds that every simple form of government slides into its corrupt twin, so prudent lawgivers mix all three, as Rome did by chance. Guicciardini has no doubt the mixture is better and more stable, above all when each form's good is taken and its ill left. He distinguishes form by form: a limited head for life, as at Venice, a large senate, and a people that elects and confirms."  # D264 as amended by D516
 gist: "Which mixed government is best, and how much of it to give the people"
 move: "distinguishes"
 themes: "people, rome"

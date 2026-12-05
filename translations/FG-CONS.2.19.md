@@ -13,7 +13,7 @@ rubric_en: "That acquisitions in republics not well ordered, and that do not pro
 rubric_source: Canestrini 1857, printed p. 69 — his setting of the chapter title over the reply
 translated: 2026-11-22
 open_for_david: none
-standfirst: "Machiavelli holds that acquisitions ruin republics not well ordered, so that Venice and Florence grew weaker as they acquired. Guicciardini asks who doubts the two would be weaker within small borders, and grants only that a republic with its own arms gains more by acquiring. He corrects the evidence: dominion makes them richer and harder to assail, for princes as for republics."  # D264 as amended by D516
+standfirst: "Machiavelli holds that acquisitions ruin republics not well ordered, so that Venice and Florence grew weaker as they acquired. Guicciardini asks who doubts the two would be weaker within small borders, and grants only that a republic with its own arms gains more by acquiring. He corrects the evidence: dominion makes them richer, harder to assail and able to hire defenders, and he does not know why the Discourse limits its rule to republics."  # D264 as amended by D516
 gist: "Do conquests weaken a republic that has no arms of its own?"
 move: "corrects the evidence"
 themes: "war, florence"

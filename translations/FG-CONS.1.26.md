@@ -13,7 +13,7 @@ rubric_en: "A new prince, in a city or province taken by him, must make every th
 rubric_source: Canestrini 1857, printed p. 40 — his setting of the chapter title over the reply; its stop faint
 translated: 2026-10-17
 open_for_david: none — O29 ruled 2026-10-17 as D287
-standfirst: "Machiavelli holds that a new prince who will not turn to civil life does best to make everything new, by methods most cruel. Guicciardini sorts the cases by the people's inclination: a people used to liberty requires strong remedies, but even then what benefits can win should be won. He distinguishes, and will not take as an absolute rule what the writer always liked beyond measure."  # D264 as amended by D516
+standfirst: "Machiavelli holds that a new prince who will not turn to civil life must make everything new, by methods he himself calls most cruel. Guicciardini sorts cases by the people's inclination: one used to liberty requires strong remedies, but even then what benefits can win should be won. He distinguishes, and would not have the prince take as an absolute rule the counsel of a writer who always liked violent remedies beyond measure."  # D264 as amended by D516
 gist: "Must a new prince make everything new, by the cruellest means?"
 move: "distinguishes"
 themes: "tyranny, statecraft"

@@ -13,9 +13,9 @@ rubric_en: "Men, even though they deceive themselves in generals, in particulars
 rubric_source: Canestrini 1857, printed p. 52 — his setting of the chapter title over the reply
 translated: 2026-10-22
 open_for_david: none  # O35 ruled 2026-10-22 as D373
-standfirst: "Machiavelli believes men deceive themselves in general things but not so much in particulars, and that the people errs less than the few in giving offices. Guicciardini says experience often corrects what men had imagined, and believes the people is deceived less in this than elsewhere. He concedes that much, but does not accept that it errs more rarely than the few: opinion, not knowledge, governs it."  # D264 as amended by D516
+standfirst: "Machiavelli believes men deceive themselves in general things but not so much in particulars, and that the people errs less than the few in giving offices. Guicciardini says it can be put otherwise, that experience often undeceives men, and believes the people is deceived less in this than elsewhere. He distinguishes: he grants that much, but does not accept that the people errs more rarely than the few, since opinion, not knowledge, governs it."  # D264 as amended by D516
 gist: "Does the people judge well when it chooses its magistrates?"
-move: "concedes"
+move: "distinguishes"
 themes: "people, rome, florence"
 model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes; claude-opus-5-5, 2026-12-05, review pass 5: editor's summary cut to three sentences ending with the move; gist, move, themes added"}  # DEC-011; backfilled 2026-11-24 from git history
 ---

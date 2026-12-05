@@ -13,7 +13,7 @@ rubric_en: "Which is more ungrateful, either a people or a prince."
 rubric_source: Canestrini 1857, printed p. 43 — his setting of the chapter title over the reply
 translated: 2026-10-18
 open_for_david: none
-standfirst: "Machiavelli argues that ingratitude springs from avarice or from suspicion, and that a people, having less cause to suspect, is less ungrateful than a prince. Guicciardini adds ignorance and envy, and does not believe a people the less ungrateful; through those two it is beyond comparison more so. He corrects the evidence: Rome erred much more than the Discourse allows, and Scipio fell to envy, not suspicion."  # D264 as amended by D516
+standfirst: "Machiavelli argues that ingratitude springs from avarice or from suspicion, and that a people, having less cause to suspect, is less ungrateful than a prince. Guicciardini adds ignorance and envy, does not believe a people less ungrateful, and believes that through those two it is beyond comparison more so. He corrects the evidence: Rome, if less ungrateful than other republics, erred much more than the Discourse says, and Scipio fell to envy and ignorance."  # D264 as amended by D516
 gist: "Is a people or a prince more ungrateful?"
 move: "corrects the evidence"
 themes: "justice, people, rome"

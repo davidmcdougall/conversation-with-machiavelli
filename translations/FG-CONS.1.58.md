@@ -13,9 +13,9 @@ rubric_en: "The multitude is wiser and more constant than a prince"
 rubric_source: Canestrini 1857, printed p. 54 — his setting of the chapter title over the reply
 translated: 2026-11-12
 open_for_david: none  # O39 ruled 2026-11-13 as D401
-standfirst: "Machiavelli argues that a people regulated by laws is more prudent and constant than a prince, and errs less when both are unbound. Guicciardini answers that Rome's important deliberations were made by the senate and magistrates, and believes without doubt that a prince of equal *virtù* would be more prudent and constant. He rejects as impertinent the arguments from other vices and from growth."  # D264 as amended by D516
+standfirst: "Machiavelli argues that a people bound by laws is more prudent and constant than a prince so bound, and errs less when both are unbound. Guicciardini says neither reason nor example is to the point, since Rome's senate, consuls and magistrates made its weighty deliberations, and believes without doubt that a prince of equal *virtù* would be more prudent and constant. He distinguishes a multitude that deliberates from a popular government where the prudent decide."  # D264 as amended by D516
 gist: "Is the multitude wiser and more constant than a prince?"
-move: "rejects as impertinent"
+move: "distinguishes"
 themes: "people, rome"
 start_here: 4
 model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes; claude-opus-5-5, 2026-12-05, review pass 5: editor's summary cut to three sentences ending with the move; gist, move, themes added"}  # DEC-011; backfilled 2026-11-24 from git history

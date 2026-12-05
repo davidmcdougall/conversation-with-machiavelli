@@ -13,7 +13,7 @@ rubric_en: "Where the guard of liberty is more securely set, whether in the peop
 rubric_source: Canestrini 1857, printed p. 14 — his setting of the chapter title over the reply, without a terminal stop
 translated: 2026-10-01
 open_for_david: none
-standfirst: "Machiavelli asks whether liberty is better guarded by the nobles, as at Sparta and Venice, or by the people, as at Rome, and answers that it depends on whether a republic means to expand. Guicciardini does not understand the question, and, forced to choose, believes government by nobles the lesser error. He distinguishes who governs from who guards: in a mixed government the guard belongs to all."  # D264 as amended by D516
+standfirst: "Machiavelli asks whether liberty is better guarded by the nobles, as at Sparta and Venice, or by the people, as at Rome, and answers that it depends on whether a republic means to expand. Guicciardini does not understand the question, and, forced to choose, believes government by nobles the lesser error. He distinguishes who governs from who guards: in a mixed government he would have the guard belong to all."  # D264 as amended by D516
 gist: "Is liberty safer in the keeping of the nobles or of the people?"
 move: "distinguishes"
 themes: "people, tyranny, rome"

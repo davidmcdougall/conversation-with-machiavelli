@@ -13,7 +13,7 @@ rubric_en: "That one comes from low to great fortune more with fraud than with f
 rubric_source: Canestrini 1857, printed p. 66 — his setting of the chapter title over the reply
 translated: 2026-11-21
 open_for_david: none
-standfirst: "Machiavelli holds that men rise from small to great fortune seldom or never without force and fraud, and that fraud alone will be enough. Guicciardini grants that, if fraud means any craft or dissimulation, force alone most rarely raises men. He distinguishes: if fraud is properly breaking faith, he believes many have won kingdoms and empires without it, Alexander and Caesar among them."  # D264 as amended by D516
+standfirst: "Machiavelli holds that, unless rank is given or inherited, men rise from low to great fortune seldom or never without force and fraud, and that fraud alone, never force alone, suffices. Guicciardini allows that, if fraud means any craft or dissimulation, the conclusion may be true, though most rarely rather than never. He distinguishes: if fraud is properly breaking faith, he believes many have won kingdoms and empires without it, Alexander and Caesar among them."  # D264 as amended by D516
 gist: "Does anyone rise from low to great fortune without fraud?"
 move: "distinguishes"
 themes: "statecraft, rome"

@@ -13,7 +13,7 @@ rubric_en: "A republic or a prince must not defer benefiting men until their nec
 rubric_source: Canestrini 1857, printed p. 48 — his setting of the chapter title over the reply
 translated: 2026-10-20
 open_for_david: none
-standfirst: "Machiavelli holds that a republic or a prince must not wait for danger to win the people, since late benefits are credited to the enemy and create no debt. Guicciardini finds it much easier to bind a friend closer than to gain an enemy, though in both it is incomparably more useful done before the need. He distinguishes, and does not blame the late remedy: it has little hope of helping, but no danger of harm."  # D264 as amended by D516
+standfirst: "Machiavelli holds that neither republic nor prince should wait for danger to win the people, since late benefits are credited to the enemy and create no debt. Guicciardini finds binding a friend closer much easier than gaining an enemy, though even then it is incomparably more useful done beforehand. He distinguishes, and does not blame the imprudent man who tries the late remedy: it has little hope of helping, but no danger of harming."  # D264 as amended by D516
 gist: "Is it too late to win friends once danger has come?"
 move: "distinguishes"
 themes: "statecraft"

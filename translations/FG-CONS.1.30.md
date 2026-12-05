@@ -13,7 +13,7 @@ rubric_en: "Which ways a prince or a republic must use to flee this vice of ingr
 rubric_source: Canestrini 1857, printed p. 48 — his setting of the chapter title over the reply
 translated: 2026-10-20
 open_for_david: none
-standfirst: "Machiavelli holds that a prince who would escape living in suspicion or being ungrateful must go on his expeditions in person, so that victory leaves the glory his alone. Guicciardini praises a prince's going in person, but believes the counsel perhaps necessary only to a tyrant or to a prince not firm in his state. He distinguishes: to a great and natural king it is of little use."  # D264 as amended by D516
+standfirst: "Machiavelli holds that a prince who would escape living in suspicion or being ungrateful must go on his expeditions in person, so that victory leaves the glory his alone. Guicciardini praises a prince's going in person, but believes the counsel perhaps necessary to a tyrant or to a prince not firm in his state. He distinguishes: to a great and natural king it is of little use."  # D264 as amended by D516
 gist: "Should a prince lead his wars in person?"
 move: "distinguishes"
 themes: "war, statecraft"

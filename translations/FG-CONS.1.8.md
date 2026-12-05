@@ -13,7 +13,7 @@ rubric_en: "As much as accusations are useful to republics, so much are calumnie
 rubric_source: Canestrini 1857, printed p. 20 — his setting of the chapter title over the reply, without a terminal stop
 translated: 2026-10-02
 open_for_david: none
-standfirst: "Machiavelli holds that calumnies must be checked by easy accusation, and blames them for a certain citizen's rise and for the ruin of Florence's republic. Guicciardini grants they are detestable, but so natural in a free city that removing them is perhaps impossible, and in a well-regulated city they do no grave harm. He corrects the evidence: Cosimo rose by wealth, not calumny, and Florence's discords magnified Giovanni Guicciardini's case."  # D264 as amended by D516
+standfirst: "Machiavelli holds that calumnies must be checked by easy accusation, and blames them for a certain citizen's rise and for the ruin of Florence's republic. Guicciardini grants they are detestable, but so natural in a free city that removing them is difficult and perhaps impossible, and in a well-regulated city they do no grave harm. He corrects the evidence: Cosimo rose by prudence and above all wealth, not calumny."  # D264 as amended by D516
 gist: "Do calumnies ruin a free city, as Machiavelli says they ruined Florence?"
 move: "corrects the evidence"
 themes: "justice, florence"

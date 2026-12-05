@@ -13,7 +13,7 @@ rubric_en: "Men deceive themselves many times, believing with humility to vanqui
 rubric_source: Canestrini 1857, printed p. 67 — his setting of the chapter title over the reply
 translated: 2026-11-21
 open_for_david: none
-standfirst: "Machiavelli holds that humility often harms, so a prince should never yield a thing by agreement unless he can hold it, and should arm at once even when weaker. Guicciardini finds this in part contrary to Machiavelli's own counsel to temporize in danger. He distinguishes: when weaker, come to terms and gain time; when equal or almost equal, be loath to yield, as Pericles argued."  # D264 as amended by D516
+standfirst: "Machiavelli holds that humility often harms, so a prince facing one enemy should never yield a thing by agreement unless he can, or believes he can, hold it, and should arm at once even when weaker. Guicciardini finds this in part contrary to Machiavelli's own counsel to temporize in danger. He distinguishes: when weaker, come to terms and gain time; when equal or almost equal, be loath to yield, as Pericles argued."  # D264 as amended by D516
 gist: "Should a weaker state yield, or fight to keep its reputation?"
 move: "distinguishes"
 themes: "war, statecraft"

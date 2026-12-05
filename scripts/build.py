@@ -332,8 +332,10 @@ def rubric_lines(it_m, en_m, note_html=""):
     it, en = it_m.get("rubric", ""), en_m.get("rubric_en", "")
     if not it and not en:
         return ""
-    return (f'    <p class="rubric">{html.escape(it)}</p>\n'
-            f'    <p class="rubric">{html.escape(en)}\n      {note_html}</p>')
+    em = lambda t: re.sub(r'\*([^*]+)\*', lambda m: f'<i lang="{term_lang(m.group(1))}">{m.group(1)}</i>',
+                          html.escape(t))
+    return (f'    <p class="rubric">{em(it)}</p>\n'
+            f'    <p class="rubric">{em(en)}\n      {note_html}</p>')
 
 
 def page_title(nm_en_m, fg_en_m):
@@ -526,7 +528,7 @@ def rows_html(it_paras, en_paras, notes_raw, annots=None, marks=None):
         ms = marks.get(i) or []
         en_mk = ""
         if ms:
-            en_mk = ('<span class="mk-en">' + "".join(
+            en_mk = ('<span class="mk-en">' + "\u200b".join(
                 re.sub(r' id="[^"]*"', "", h) for _, h in ms) + "</span>")
         out.append(
             f'''      <div class="pair" id="{i}">
@@ -711,6 +713,9 @@ def link_refs(s, dlog=DLOG, term=None):
         f'<a class="dref" href="{dlog}#{m.group(1)}{int(m.group(2)):02d}">{m.group(0)}</a>'
         if f"{m.group(1)}{int(m.group(2)):02d}" in ids else m.group(0)), s)
     root = dlog[:-len("decisions.html")] if dlog.endswith("decisions.html") else ""
+    # Review pass 5: who ruled is process; the reader needs only that it was ruled.
+    s = re.sub(r'\b([Pp]ut to|[Rr]uled by) David\b', r'\1 the editor', s)
+    s = re.sub(r'\bSCOPE §3\b', f'<a class="aref" href="{REPO_URL}/blob/HEAD/SCOPE.md">the terminology policy</a>', s)
     return link_apparatus(s, root, term)
 
 
@@ -766,8 +771,10 @@ def link_apparatus(s, root="", term=None):
             if kind == "n" and not anchor:
                 pat, forms = names_english()
                 before = html.unescape("".join(seen) + part[:m.start()])
-                hits = pat.findall(before) if pat else []
-                anchor = forms[hits[-1]] if hits else None
+                hit = pat.search(before[-60:]) if pat else None
+                hits = [h for h in (pat.finditer(before[-60:]) if pat else [])
+                        if len(before[-60:]) - h.end() <= 3]   # "Livy (names)": the form ends at the mention
+                anchor = forms[hits[-1].group(1)] if hits else None
             frag = f"#{anchor}" if anchor else ""
             text = {"g": word, "n": "names", "l": "Latin words"}[kind]
             return f'<a class="aref" href="{root}{page}.html{frag}">{text}</a>'
@@ -1220,6 +1227,7 @@ h2 { font-family: var(--serif); font-weight: 500; font-size: 25px; margin: 0; le
   font-style: italic; color: var(--ink-muted); max-width: 70ch;
   margin: 10px 0 0; font-size: 16.5px; line-height: 1.5;
 }
+.rubric i { font-style: normal; }
 .rubric-note {
   font-family: var(--sans); font-style: normal; font-size: 12px;
   color: var(--ink-faint); margin-top: 7px;
@@ -1255,6 +1263,7 @@ sup.mk a { color: var(--nm); text-decoration: none; padding: 0 1px; }
 sup.mk-v a { font-style: italic; }
 sup.mk a:hover, sup.mk a:focus { text-decoration: underline; }
 .mk-en { display: none; }
+.col { overflow-wrap: break-word; }
 .apparatus .mk { font-family: var(--sans); font-size: 11.5px; font-weight: 600; color: var(--ink);
   text-decoration: none; margin-right: .3em; }
 .app-variants .mk { font-style: italic; }
@@ -1269,7 +1278,9 @@ a.dref { color: inherit; text-decoration: underline; text-decoration-color: var(
 .dlog td:first-child { font-family: var(--mono); font-size: 12px; white-space: nowrap; }
 .refpage td:first-child { font-family: var(--serif); font-size: 15.5px; }
 .refpage td:nth-child(2) { font-family: var(--serif); font-size: 15.5px; }
-.refpage tr:target { background: var(--paper-sunk); }
+.tscroll { overflow-x: auto; }
+.refpage tr, .dlog tr { scroll-margin-top: 80px; }
+.refpage tr:target, .dlog tr:target { background: var(--paper-sunk); box-shadow: inset 3px 0 0 var(--nm); }
 .refpage h2 { margin: 36px 0 12px; }
 .refpage > p { max-width: 72ch; }
 .ref-filter { font-family: var(--sans); font-size: 13px; color: var(--ink-muted); }
@@ -1283,7 +1294,6 @@ a.aref { color: inherit; text-decoration: underline; text-decoration-color: var(
 .intro .fnotes { font-family: var(--sans); font-size: 13.5px; line-height: 1.55; color: var(--ink-muted); padding-left: 20px; }
 .intro .fnotes li { margin-bottom: 8px; }
 .intro sup.mk a { color: var(--nm); }
-.dlog tr:target { background: var(--paper-sunk); }
 .dlog code { font-family: var(--serif); font-size: 14.5px; font-style: italic; }
 .dlog h2 { margin: 36px 0 12px; }
 .dlog p { max-width: 72ch; }
@@ -1402,6 +1412,7 @@ a.tag-theme:hover, a.tag-theme:focus { color: var(--ink); border-color: var(--in
   --pagefind-ui-scale: .85; --pagefind-ui-primary: var(--nm); --pagefind-ui-text: var(--ink);
   --pagefind-ui-background: var(--paper); --pagefind-ui-border: var(--ink-faint);
   --pagefind-ui-tag: var(--paper-sunk); --pagefind-ui-font: var(--sans); }
+.search .pagefind-ui__search-input::placeholder { color: var(--ink-faint); opacity: 1; }
 .start { padding-top: 40px; }
 .start h2, .themes h2 { margin-bottom: 8px; }
 .start > p, .themes > p { font-family: var(--sans); font-size: 14px; color: var(--ink-muted); max-width: 70ch; margin: 0 0 14px; }
@@ -1803,14 +1814,14 @@ def build_pair(pair, published):
         f'<span class="rubric-note">{fg_rubric_note}</span>' if fg_rubric_note else ""
     )
 
-    CONTENT = f'''<title>A Conversation with Machiavelli — {html.escape(title)}</title>
+    CONTENT = f'''<title>A Conversation with Machiavelli — {html.escape(summary_plain(title))}</title>
 {style("../")}
 
 <div class="wrap">
 
   <header class="masthead">
     <p class="eyebrow"><a href="../index.html">A Conversation with Machiavelli</a> · {eyebrow}</p>
-    <h1>{html.escape(title)}
+    <h1>{summary_html(title)}
       <span class="sub">{html.escape(sub_label(pair))}</span></h1>
     <p class="standfirst"><span class="sf-label">Editor's summary</span> {summary_html(standfirst)}</p>
 
@@ -1913,8 +1924,8 @@ def build_pair(pair, published):
     pairs_dir.mkdir(parents=True, exist_ok=True)
     artifact_input(f"pairs/{pair}-content.html", CONTENT)
     (pairs_dir / f"{pair}.html").write_text(
-        wrap(CONTENT, summary_plain(standfirst) or title, f"pairs/{pair}.html", title,
-             jsonld=pair_jsonld(SITE_URL + f"pairs/{pair}.html", title, nm_id, fg_id)), encoding="utf-8")
+        wrap(CONTENT, summary_plain(standfirst) or summary_plain(title), f"pairs/{pair}.html", summary_plain(title),
+             jsonld=pair_jsonld(SITE_URL + f"pairs/{pair}.html", summary_plain(title), nm_id, fg_id)), encoding="utf-8")
     print(f"site/pairs/{pair}.html", (pairs_dir / f"{pair}.html").stat().st_size, "bytes")
     print("paragraphs:", len(nm_it), "NM /", len(fg_it), "FG — alignment check passed")
 
@@ -1963,7 +1974,8 @@ SEARCH_SCRIPT = """<script>
     document.head.appendChild(css);
     box.hidden = false;
     new PagefindUI({ element: "#search-ui", showSubResults: true, showImages: false,
-                     translations: { placeholder: "Search the Italian, the English and the notes" } });
+                     baseUrl: new URL(root || "./", location.href).pathname,
+                     translations: { placeholder: "Search the edition" } });
   };
   document.head.appendChild(js);
 })();
@@ -1998,7 +2010,7 @@ def build_index(published):
             toc.append(
                 f'''      <div class="toc-row" id="pair-{pub['pair']}">
         <div class="n">{r['n']:02d}</div>
-        <div><a href="pairs/{pub['pair']}.html">{html.escape(m["title"])}</a>
+        <div><a href="pairs/{pub['pair']}.html">{summary_html(m["title"])}</a>
           {gist}
           <div class="ids">{reader_ref(r['nm'])} · {reader_ref(r['fg'])}{" · " + move if move else ""}</div>
           <div class="tags">{tags}</div></div>
@@ -2046,8 +2058,10 @@ def build_index(published):
 
   <section class="start" aria-labelledby="start-here">
     <h2 id="start-here">Start here</h2>
-    <p>Five disputes that need no background: each is complete on its page, and together they show
-      the four ways Guicciardini answers.</p>
+    <p>Five disputes that need no background; each is complete on its page. Under each pair is
+      Guicciardini's main move: he <b>concedes</b> Machiavelli's point with limits, <b>distinguishes</b> cases
+      Machiavelli ran together, <b>corrects the evidence</b> he cites, or <b>rejects</b> an argument
+      <b>as impertinent</b> to the question.</p>
     <ol>
 {start_html}
     </ol>
@@ -2216,8 +2230,8 @@ def build_decisions(published):
         nonlocal table
         if table:
             th = "".join(f"<th>{_dlog_inline(c)}</th>" for c in header) if header else ""
-            out.append("<table>" + (f"<thead><tr>{th}</tr></thead>" if th else "") +
-                       "<tbody>" + "".join(table) + "</tbody></table>")
+            out.append('<div class="tscroll"><table>' + (f"<thead><tr>{th}</tr></thead>" if th else "") +
+                       "<tbody>" + "".join(table) + "</tbody></table></div>")
             table = []
 
     for line in src.splitlines():
@@ -2401,7 +2415,7 @@ def ref_anchor(kind, term):
     t = fold(html.unescape(re.sub(r'<[^>]+>', '', term))).lower().strip(" .,;:\"“”'")
     first = re.split(r'\s*(?:\.\.\.|…)\s*', t)[0].strip()
     bare = re.sub(r"^(?:il|la|lo|le|gli|i|l'|un|una|uno|questo|questa|quel|quella)\s+", '', first)
-    cands = [t, first, bare] + sorted(bare.split(), key=len, reverse=True)
+    cands = [t, first, bare] + sorted((w for w in bare.split() if len(w) >= 5), key=len, reverse=True)
     for c in cands:
         if c in terms:
             return terms[c]
@@ -2503,8 +2517,8 @@ FILTER_SCRIPT = """<script>
   input.addEventListener("input", function () {
     var q = fold(input.value.trim());
     rows.forEach(function (r) { r.hidden = q && fold(r.textContent).indexOf(q) < 0; });
-    document.querySelectorAll(".refpage h2, .refpage table, .refpage > p").forEach(function (el) {
-      if (el.tagName === "TABLE") { el.hidden = q && !el.querySelector("tbody tr:not([hidden])"); }
+    document.querySelectorAll(".refpage h2, .refpage table, .refpage > p:not(.ref-filter)").forEach(function (el) {
+      if (el.tagName === "TABLE") { el.parentNode.hidden = q && !el.querySelector("tbody tr:not([hidden])"); }
       else { el.hidden = !!q; }
     });
   });
@@ -2528,14 +2542,14 @@ def build_reference(kind, published):
             trs = "".join(
                 f'<tr id="{a}">' + "".join(f"<td>{md_inline(c)}</td>" for c in cells) + "</tr>"
                 for a, cells in table)
-            out.append(f"<table><thead><tr>{th}</tr></thead><tbody>{trs}</tbody></table>")
+            out.append(f'<div class="tscroll"><table><thead><tr>{th}</tr></thead><tbody>{trs}</tbody></table></div>')
     n = sum(len(b[2]) for b in blocks if b[0] == "t")
     filt = (f'<p id="ref-filter" class="ref-filter" hidden><label>Find a word '
             f'<input type="search" autocomplete="off" spellcheck="false"></label></p>')
     body = filt + "\n" + "\n".join(out) + "\n" + FILTER_SCRIPT
     simple_page(f"{kind}.html", cfg["title"], cfg["title"], cfg["standfirst"], body,
                 cfg["description"], published,
-                extra=f"{n} entries, generated from <span class=\"sig\">{cfg['src']}</span> with the site. ")
+                extra=f"{n} entries. ")
 
 
 def build_introduction(published):

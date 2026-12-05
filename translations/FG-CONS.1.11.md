@@ -13,7 +13,7 @@ rubric_en: "Of the religion of the Romans"
 rubric_source: Canestrini 1857, printed p. 26 — his setting of the chapter title over the reply, without a terminal stop
 translated: 2026-10-11
 open_for_david: none
-standfirst: "Machiavelli holds that Rome owed more to Numa than to Romulus, since where there is religion arms are easily introduced. Guicciardini says it is certain that arms and religion are both principal foundations, but does not know whether Numa deserves the first praise, and inclines to the contrary. He corrects the evidence: without Romulus the city would have been crushed, and the people itself chose a religious king."  # D264 as amended by D516
+standfirst: "Machiavelli believes Rome owed more to Numa than to Romulus, since where there is religion arms are easily introduced. Guicciardini says it is certain that arms and religion are both principal foundations, but does not know whether Numa deserves the first praise, and inclines to the contrary. He corrects the evidence: without Romulus the city would have been crushed, and the people itself chose a religious king."  # D264 as amended by D516
 gist: "Did Rome owe more to Romulus's arms or to Numa's religion?"
 move: "corrects the evidence"
 themes: "religion, founding, rome"

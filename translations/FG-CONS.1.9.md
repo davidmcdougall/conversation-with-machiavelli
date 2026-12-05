@@ -13,7 +13,7 @@ rubric_en: "How it is necessary to be alone in wishing to order a republic anew,
 rubric_source: Canestrini 1857, printed p. 22 — his setting of the chapter title over the reply, without a terminal stop
 translated: 2026-10-04
 open_for_david: none
-standfirst: "Machiavelli holds that a state is seldom if ever well ordered except by one man alone, and that Romulus, acting for the common good, merits excuse for killing his brother. Guicciardini has no doubt that one man orders better than many, but one must pray republics never need it, since the sweetness of power can turn a good intention bad. He concedes it as a medicine for when there is no other hope."  # D264 as amended by D516
+standfirst: "Machiavelli holds that a state is seldom if ever well ordered except by one man, and that Romulus, acting for the common good, merits excuse for his brother's death. Guicciardini has no doubt one man can order better than many, but one must pray republics never need it, since power's sweetness can turn a good intention bad. He concedes it as a medicine when there is no other hope, but dangerous and of bad example."  # D264 as amended by D516
 gist: "Must a founder rule alone, and may he use violence?"
 move: "concedes"
 themes: "founding, tyranny"

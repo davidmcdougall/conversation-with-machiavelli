@@ -13,7 +13,7 @@ rubric_en: "The Romans interpreted the auspices according to necessity, and with
 rubric_source: Canestrini 1857, printed p. 30 — his setting of the chapter title over the reply, without a terminal stop
 translated: 2026-09-26
 open_for_david: none
-standfirst: "Machiavelli holds that the Romans used the auspices in every important action, yet acted against them artfully when reason required, as the consul Papirius did. Guicciardini does not hold it certain that the captains used them craftily, and believes their minds were taken up with religion, above all in the earliest times. He corrects the evidence: Papirius rightly trusted the report of the keepers of the chickens."  # D264 as amended by D516
+standfirst: "Machiavelli holds that the Romans used the auspices in every important action, yet acted against them artfully when reason required, as the consul Papirius did. Guicciardini does not hold it certain that the captains used them craftily, and believes their minds were taken up with religion, above all in the earliest times. He corrects the evidence: Papirius's example does not tell against him, since the consul had the official report."  # D264 as amended by D516
 gist: "Did Rome's generals use the auspices craftily?"
 move: "corrects the evidence"
 themes: "religion, war, rome"

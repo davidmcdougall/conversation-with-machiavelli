@@ -13,10 +13,10 @@ rubric_en: "That one not offend someone, and then send that same [one] into admi
 rubric_source: Canestrini 1857, printed p. 74 — his setting of the chapter title over the reply
 translated: 2026-11-24
 open_for_david: none
-standfirst: "Machiavelli holds that a republic must not give an important office to a man it has notably injured, as Claudius Nero's words against Rome show. Guicciardini holds that a prince must beware of this much more than a republic, whose injured citizen blames particular men rather than the city. He corrects the evidence: the words were Salinator's, and it is to be believed he meant otherwise."  # D264 as amended by D516
+standfirst: "Machiavelli holds that a republic must not put in important office a man who has suffered a notable injury, as Claudius Nero's words show. Guicciardini holds that a prince must beware of this much more than a republic, whose injured citizen blames particular men, not the city, and would not readily shun such a citizen, above all if the injury was not very atrocious. He distinguishes prince from republic; the cited words were Salinator's."  # D264 as amended by D516
 gist: "Is it unsafe to employ a citizen the state has injured?"
-move: "corrects the evidence"
-themes: "statecraft, rome"
+move: "distinguishes"
+themes: "statecraft, justice"
 model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes; claude-opus-5-5, 2026-12-05, review pass 5: editor's summary cut to three sentences ending with the move; gist, move, themes added"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
 

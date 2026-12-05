@@ -13,7 +13,7 @@ rubric_en: "Of how much importance it is to take account of religion, and how It
 rubric_source: Canestrini 1857, printed p. 27 — his own setting of the chapter title over the reply, not the 1824 Discorsi rubric
 translated: 2026-09-18; revised 2026-09-25 against the Canestrini re-establishment (FG-CONS-I12-F001)
 open_for_david: none — O06, O07, O12, O13, F002 ruled 2026-09-25 (apparatus/decision-log.md D40–D42, D47)
-standfirst: "Machiavelli holds that a state must keep its religion uncorrupted, and charges the Roman Church with destroying Italy's devotion and, too weak to rule Italy, keeping it divided. Guicciardini says the Roman court deserves every ill spoken of it, and believes the Church has kept Italy from monarchy, but does not know whether that was a misfortune. He distinguishes: divided, Italy kept its flourishing cities, and he does not readily concur."  # D264 as amended by D516
+standfirst: "Machiavelli holds that religion must be kept uncorrupted, and charges the Roman Church with destroying Italy's devotion and, too weak to rule it, keeping it divided. Guicciardini says the Roman court deserves every ill said of it, and believes the Church kept Italy from monarchy, but does not know whether that was a misfortune. He distinguishes a republic's rule, which stifles other cities, from a kingdom's, and does not readily concur that this harmed Italy."  # D264 as amended by D516
 gist: "Has the Roman Church ruined Italy by keeping it divided?"
 move: "distinguishes"
 themes: "religion, florence"

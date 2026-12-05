@@ -39,5 +39,41 @@ Per batch: edit, `build.py --all`, `validate`, `state --check`,
       pagefind 1.6.0; tested locally: 44 pages indexed, a query returns
       pair pages and glossary rows). The index, 404 and decision log are
       not indexed.
-- [ ] Cold check by a separate subagent (model recorded)
+- [x] Cold check by separate subagents (claude-opus-5-5), none of which had
+      seen the work: three read the 39 summaries, gists, moves and themes
+      against the Italian and English (57 findings), one read the built
+      site as a first-time reader, desktop and phone, light and dark (10
+      findings). See below.
 - [ ] CHANGELOG entry; full diff to `Claude outputs/pass5.diff`
+
+## Cold check (done 2026-12-05)
+
+Summaries: as in pass 4, the commonest finding was a dropped hedge or
+condition (`credo`, `forse`, `quasi`, "many other cities", "at times"), and
+some Machiavelli sentences lacked his reason or scope. 33 summaries were
+revised, mostly as the reviewers proposed. Five moves changed: I.1, I.39,
+I.47, I.58 and III.17 to "distinguishes". With I.58 changed, no reply's
+main turn is "rejects as impertinent"; Guicciardini's "impertinente" at
+I.58 is a side turn. Final count: 26 distinguishes, 11 corrects the
+evidence, 2 concedes. Gists for I.23, I.39 and I.49 were shortened or
+made neutral; II.proem gains Florence and Italy, III.17 trades Rome for
+justice.
+
+Site: fixed the glossary filter (it hid its own box), wrong-row name
+links (the English-name fallback now links only when the name stands
+right before the mention: 58 of 89 name mentions now open a row, the rest
+the page), short-word glossary lookups, note markers that made 17 pages
+scroll sideways on phones, the decision log's width on phones, *virtù*
+shown as markdown in the II.19 title and rubric, search result links
+under the Pages path, the search placeholder's contrast, a stronger
+highlight for a linked row, "put to David" / "ruled by David" (now "the
+editor") and "SCOPE §3" on pair pages, file names in the list footers, and
+an explanation of the four moves on the contents page.
+
+Left open (not this pass's scope): note 3 at I.12 and unanchored notes on
+18 other pairs sit in the numbered sequence without a marker; I.12's
+variant entries against M contradict note 4 on `religione`; the
+introduction calls I.4 a rejection where the contents page says
+"distinguishes" (for David's rewrite); some glossary rows are only a
+ruling number and paragraph references; the Capitano link at II.24 lands
+on the Florentine magistracy.

@@ -13,8 +13,8 @@ rubric_en: "If those cities that have had a free beginning, like Rome, have diff
 rubric_source: Canestrini 1857, printed p. 54 — his setting of the chapter title over the reply
 translated: 2026-11-02
 open_for_david: none  # O36-O38 ruled 2026-11-02 as D388-D390
-standfirst: "Machiavelli argues that if even Rome, free from the start, kept needing new orders such as the censors, cities with a servile beginning, like Florence, can hardly order themselves. Guicciardini takes the chapter to show what he has said elsewhere: military discipline aside, Rome's government was in many parts defective. He corrects the evidence: one man alone could stop the city's business, and a censor could strike Mamercus from the senate."  # D264 as amended by D516
-gist: "What Rome's censors show about the defects of its government"
+standfirst: "Machiavelli argues that if even Rome, free from the start, kept needing new orders such as the censors, cities with a servile beginning, like Florence, can never order themselves well. Guicciardini takes the chapter to show what he has said elsewhere: military discipline aside, Rome's government was in many parts defective. He corrects the evidence: one man alone could stop the city's business, and a censor could strike Mamercus from the senate."  # D264 as amended by D516
+gist: "What do Rome's censors show about ordering a republic?"
 move: "corrects the evidence"
 themes: "rome, florence"
 model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes; claude-opus-5-5, 2026-12-05, review pass 5: editor's summary cut to three sentences ending with the move; gist, move, themes added"}  # DEC-011; backfilled 2026-11-24 from git history

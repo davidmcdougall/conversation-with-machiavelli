@@ -13,7 +13,7 @@ rubric_en: "That the disunion of the plebs and of the Roman senate made that rep
 rubric_source: Canestrini 1857, printed p. 12 — his setting of the chapter title over the reply, without a terminal stop
 translated: 2026-09-29
 open_for_david: none
-standfirst: "Machiavelli holds that the disunion of plebs and senate made Rome free and powerful, since every law made for liberty arose from it. Guicciardini traces the disunion to a cause that could have been removed, the patricians' hold on every office, and allows only that its seditions did less harm than in other cities. He distinguishes the remedy from the disease: praising the disunions is praising a sick man's sickness."  # D264 as amended by D516
+standfirst: "Machiavelli holds that the disunion of plebs and senate made Rome free and powerful, since every law made for liberty arose from it. Guicciardini traces the disunion to a removable cause, the patricians' hold on every office, and allows that its seditions did less harm than in many other cities, and that the remedy was useful. He distinguishes the remedy from the disease: praising the disunions is praising a sick man's sickness."  # D264 as amended by D516
 gist: "Did Rome's quarrels make it free, or only fail to ruin it?"
 move: "distinguishes"
 themes: "people, rome"

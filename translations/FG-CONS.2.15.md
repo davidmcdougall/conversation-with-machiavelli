@@ -13,7 +13,7 @@ rubric_en: "Weak states will always be ambiguous in resolving themselves and alw
 rubric_source: Canestrini 1857, printed p. 68 — his setting of the chapter title over the reply
 translated: 2026-11-22
 open_for_david: none
-standfirst: "Machiavelli holds that weak states are always ambiguous in resolving, and that slow deliberations are always harmful. Guicciardini traces ambiguity to weakness of prudence or, in republics, to divided opinions, and grants that suspension is commonly harmful. He distinguishes: neutrality or delay chosen by resolution can be useful or laudable; from irresolution, it is always to be condemned."  # D264 as amended by D516
+standfirst: "Machiavelli holds that weak states are always ambiguous in resolving, and that slow deliberations are always harmful, since by slowness one aids no one and harms oneself. Guicciardini traces ambiguity to weakness of prudence or, in republics, to divided opinions, and grants that suspension is commonly harmful. He distinguishes: neutrality chosen by resolution can be useful or harmful as the case may be, and deliberate delay laudable; delay from irresolution is always to be condemned."  # D264 as amended by D516
 gist: "Are slow and neutral decisions always harmful?"
 move: "distinguishes"
 themes: "statecraft"

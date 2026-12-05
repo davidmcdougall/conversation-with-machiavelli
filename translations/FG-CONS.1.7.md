@@ -13,7 +13,7 @@ rubric_en: "How necessary in a republic accusations are for maintaining liberty"
 rubric_source: Canestrini 1857, printed p. 18 — his setting of the chapter title over the reply, without a terminal stop
 translated: 2026-10-02
 open_for_david: none
-standfirst: "Machiavelli holds that the power to accuse citizens is the most useful guard of a republic's liberty: it deters, and gives the city's humours an ordinary outlet. Guicciardini grants this is most true, but the innocent must not be easily harassed, and in his opinion the people is too dangerous a judge. He concedes the principle and would give the judging to many chosen men, more than fifty."  # D264 as amended by D516
+standfirst: "Machiavelli holds that the power to accuse citizens is the most useful guard of a republic's liberty: it deters, and gives the city's humours an ordinary outlet. Guicciardini grants it most true that accusation is very useful, indeed almost necessary, but the innocent must not be easily harassed, and in his opinion the people is too dangerous a judge. He concedes the principle and would give the judging to many chosen men."  # D264 as amended by D516
 gist: "Who should judge accusations against citizens in a free city?"
 move: "concedes"
 themes: "justice, people, florence"

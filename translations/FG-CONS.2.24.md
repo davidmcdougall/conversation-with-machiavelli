@@ -13,7 +13,7 @@ rubric_en: "Fortresses generally are much more damaging than useful"
 rubric_source: Canestrini 1857, printed p. 70 — his setting of the chapter title over the reply
 translated: 2026-11-23
 open_for_david: none
-standfirst: "Machiavelli holds that fortresses are generally much more damaging than useful, against subjects and against outside enemies alike. Guicciardini warns against praising antiquity so far as to blame every modern practice Rome lacked, and holds that every ruler needs some foundation in force. He corrects the evidence: fortresses are often useful against conspiracy and rebellion and for recovering lost towns, as at Brescia."  # D264 as amended by D516
+standfirst: "Machiavelli holds that fortresses are generally more damaging than useful, since against subjects they embolden ill-treatment that breeds hatred, and against enemies a good army makes them unnecessary. Guicciardini holds that every ruler needs some foundation in force, and grants that in many cases fortresses do not help. He corrects the evidence: fortresses are often useful against conspiracy and rebellion and for recovering lost towns, as at Brescia."  # D264 as amended by D516
 gist: "Are fortresses more harmful than useful?"
 move: "corrects the evidence"
 themes: "war, statecraft"

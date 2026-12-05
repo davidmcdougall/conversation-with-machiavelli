@@ -13,7 +13,7 @@ rubric_en: "How much the founders of a republic or of a kingdom are laudable, so
 rubric_source: Canestrini 1857, printed p. 23 — his setting of the chapter title over the reply, without a terminal stop
 translated: 2026-10-07
 open_for_david: none
-standfirst: "Machiavelli ranks the founders of religions and states highest, and holds that a prince able to reform a corrupt city who does not merits no excuse. Guicciardini calls the title most true, but says the author confounds the examples. He distinguishes: a tyranny founded from ambition, like Caesar's, merits utmost reproach; one forced on a citizen, or inherited, less; and such reforms are easier painted in books than done."  # D264 as amended by D516
+standfirst: "Machiavelli ranks the founders of religions and states highest, and holds that a prince who could reform a corrupt city and keep his rule, yet does not, merits no excuse. Guicciardini calls the title most true, but says the author confounds the examples. He distinguishes: a tyranny founded from ambition, like Caesar's, merits utmost reproach; one forced on a citizen, or inherited, less; and such reforms are easier painted in books than done."  # D264 as amended by D516
 gist: "How to judge founders, tyrants, and princes who keep their power"
 move: "distinguishes"
 themes: "founding, tyranny, florence"

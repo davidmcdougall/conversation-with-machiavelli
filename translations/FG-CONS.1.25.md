@@ -13,7 +13,7 @@ rubric_en: "Whoever wishes to reform an ancient state in a free city, let him re
 rubric_source: Canestrini 1857, printed p. 40 — his setting of the chapter title over the reply; its stop faint
 translated: 2026-10-17
 open_for_david: none — O28 ruled 2026-10-17 as D278
-standfirst: "Machiavelli holds that whoever reforms a free city's state must keep at least the shadow of the ancient ways, as Rome kept the kings' lictors and a king for the sacrifices. Guicciardini says the conclusion matters more to whoever reforms a government than to whoever changes its kind, and the Roman examples matter little. He distinguishes: where a kingdom is made free, the old orders need not be kept so exactly."  # D264 as amended by D516
+standfirst: "Machiavelli holds that a reformer who would have his state accepted must keep at least the shadow of the ancient ways, since men feed on what seems as on what is. Guicciardini says the conclusion matters more to whoever reforms a government than to whoever changes its kind, and the Roman examples matter little. He distinguishes: where a kingdom is made free, the old orders need not be kept so exactly."  # D264 as amended by D516
 gist: "Must a reformer keep at least the shadow of the old ways?"
 move: "distinguishes"
 themes: "founding, rome"

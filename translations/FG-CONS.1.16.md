@@ -13,7 +13,7 @@ rubric_en: "A people used to living under a prince, if by some accident it becom
 rubric_source: Canestrini 1857, printed p. 31 — his setting of the chapter title over the reply, without a terminal stop
 translated: 2026-10-11
 open_for_david: none
-standfirst: "Machiavelli holds that a people used to a prince keeps a liberty won by accident only with difficulty, and that its strongest remedy is to kill the sons of Brutus. Guicciardini prescribes a tempered government, rigid against plotters, persecuting none on suspicion, and grants that blood must sometimes be shed. He distinguishes a people that has never known liberty from one that has lost it."  # D264 as amended by D516
+standfirst: "Machiavelli holds that a people used to a prince keeps a liberty won by accident only with difficulty, its strongest remedy being to kill the sons of Brutus. Guicciardini prescribes a tempered government, rigid against plotters, persecuting none on suspicion; though in such cases blood must be shed, it were better Brutus had had no sons. He distinguishes a people that has never known liberty from one that has lost it."  # D264 as amended by D516
 gist: "Can a people used to a prince keep the liberty it wins?"
 move: "distinguishes"
 themes: "tyranny, florence"

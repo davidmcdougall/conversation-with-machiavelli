@@ -13,7 +13,7 @@ rubric_en: "For what cause the Romans were less ungrateful to their citizens tha
 rubric_source: Canestrini 1857, printed p. 42 — his setting of the chapter title over the reply
 translated: 2026-10-17
 open_for_david: none
-standfirst: "Machiavelli believes Rome was less ungrateful than Athens because no citizen had taken its liberty, so it had less cause to suspect its citizens. Guicciardini says the reason could perhaps be approved had Rome never lost its liberty, but the Ten seized a tyranny and Rome still treated them most humanely. He corrects the evidence, and believes the cause was Rome's mixed government."  # D264 as amended by D516
+standfirst: "Machiavelli believes Rome was less ungrateful than Athens because, from the kings to Sulla and Marius, no citizen took its liberty, so it had less cause for suspicion. Guicciardini says the reason could perhaps be approved had Rome never lost its liberty, but the Ten seized a tyranny and Rome still treated them most humanely. He corrects the evidence, and believes the cause was Rome's mixed government."  # D264 as amended by D516
 gist: "Why was Rome less ungrateful to its citizens than Athens?"
 move: "corrects the evidence"
 themes: "justice, people, rome"

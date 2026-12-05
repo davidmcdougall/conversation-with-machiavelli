@@ -13,7 +13,7 @@ rubric_en: "Well-ordered republics constitute rewards and penalties for their ci
 rubric_source: Canestrini 1857, printed p. 39 — his setting of the chapter title over the reply, without a terminal stop
 translated: 2026-10-16
 open_for_david: none
-standfirst: "Machiavelli holds that a well-ordered republic never cancels demerits with merits, so the people deserved more blame for absolving Horatius than for wishing to condemn him. Guicciardini says the truth seems to be that the killing was a crime and that his merits caused the absolution. He distinguishes: offsetting crimes with merits should be no rule, but where so many circumstances concur it is very fitting to depart from it."  # D264 as amended by D516
+standfirst: "Machiavelli holds that a well-ordered republic never offsets demerits with merits, so the people deserved more blame for absolving Horatius than for trying him. Guicciardini says the truth seems to be that the killing was a crime and his merits won the absolution, and that here condemning him would have been more blameworthy. He distinguishes: offsetting should be no rule, but where so many circumstances concur, departing from it is very fitting."  # D264 as amended by D516
 gist: "Should Horatius's merits have saved him from punishment for killing his sister?"
 move: "distinguishes"
 themes: "justice, rome"

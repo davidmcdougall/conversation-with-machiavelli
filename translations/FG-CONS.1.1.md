@@ -13,9 +13,9 @@ rubric_en: "What have universally been the beginnings of any city whatever, and 
 rubric_source: Canestrini 1857, printed p. 3 — his setting of the chapter title over the reply, without a terminal stop
 translated: 2026-09-27
 open_for_david: 0 — O16 ruled 2026-09-28 as D70
-standfirst: "Machiavelli divides cities by their founders and holds that Rome kept its virtue because it began free and its laws imposed the necessities a fertile site did not. Guicciardini grants the division but makes Rome a colony of Alba, and has no doubt that, on a site not rich, necessity would do more than good laws. He corrects the evidence: dependent colonies, Florence among them, can grow great."  # D264 as amended by D516
+standfirst: "Machiavelli divides cities by their founders and holds that Rome kept its virtue because it began free and its laws imposed the necessities a fertile site did not. Guicciardini makes Rome rather a colony of Alba, and has no doubt that, could many be settled on a site not rich, necessity would do more than good laws. He distinguishes free colonies from subject ones, which may in time grow great."  # D264 as amended by D516
 gist: "How cities begin, and whether Rome's virtue came from its laws or from necessity"
-move: "corrects the evidence"
+move: "distinguishes"
 themes: "founding, rome, florence"
 model: {drafting: "Claude Opus 5.5 (model of the session that first committed this file, 201eb14; drafting step not separately recorded)", cold_review: "unknown", revision: "claude-opus-5-5, 2026-12-05, review pass 5: editor's summary cut to three sentences ending with the move; gist, move, themes added"}  # DEC-011; backfilled 2026-11-24 from git history
 ---

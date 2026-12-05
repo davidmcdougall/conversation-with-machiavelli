@@ -13,7 +13,7 @@ rubric_en: "Whether it is better, fearing to be assailed, to bring, or to await,
 rubric_source: Canestrini 1857, printed p. 62 — his setting of the chapter title over the reply
 translated: 2026-11-20
 open_for_david: none
-standfirst: "Machiavelli argues that a prince with armed peoples should await a powerful war at home, and one with disarmed subjects keep it away. Guicciardini finds the case too doubtful to resolve by that one distinction: his subjects' faith, his towns, his revenues and the enemy also matter. He distinguishes, and with even forces would be inclined to counsel not awaiting war at home."  # D264 as amended by D516
+standfirst: "Machiavelli argues that a prince with armed peoples should await a powerful war at home, and one with disarmed subjects keep it away. Guicciardini finds the case so doubtful that it is not easily resolved, and that one distinction is not enough: his subjects' faith, his towns, his revenues and the enemy also matter. He distinguishes, and with even forces would be inclined to counsel not awaiting war at home."  # D264 as amended by D516
 gist: "Should a ruler carry war abroad or await it at home?"
 move: "distinguishes"
 themes: "war, rome"

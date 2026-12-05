@@ -13,9 +13,9 @@ rubric_en: "In different peoples the same accidents are often seen."
 rubric_source: Canestrini 1857, printed p. 49 — his setting of the chapter title over the reply
 translated: 2026-10-20
 open_for_david: none
-standfirst: "Machiavelli holds that the same humours recur in all peoples, as when Florence let its Ten of War lapse and Rome turned against the consuls. Guicciardini does not believe the Florentine complaint was wholly without reason, since the Ten had more authority than a well-ordered liberty bears. He corrects the evidence: the consuls' authority was already checked, and the movement against it was seditious."  # D264 as amended by D516
-gist: "Were Florence's quarrel with its Ten of War and Rome's with its consuls the same error?"
-move: "corrects the evidence"
+standfirst: "Machiavelli holds that the same humours recur in all peoples, as when Florence let its Ten of War lapse and Rome turned against the consuls. Guicciardini does not believe the Florentine complaint was wholly without reason, since the Ten had more authority than a well-ordered liberty bears. He distinguishes: the Roman case is unlike, since the consuls' authority at home was already checked, and the movement against it was seditious."  # D264 as amended by D516
+gist: "Were Florence's quarrel with its Ten and Rome's with its consuls alike?"
+move: "distinguishes"
 themes: "florence, rome, people"
 model: {drafting: "unknown", cold_review: "unknown", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes; claude-opus-5-5, 2026-12-05, review pass 5: editor's summary cut to three sentences ending with the move; gist, move, themes added"}  # DEC-011; backfilled 2026-11-24 from git history
 ---
