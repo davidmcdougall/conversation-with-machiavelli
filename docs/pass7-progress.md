@@ -22,4 +22,4 @@ None yet.
 
 ## Files done (task 1)
 
-NM-DISC.1.23 (via task 2).
+NM-DISC.1.23 (via task 2); FG-CONS.1.5 (Maelius, Manlius: Livy 4.13-14, 6.11, 6.16); NM-DISC.1.5 (Sextius, 342: Livy 7.1, 7.42); FG-CONS.1.7 line 15 (Alcibiades: Thuc. 6.53, 6.61, 6.91, 6.93; Themistocles condemnation: Thuc. 1.138). Remaining items in FG-CONS.1.5 and 1.7: Nasica, Catiline, Opimius; not yet done.
