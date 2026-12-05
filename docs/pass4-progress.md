@@ -19,7 +19,7 @@ Per batch: edit, `build.py --all`, `validate`, `state --check`,
 - [x] 1. I.1, I.2, I.3, I.4, I.5, I.6, I.7, I.8 (also: the about page's
       description of Argument notes, in `scripts/build.py`)
 - [x] 2. I.9, I.10, I.11, I.12, I.14, I.16, I.23, I.24
-- [ ] 3. I.25, I.26, I.28, I.29, I.30, I.32, I.39, I.40
+- [x] 3. I.25, I.26, I.28, I.29, I.30, I.32, I.39, I.40
 - [ ] 4. I.47, I.49, I.58, I.60, II.proem, II.10, II.12, II.13
 - [ ] 5. II.14, II.15, II.19, II.24, III.17, III.19, III.24
 - [ ] Cold check by a separate subagent (model recorded)

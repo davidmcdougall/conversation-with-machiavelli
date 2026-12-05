@@ -5,13 +5,12 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-10-17, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D277, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text"
 ---
 
 ## FG-CONS.1.25.01
 
-**Argument.** A comparative, then a reclassification, then substitute reasons. Guicciardini does not deny the conclusion of the Discourse: he says it is more necessary for whoever reforms a government without changing its species, for example by introducing new orders in a free city, than for whoever changes the species. The reason is men's opinion. If out of a kingdom one introduces a liberty, as the Romans did, men already hold that the old living is not good, and there is no call to conserve the old orders so exactly.
-
-Then Machiavelli's two Roman examples, which he finds not of much moment. He does not call them false; he gives each another reason. In the king of sacrifices, respect was had to the superstition men could have in religion. The lictors were limited because, the royal power having been changed as too great, it would not have been tolerable to arm the consuls with insignia of greater power. Neither is Machiavelli's reason, the keeping of the shadow of the old ways.
+**Argument.** The reply moves Machiavelli's own case, Rome after the kings, into the class where the rule matters less, and gives his two examples other reasons, superstition and the odium of greater insignia, so that the shadow of the old ways explains neither.
 
 **Cross-reference.** The reply moves Machiavelli's own case into the class where the rule matters less. Machiavelli applies the precept to whoever would bring a city from an ancient living to "a new and free living" [[NM-DISC.1.25.03]], and proves it by Rome after the kings [[NM-DISC.1.25.02]]: exactly the change of species from kingdom to liberty. Guicciardini's example, `in una città libera`, is the rubric's own case: a city already free, reformed within its form.
 
