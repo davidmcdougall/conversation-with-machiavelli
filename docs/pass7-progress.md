@@ -22,7 +22,9 @@ Started 2026-12-05 from 4c7d5b4 (tree clean). Model: claude-opus-5-5.
 
 ## Rows done (task 4)
 
-URLs: all 117. Volumes from records: none yet.
+URLs: all 117. Volumes from SBN records: 18 Enciclopedia Italiana rows (set record IT\ICCU\CFI\0263639 lists vols 1-29 with letter ranges; vols XXXIII-XXXV from CSA 1950 reprint records). Still without a volume from a record (7): Sparta (EI 1936, vol. 32: no SBN record found by keyword), Enciclopedia dei Papi (Adriano I), Enciclopedia dell'Arte Antica (Antonino Pio), Storia di Venezia (Mallett), Storia della civiltà europea x2 (Sodano), Dizionario di Storia "Venezia".
+
+For the editor: SBN gives the 1929-37 imprint as Milano: Treves, Treccani, Tumminelli, where the rows say Rome: Istituto della Enciclopedia Italiana.
 
 ## Files done (task 1)
 
