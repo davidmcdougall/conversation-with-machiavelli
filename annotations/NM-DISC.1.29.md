@@ -5,7 +5,7 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-10-18, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D316, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
-secondary_sources: "claude-opus-5-5, 2026-12-04: Dizionario Biografico and Enciclopedia machiavelliana citations in History notes; see apparatus/bibliography.md"
+secondary_sources: "claude-opus-5-5, 2026-12-04: Dizionario Biografico and Enciclopedia machiavelliana citations in History notes; 2026-12-05: fifth pass (claude-opus-5-5), Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); see apparatus/bibliography.md"
 ---
 
 ## NM-DISC.1.29.01
@@ -42,7 +42,7 @@ secondary_sources: "claude-opus-5-5, 2026-12-04: Dizionario Biografico and Encic
 
 **Argument.** The people's case follows from the prince's: what a prince cannot defend himself from, it is no wonder that a people cannot. A free city has two ends, to acquire and to maintain itself free, and out of too much love it must err in both. Among the errors for liberty are to offend the citizens it ought to reward and to suspect those it ought to trust. Their effects are double. In a corrupted republic they are the cause of great ills, and often bring it to tyranny, as with Caesar, who took by force what ingratitude denied him. In a republic not corrupted they are the cause of great goods: the city lives the more free, and men keep themselves better and less ambitious for fear of punishment. Neither edge cancels the other, and the condition, corrupted or not, decides which holds.
 
-**History.** Caesar's grievance in 50-49 BC was the Senate's demand that he lay down his command before standing for a second consulship; Machiavelli reads his seizure of power as taking by force what ingratitude denied him.
+**History.** Caesar's grievance in 50-49 BC was the Senate's demand that he lay down his command before standing for a second consulship (*Dizionario di Storia* 2010c, which has the consuls order him in 49 to leave his army when he stood for the consulship; the year 50, the Senate as the author of the demand, and its coming before his candidacy are the editor's); Machiavelli reads his seizure of power as taking by force what ingratitude denied him.
 
 **Cross-reference.** Guicciardini takes up this second edge, as he reads it, at the close of his reply and calls it very far from the truth [[FG-CONS.1.29.06]].
 

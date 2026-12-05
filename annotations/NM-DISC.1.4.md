@@ -4,13 +4,14 @@ annotated: 2026-09-29
 kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+secondary_sources: "claude-opus-5-5, 2026-12-05 (fifth pass): Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); see apparatus/bibliography.md"
 ---
 
 ## NM-DISC.1.4.01
 
 **Argument.** The chapter answers an opinion: that Rome was tumultuary and confused, and that fortune and military *virtù* made up for its defects. Machiavelli grants fortune and soldiery a part in Rome's empire and then turns the concession: good soldiery presupposes good order, and where there is good order good fortune seldom fails. Guicciardini ends his reply by granting the opinion its military half [[FG-CONS.1.4.03]].
 
-**History.** The span first announced, from the death of the Tarquins to the creation of the tribunes, is short: some fifteen years in the tradition (509–494 BC). In .02 the argument widens to the whole period from the Tarquins to the Gracchi.
+**History.** The span first announced, from the death of the Tarquins to the creation of the tribunes, is short: some fifteen years in the tradition (509–494 BC: *Dizionario di Storia* 2011f for the traditional end of the kingship, De Sanctis 1937 for the tribunes from 494). In .02 the argument widens to the whole period from the Tarquins to the Gracchi.
 
 ## NM-DISC.1.4.02
 

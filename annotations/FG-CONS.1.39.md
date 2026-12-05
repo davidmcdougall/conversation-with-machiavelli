@@ -5,6 +5,7 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-10-20, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D351, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+secondary_sources: "claude-opus-5-5, 2026-12-05 (fifth pass): Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); see apparatus/bibliography.md"
 ---
 
 ## FG-CONS.1.39.01
@@ -21,4 +22,4 @@ model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026
 
 **Cross-reference.** Guicciardini's three limits are all limits at home, and he leaves the consuls' authority in the field unjudged; it was outside the city that Machiavelli's people thought the nobles would oppress it under the consuls, and it thought it necessary either to remove the consuls or so to regulate their power that they would have authority over the people neither outside nor at home [[NM-DISC.1.39.03]]. He does not take up Machiavelli's premise that the same humours recur in all peoples [[NM-DISC.1.39.01]]; he denies the likeness of the two examples on which the chapter rests its case. Machiavelli's Romans hated the consular name more than the authority [[NM-DISC.1.39.04]]; Guicciardini speaks only of the authority.
 
-**History.** The appeal to the people and the tribunes' intercession are the Roman *provocatio* and *intercessio*. The edition's English for `provocazione` is the "appeal" of Machiavelli's `appellazione` at I.32.
+**History.** The appeal to the people and the tribunes' intercession are the Roman *provocatio* and *intercessio* (De Sanctis 1937 for the tribunes' *intercessio*; the rest is the editor's gloss). The edition's English for `provocazione` is the "appeal" of Machiavelli's `appellazione` at I.32.

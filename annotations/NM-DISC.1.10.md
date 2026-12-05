@@ -5,6 +5,7 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-10-07, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D197, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+secondary_sources: "claude-opus-5-5, 2026-12-05 (fifth pass): Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); see apparatus/bibliography.md"
 ---
 
 ## NM-DISC.1.10.01
@@ -43,7 +44,7 @@ model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026
 
 **Argument.** The lesson for ordering a kingdom. All the emperors who succeeded by inheritance were bad, except Titus; all who succeeded by adoption were good, the five from Nerva to Marcus; and when the rule fell again to heirs, it returned into its ruin. Let a prince compare the ages and choose in which he would wish to have been born, or to which he would wish to be appointed.
 
-**History.** Nerva (96–98), himself chosen by the senate, not adopted, adopted Trajan; Trajan Hadrian (an adoption reported at his deathbed and doubted in antiquity); Hadrian Antoninus Pius; Antoninus Marcus Aurelius. Marcus was succeeded by his son Commodus (180–192), with whom, for Machiavelli, the ruin returns.
+**History.** Nerva (96–98), himself chosen by the senate, not adopted, adopted Trajan; Trajan Hadrian (an adoption reported at his deathbed and doubted in antiquity); Hadrian Antoninus Pius; Antoninus Marcus Aurelius. Marcus was succeeded by his son Commodus (180–192), with whom, for Machiavelli, the ruin returns (*Dizionario di Storia* 2011f for Nerva, 96–98, raised to the throne as an elderly senator, his adopted son Trajan, Trajan's adopted son Hadrian, and Commodus, 180–192, succeeding his father; *Dizionario di Storia* 2010a for Trajan's adopting Hadrian only in his last days, which made the succession disputed; Felletti Maj 1958 for Hadrian's adopting Antoninus, who in turn adopted Marcus; that the senate chose Nerva without an adoption, and that Hadrian's adoption was doubted in antiquity, are the editor's).
 
 **Cross-reference.** Inheritance against adoption carries I.9's condition that the founder must not leave his authority hereditary. Guicciardini answers not with adoption but with succession by choice, his own design in I.2; he does not know which kings have made it so, and where the institution has lasted he believes necessity kept it more than the kings' will [[FG-CONS.1.10.03]].
 

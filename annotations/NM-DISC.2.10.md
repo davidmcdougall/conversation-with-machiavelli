@@ -5,7 +5,7 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-11-20, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D436, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
-secondary_sources: "claude-opus-5-5, 2026-12-04: Dizionario Biografico and Enciclopedia machiavelliana citations in History notes; see apparatus/bibliography.md"
+secondary_sources: "claude-opus-5-5, 2026-12-04: Dizionario Biografico and Enciclopedia machiavelliana citations in History notes; 2026-12-05: fifth pass (claude-opus-5-5), Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); see apparatus/bibliography.md"
 ---
 
 ## NM-DISC.2.10.01
@@ -26,7 +26,7 @@ secondary_sources: "claude-opus-5-5, 2026-12-04: Dizionario Biografico and Encic
 
 **Argument.** Three cases in which treasure did not make its holder powerful. Solon told Croesus that his treasure did not make him more powerful, since war was made with steel, and a man with more steel could take it from him. A king of Macedonia showed gold to the envoys of the invading French to frighten them, and they broke the peace to take it: what he had gathered for his defence despoiled him. The Venetians lost all their state with their treasury full, without its defending them. The cases move from a saying, to a story, to Machiavelli's own time; none is argued, each is set down as showing the same thing.
 
-**History.** Solon's answer to Croesus is told in later Greek writers; the editor has not identified Machiavelli's source. Machiavelli's French are, on the editor's identification, the Gauls who invaded Macedonia and Greece in 280-279 BC and crossed into Asia Minor; the king who showed them his gold is not named. The Venetian loss is, on the editor's identification, the defeat at Agnadello in 1509; `tutto lo Stato` is Machiavelli's.
+**History.** Solon's answer to Croesus is told in later Greek writers; the editor has not identified Machiavelli's source. Machiavelli's French are, on the editor's identification, the Gauls who invaded Macedonia and Greece in 280-279 BC and crossed into Asia Minor (*Dizionario di Storia* 2010g, for the Celts' invasion of the Balkan peninsula, their repulse from Delphi in 279 and their crossing of the Hellespont the next year; 280 and Macedonia are the editor's); the king who showed them his gold is not named. The Venetian loss is, on the editor's identification, the defeat at Agnadello in 1509 (Ruggiero 2014); `tutto lo Stato` is Machiavelli's.
 
 ## NM-DISC.2.10.04
 

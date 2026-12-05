@@ -5,7 +5,7 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-11-23, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D491)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
-secondary_sources: "claude-opus-5-5, 2026-12-04: Dizionario Biografico and Enciclopedia machiavelliana citations in History notes; 2026-12-04 (third pass): Dizionario Biografico, Enciclopedia machiavelliana and other Treccani citations in History notes; 2026-12-05: fourth pass, Treccani citations (Dizionario Biografico, Enciclopedia machiavelliana, Enciclopedia Italiana, Dizionario di Storia, Storia di Venezia, Storia della civiltà europea); see apparatus/bibliography.md"
+secondary_sources: "claude-opus-5-5, 2026-12-04: Dizionario Biografico and Enciclopedia machiavelliana citations in History notes; 2026-12-04 (third pass): Dizionario Biografico, Enciclopedia machiavelliana and other Treccani citations in History notes; 2026-12-05: fourth pass, Treccani citations (Dizionario Biografico, Enciclopedia machiavelliana, Enciclopedia Italiana, Dizionario di Storia, Storia di Venezia, Storia della civiltà europea); 2026-12-05: fifth pass (claude-opus-5-5), Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); see apparatus/bibliography.md"
 ---
 
 ## NM-DISC.2.24.01
@@ -104,7 +104,7 @@ Two reasons follow. First, the fortresses make the ruler more audacious and viol
 
 **Argument.** The first case, fortresses against outside enemies: they are not necessary to peoples or kingdoms with good armies, and useless to those without, since good armies defend themselves without fortresses and fortresses cannot defend you without good armies. Experience of those held excellent shows it: the Romans did not build fortresses, and the Spartans not only abstained from them but would not have walls to their city, wanting the *virtù* of the particular man, and no other defence, to defend them; so a Spartan, asked whether the walls of Athens were beautiful, answered yes, if women lived there.
 
-**History.** Sparta was unwalled until the Hellenistic period; the answer is of the kind collected among the sayings of the Spartans (the editor's notes).
+**History.** Sparta was unwalled until the Hellenistic period (Momigliano et al. 1936, who give it walls only towards the end of the fourth century); the answer is of the kind collected among the sayings of the Spartans (the editor's notes).
 
 **Cross-reference.** Guicciardini does not take up external enemies separately; his "potentate with strangers" and the uses of the fortress in war (holding the enemy, the interval gained) bear on it, in the editor's reading [[FG-CONS.2.24.01]] [[FG-CONS.2.24.02]]. The 1554 omits the clause on those without good armies (variant note).
 

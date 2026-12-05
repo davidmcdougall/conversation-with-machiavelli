@@ -5,7 +5,7 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-11-02, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D387, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
-secondary_sources: "claude-opus-5-5, 2026-12-05: fourth pass, Treccani citations (Dizionario Biografico, Enciclopedia machiavelliana, Enciclopedia Italiana, Dizionario di Storia, Storia di Venezia, Storia della civiltà europea); see apparatus/bibliography.md"
+secondary_sources: "claude-opus-5-5, 2026-12-05: fourth pass, Treccani citations (Dizionario Biografico, Enciclopedia machiavelliana, Enciclopedia Italiana, Dizionario di Storia, Storia di Venezia, Storia della civiltà europea); 2026-12-05: fifth pass (claude-opus-5-5), Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); see apparatus/bibliography.md"
 ---
 
 ## NM-DISC.1.49.01
@@ -28,7 +28,7 @@ secondary_sources: "claude-opus-5-5, 2026-12-05: fourth pass, Treccani citations
 
 **Cross-reference.** The emended `si è r[e]tto` answers Florence `sotto governo d'altri` in the same period and Rome `ordinata da sé medesima` at the close [[NM-DISC.1.49.06]]; the 1824's `rotto` would break both echoes. Florence's beginning is Machiavelli's subject at I.1.
 
-**History.** The grants of ample authority to a few citizens describe what Florence called balìe; Machiavelli uses neither the word nor a date, and does not date the start of the two hundred years.
+**History.** The grants of ample authority to a few citizens describe what Florence called balìe (Najemy 2014 for the Balìa of 1512, forty-six citizens given full powers for a year; the identification is the editor's); Machiavelli uses neither the word nor a date, and does not date the start of the two hundred years.
 
 ## NM-DISC.1.49.04
 

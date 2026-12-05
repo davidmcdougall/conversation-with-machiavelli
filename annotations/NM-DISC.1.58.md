@@ -5,6 +5,7 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-11-12, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D405, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+secondary_sources: "claude-opus-5-5, 2026-12-05 (fifth pass): Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); see apparatus/bibliography.md"
 ---
 
 ## NM-DISC.1.58.01
@@ -49,7 +50,7 @@ model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026
 
 **Argument.** Three further proofs: choices of magistrates, where a people will not be persuaded to raise an infamous man, as a prince readily is; constancy in an opinion held for centuries, Rome's hatred of the royal name, which no debt to a citizen could overcome; and the excessive augmentations of cities where peoples are princes, Rome after the kings and Athens after Pisistratus. The last is put as a cause: it can arise from nothing other than that the governments of peoples are better.
 
-**History.** Pisistratus died in power at Athens in 528/7 BC; the city was freed from his son Hippias in 510 BC. Machiavelli names the house by its founder, as at I.2 and I.28.
+**History.** Pisistratus died in power at Athens in 528/7 BC; the city was freed from his son Hippias in 510 BC (*Dizionario di Storia* 2011d and 2010h). Machiavelli names the house by its founder, as at I.2 and I.28.
 
 **Cross-reference.** Guicciardini calls the argument from augmentation impertinent, because it `nasce da altre cagioni`, in Machiavelli's own verb [[FG-CONS.1.58.03]].
 

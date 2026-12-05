@@ -5,7 +5,7 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-11-20, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D447, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
-secondary_sources: "claude-opus-5-5, 2026-12-04 (third pass): Dizionario Biografico, Enciclopedia machiavelliana and other Treccani citations in History notes; see apparatus/bibliography.md"
+secondary_sources: "claude-opus-5-5, 2026-12-04 (third pass): Dizionario Biografico, Enciclopedia machiavelliana and other Treccani citations in History notes; 2026-12-05: fifth pass (claude-opus-5-5), Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); see apparatus/bibliography.md"
 ---
 
 ## NM-DISC.2.12.01
@@ -48,7 +48,7 @@ secondary_sources: "claude-opus-5-5, 2026-12-04 (third pass): Dizionario Biograf
 
 **Argument.** The armed case: armed kingdoms are the more difficult to vanquish the nearer one comes, because such bodies can unite more forces to resist than to assail. Hannibal's authority does not move Machiavelli in this case, because Hannibal's passion and his advantage made him speak so to Antiochus. If the Romans had had in Gaul, in so short a space of time, the three routs they had from Hannibal in Italy, Machiavelli says, without doubt they were despatched: they could not have availed themselves of the residues of their armies, remade themselves as conveniently, or resisted with the forces they had. It is not found that Rome, to assail a province, ever sent out armies above fifty thousand, but to defend home it armed eighteen hundred thousand against the Gauls; it could not have routed them in Lombardy as it did in Tuscany. The Cimbri routed a Roman army in Germany, where the Romans had no remedy, and were despatched once they reached Italy and the Romans could put all their forces together; the Swiss are easy to vanquish outside their home, where they cannot send more than thirty or forty thousand men, and most difficult at home, where they can muster a hundred thousand. The counterfactual is stated as a certainty, and the figures are Machiavelli's.
 
-**History.** The Cimbri defeated Roman armies beyond the Alps (at Noreia in Noricum, 113 BC; at Arausio in Gaul, 105 BC) and were destroyed by Marius at Vercellae in 101 BC. The Gallic war after the first Punic war is presumably the invasion of 225 BC, ended at Telamon in Etruria. The identifications are the editor's.
+**History.** The Cimbri defeated Roman armies beyond the Alps (at Noreia in Noricum, 113 BC; at Arausio in Gaul, 105 BC) and were destroyed by Marius at Vercellae in 101 BC (*Dizionario di Storia* 2010d for the defeat in Noricum in 113 and the battle of Arausio, not for its year; *Dizionario di Storia* 2010j for Marius' victory at the Campi Raudii in 101; the names Noreia and Vercellae are the editor's). The Gallic war after the first Punic war is presumably the invasion of 225 BC, ended at Telamon in Etruria (Mori et al. 1937). The identifications are the editor's.
 
 **Cross-reference.** This counterfactual does not move Guicciardini: it supposes an impossible case, that whoever is routed at another's home, above all in a distant place, could so suddenly after the first rout have sent two new armies there, one after the other [[FG-CONS.2.12.02]].
 

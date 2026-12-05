@@ -5,6 +5,7 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-10-17, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D301, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+secondary_sources: "claude-opus-5-5, 2026-12-05 (fifth pass): Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); see apparatus/bibliography.md"
 ---
 
 ## NM-DISC.1.28.01
@@ -15,13 +16,13 @@ model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026
 
 **Argument.** The Roman half. From the expulsion of the kings to Sulla and Marius no citizen of Rome took its liberty away, and so there was no great cause to suspect citizens, and consequently none to offend them inconsiderately. The restriction to `alcuno suo cittadino` and the limits of the span carry the claim; they are where Guicciardini will press it.
 
-**History.** The span runs from 509 BC, on the traditional reckoning, to the civil wars of Sulla and Marius, which began with Sulla's march on Rome in 88 BC.
+**History.** The span runs from 509 BC, on the traditional reckoning, to the civil wars of Sulla and Marius, which began with Sulla's march on Rome in 88 BC (*Dizionario di Storia* 2011f for the traditional date; Levi 1936 for the march of 88, the first time an army was brought to take sides in arms in a struggle of factions; that the civil wars began with it is the editor's inference).
 
 ## NM-DISC.1.28.03
 
 **Argument.** The Athenian half. Athens lost its liberty to Pisistratus in its most flourishing time and under a deceit of goodness; once free again, remembering the injuries received and the past servitude, it became the sharpest avenger of the errors of its citizens, and of the shadow of errors. From this arose exile and death for excellent men, ostracism, and every other violence against the optimates. Machiavelli then reports a maxim of "these writers of civility", that peoples bite more fiercely after recovering liberty than after keeping it, and endorses it as most true; it is theirs, and it is attached to the Athenian case.
 
-**History.** Pisistratus held the tyranny, with two interruptions, from 561/60 to his death in 528/7 BC; his son Hippias kept it until 510. Ostracism, the vote by potsherds that sent a citizen away for ten years without a charge, came after the tyranny's fall; Aristides, Themistocles and Cimon were among those it exiled.
+**History.** Pisistratus held the tyranny, with two interruptions, from 561/60 to his death in 528/7 BC; his son Hippias kept it until 510 (*Dizionario di Storia* 2011d, which dates the seizure of power to 560, and *Dizionario di Storia* 2010h). Ostracism, the vote by potsherds that sent a citizen away for ten years without a charge, came after the tyranny's fall; Aristides, Themistocles and Cimon were among those it exiled (Arangio-Ruiz 1935 for the ten years, the measure's being no penalty, and its first use in 487; the names of the exiled are the editor's).
 
 ## NM-DISC.1.28.04
 

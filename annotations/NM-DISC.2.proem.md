@@ -5,6 +5,7 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-11-20, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D425, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+secondary_sources: "claude-opus-5-5, 2026-12-05 (fifth pass): Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); see apparatus/bibliography.md"
 ---
 
 ## NM-DISC.2.proem.01
@@ -27,7 +28,7 @@ model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026
 
 **Argument.** The general claim behind the turn, given as Machiavelli's judgment (`giudico`). The world has always been in one same way, with as much good as wicked in it; what varies is where the good and the wicked are. *Virtù* was placed in Assyria, then Media, then Persia, and came into Italy and to Rome; after the Roman empire no lasting empire held it together, but it is scattered among many nations where men lived virtuously, the Franks, the Turks, the Sultan, the peoples of Germany, and earlier the Saracen sect. In those provinces and sects, since Rome fell, there has been *virtù*, and some of it remains. The claim is about the world as a whole; it is the one Guicciardini answers.
 
-**History.** The succession of Assyria, Media and Persia before Rome recalls the old scheme of the world empires, carried from antiquity through the medieval chroniclers; Machiavelli names no source, and the comparison is the editor's. On the editor's identifications, the kingdom of the Franks is presumably Charlemagne's; the Turks are the Ottomans; the Sultan is presumably the Mamluk sultan of Egypt and Syria, whose state the Ottomans ended in 1517; the Saracen sect is the religion of the Arabs and those who carried it, from the conquests of the seventh century.
+**History.** The succession of Assyria, Media and Persia before Rome recalls the old scheme of the world empires, carried from antiquity through the medieval chroniclers (Vitti 1931 for the four successive world empires of Daniel 7; their carrying-on is the editor's); Machiavelli names no source, and the comparison is the editor's. On the editor's identifications, the kingdom of the Franks is presumably Charlemagne's; the Turks are the Ottomans; the Sultan is presumably the Mamluk sultan of Egypt and Syria, whose state the Ottomans ended in 1517 (*Dizionario di Storia* 2010i); the Saracen sect is the religion of the Arabs and those who carried it, from the conquests of the seventh century.
 
 **Cross-reference.** Guicciardini restates this paragraph as `tanto del buono in una età quanto in una altra`, leaving out the wicked, and does not accord with it [[FG-CONS.2.proem.01]]. On the editor's reading, Machiavelli's world keeps its good and wicked while their seat moves; Guicciardini's answer is that certain ages at times have more *virtù* or more vice universally, in all the world, or at least flourish more in an art or a discipline.
 

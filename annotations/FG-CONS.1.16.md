@@ -5,7 +5,7 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-10-11, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D228, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
-secondary_sources: "claude-opus-5-5, 2026-12-01: Dizionario Biografico citations in History notes; see apparatus/bibliography.md"
+secondary_sources: "claude-opus-5-5, 2026-12-01: Dizionario Biografico citations in History notes; 2026-12-05: fifth pass (claude-opus-5-5), Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); see apparatus/bibliography.md"
 ---
 
 ## FG-CONS.1.16.01
@@ -26,7 +26,7 @@ secondary_sources: "claude-opus-5-5, 2026-12-01: Dizionario Biografico citations
 
 **Argument.** The remedy is an order. A liberty newly acquired is hard to conserve, much harder for a people long in servitude; the best remedy is a tempered government, with vigour to put down whoever machinates against liberty, secure for those who wish to live well, not inclined to beat down the rich and powerful without cause, and easy in receiving the friends of the tyranny when their bearings or conditions give hope that they will not be enemies of liberty. It happens many times, he says, and "we have seen the experience of it in Florence", that when the government after a tyranny is reasonable, well ordered and secure for all, those who were able to do much with the tyrants content themselves within it, above all where the appetite of liberty is natural: having substance, as the favoured most often do, and having perhaps known the vexations of servitude from closer than others, they rest and enjoy their own once they find security and equal condition. Securing such men pacifies and unites a city; suspicion and harassment leave it no rest, whether they are kept in or driven out.
 
-**History.** The Florentine experience is most likely the republic of 1494–1512, which kept within it many who had served the Medici.
+**History.** The Florentine experience is most likely the republic of 1494–1512, which kept within it many who had served the Medici (Najemy 2014 for the republic, from the Medici's expulsion in November 1494 to the Balìa of 1512, and for the twenty *accoppiatori* named in December 1494, most of whom had sat in the Medicean Council of Seventy; the identification is the editor's).
 
 **Cross-reference.** This is the reply's answer to Machiavelli's partisan enemies, who, deprived of the capacity to avail themselves, "cannot live content" [[NM-DISC.1.16.03]]: received and secure, says Guicciardini, they "content themselves". Machiavelli's remedy against the same men was to secure oneself of them and kill the sons of Brutus [[NM-DISC.1.16.04]].
 

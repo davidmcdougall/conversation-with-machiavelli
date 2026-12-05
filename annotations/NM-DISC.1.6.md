@@ -5,7 +5,7 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "date not recorded, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
-secondary_sources: "claude-opus-5-5, 2026-12-04 (third pass): Dizionario Biografico, Enciclopedia machiavelliana and other Treccani citations in History notes; 2026-12-05: fourth pass, Treccani citations (Dizionario Biografico, Enciclopedia machiavelliana, Enciclopedia Italiana, Dizionario di Storia, Storia di Venezia, Storia della civiltà europea); see apparatus/bibliography.md"
+secondary_sources: "claude-opus-5-5, 2026-12-04 (third pass): Dizionario Biografico, Enciclopedia machiavelliana and other Treccani citations in History notes; 2026-12-05: fourth pass, Treccani citations (Dizionario Biografico, Enciclopedia machiavelliana, Enciclopedia Italiana, Dizionario di Storia, Storia di Venezia, Storia della civiltà europea); 2026-12-05: fifth pass (claude-opus-5-5), Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); see apparatus/bibliography.md"
 ---
 
 ## NM-DISC.1.6.01
@@ -26,7 +26,7 @@ secondary_sources: "claude-opus-5-5, 2026-12-04 (third pass): Dizionario Biograf
 
 **Argument.** Sparta second. A king and a narrow senate held it united because there were few inhabitants, strangers were kept out, and Lycurgus' laws made Sparta more equal in wealth and less equal in rank, so that the plebs, poor among the poor, did not covet the offices. The kings, set between the nobility and the people, protected the plebs from injury to secure their own dignity, and a plebs that did not fear did not desire rule. Two things, then: few citizens, and no strangers.
 
-**History.** The "narrow senate" is the *gerousia*, twenty-eight elders with the two kings. Sparta granted citizenship to outsiders almost never; its citizen body shrank over the classical period, which bears on the "weak foundation" Machiavelli finds in it (.05).
+**History.** The "narrow senate" is the *gerousia*, twenty-eight elders with the two kings (Momigliano et al. 1936). Sparta granted citizenship to outsiders almost never; its citizen body shrank over the classical period (Momigliano et al. 1936, who call the Spartiates a closed caste, opened with extreme parsimony, and give 8,000 men of arms in 480 and 700 in 242; "to outsiders" is the editor's), which bears on the "weak foundation" Machiavelli finds in it (.05).
 
 ## NM-DISC.1.6.04
 

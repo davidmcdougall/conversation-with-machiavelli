@@ -5,6 +5,7 @@ kinds: argument · history · cross-reference
 format: as annotations/FG-CONS.1.12.md
 cold_review: "2026-11-25, commentary reviewed by a separate reviewer (D507)"
 model: {drafting: "Claude Opus 5.5 (claude-opus-5-5), the session that drafted and committed this file", cold_review: "subagent of that session; model inherited from it, not separately recorded", revision: "claude-opus-5-5, 2026-11-26, review pass 3: who-read-what taken out of the notes"}  # DEC-011
+secondary_sources: "claude-opus-5-5, 2026-12-05 (fifth pass): Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); see apparatus/bibliography.md"
 ---
 
 ## FG-CONS.3.19.01
@@ -13,7 +14,7 @@ model: {drafting: "Claude Opus 5.5 (claude-opus-5-5), the session that drafted a
 
 His first distinction answers Machiavelli's (companions and subjects) with another: the nature of those governed. Some are of a mind so noble and generous that they go more willingly with pleasantness than with fear; others, full of a certain hardness, cannot be bent with sweetness, and it is required to subdue them and break them with asperity; and there is no doubt that one must accommodate oneself to these conditions. The saying of Frederick Barbarossa makes the point by nations: the Germans, arrogant and insolent, attributed sweetness rather to fear than to humanity, and must be punished severely; the Italians, more tractable and gentle, are made indignant rather than frightened by asperity, and must at times be pardoned. "Insolent" is Machiavelli's word for subjects who are not kept in check; in Barbarossa's saying, as Guicciardini reports it, insolence is a matter of nation and nature, not of station (the editor's reading).
 
-**History.** Frederick I, called Barbarossa, King of Germany and emperor (crowned 1155, died 1190), spent much of his reign in Italian campaigns against the Lombard cities and the papacy; "had long conversed in Italy", lived among and dealt with Italians, may refer to these (the editor's reading). No source for the saying attributed to him is traced here (the editor's note). The pairing of `Germani` and `Tedeschi`, the learned and the vernacular names, is Guicciardini's.
+**History.** Frederick I, called Barbarossa, King of Germany and emperor (crowned 1155, died 1190), spent much of his reign in Italian campaigns against the Lombard cities and the papacy (*Dizionario di Storia* 2010e); "had long conversed in Italy", lived among and dealt with Italians, may refer to these (the editor's reading). No source for the saying attributed to him is traced here (the editor's note). The pairing of `Germani` and `Tedeschi`, the learned and the vernacular names, is Guicciardini's.
 
 **Cross-reference.** Machiavelli had drawn his first appearance from a Roman case, Quinctius and Appius, and his distinction from the relation of governor to governed [[NM-DISC.3.19.01]], [[NM-DISC.3.19.02]]. The word "insolent" in Barbarossa's saying is Machiavelli's for subjects, who must be kept from becoming insolent [[NM-DISC.3.19.04]].
 

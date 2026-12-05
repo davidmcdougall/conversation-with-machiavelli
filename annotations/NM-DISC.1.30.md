@@ -5,13 +5,14 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-10-20, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D328, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
+secondary_sources: "claude-opus-5-5, 2026-12-05 (fifth pass): Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); see apparatus/bibliography.md"
 ---
 
 ## NM-DISC.1.30.01
 
 **Argument.** The chapter answers the question I.29 left: if suspicion is natural to princes, and ingratitude follows from it, what can be done? The rubric asks for four remedies, for the prince and the republic, and for the captain and the citizen they send. The prince's remedy removes the cause rather than the vice. If he goes on his expeditions himself, winning leaves the glory and the acquisition his; there is no captain's glory to suspect. If he does not go, the glory is another's, and he seems to himself unable to use the acquisition without extinguishing that glory; the chapter's next words, "and become ungrateful and unjust", hang loosely on the sentence, and the edition leaves them so. Machiavelli puts the cost in a sentence: the loss is greater than the gain.
 
-**History.** Machiavelli's three examples are classes, not persons: the Roman emperors "in the beginning", the Turk "in our times", and the virtuous of every time. He names no emperor. The Ottoman sultans of his day commanded their own campaigns; presumably Selim I, whom he calls the Grand Turk at I.1, who led the wars of 1514-17 against Persia and the Mamluks in person.
+**History.** Machiavelli's three examples are classes, not persons: the Roman emperors "in the beginning", the Turk "in our times", and the virtuous of every time. He names no emperor. The Ottoman sultans of his day commanded their own campaigns; presumably Selim I, whom he calls the Grand Turk at I.1, who led the wars of 1514-17 against Persia and the Mamluks in person (*Dizionario di Storia* 2011g for Chaldiran, 1514, and the conquest of Syria and Egypt, 1516–17; that the sultans commanded their own campaigns, and that Selim led his in person, are the editor's).
 
 ## NM-DISC.1.30.02
 

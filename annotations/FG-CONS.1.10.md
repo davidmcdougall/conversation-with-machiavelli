@@ -5,7 +5,7 @@ kinds: argument · history · cross-reference
 format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-10-07, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D197, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
-secondary_sources: "claude-opus-5-5, 2026-12-01: Dizionario Biografico citations in History notes; see apparatus/bibliography.md"
+secondary_sources: "claude-opus-5-5, 2026-12-01: Dizionario Biografico citations in History notes; 2026-12-05: fifth pass (claude-opus-5-5), Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); see apparatus/bibliography.md"
 ---
 
 ## FG-CONS.1.10.01
@@ -20,7 +20,7 @@ secondary_sources: "claude-opus-5-5, 2026-12-01: Dizionario Biografico citations
 
 **Argument.** The second case: the heir to a tyranny. He merits less blame for continuing in it than those who founded it, and would merit the more praise for leaving it, since he is less a debtor for a usurpation he did not commit. Very few or perhaps none have left it without necessity, and no marvel. He cannot know the glory of putting the fatherland in liberty, since, nourished in power, he judges power the supreme good; and besides, the danger can hold him back even if he had the will: a tyranny is hard to acquire and keep without many enmities, so to reduce himself to private, or leave his sons private, seems dangerous, peoples being ungrateful and new liberties commonly disordered. Sulla, who laid down a power he had seized himself, not inherited, is the rare example, and he could do it more securely because his faction kept the government, so that he lived secure and his acts and memory were kept after him.
 
-**History.** Sulla, dictator from 82/81 BC, gave up the dictatorship and retired to private life by 79, and died in 78; much of his legislation outlived him.
+**History.** Sulla, dictator from 82/81 BC, gave up the dictatorship and retired to private life by 79, and died in 78; much of his legislation outlived him (Levi 1936, who has him master of the state after the Colline Gate, 1 November 82, and lay down the dictatorship and return to private life at the end of 80; the year 81 and that much of his legislation outlived him are the editor's).
 
 **Cross-reference.** Machiavelli's argument was that security lay with the good, the tyrants living in danger [[NM-DISC.1.10.03]] [[NM-DISC.1.10.05]]; Guicciardini answers that for the tyrant's heir the danger lies in laying down. "To reduce oneself to private [station]" restates Machiavelli's "private station" [[NM-DISC.1.10.03]], and the heir's sons answer the emperors who succeeded by inheritance [[NM-DISC.1.10.06]].
 
@@ -28,7 +28,7 @@ secondary_sources: "claude-opus-5-5, 2026-12-01: Dizionario Biografico citations
 
 **Argument.** The third case: kings and princes legitimately created, as at Sparta and in early Rome, or made legitimate by time. Some with unbound authority yet govern justly and merit the name of good prince; but he does not know which have brought the kingdom to the perfection that ought to be, succession by choice rather than by inheritance. Where such an institution has existed, he believes some necessity has kept it more than the will of those who reigned, for the love of fathers for their sons is too great, and their wish to leave their house's memory illustrious not small.
 
-**History.** Sparta had two hereditary kings, of the Agiad and Eurypontid houses. Rome's kings after Romulus were chosen, after an interregnum, by the people with the senate's sanction.
+**History.** Sparta had two hereditary kings, of the Agiad and Eurypontid houses (Momigliano et al. 1936). Rome's kings after Romulus were chosen, after an interregnum, by the people with the senate's sanction.
 
 **Cross-reference.** Machiavelli's proof was the adoptive emperors from Nerva to Marcus [[NM-DISC.1.10.06]]; Guicciardini answers not with adoption but with election. The acts are distinct: he grants (`pure`), suspends (`non so`), and believes (`credo`). In his reply to I.2 his own design had the head of the government perpetual and `per elezione, non per successione`, and he faulted the Lacedaemonian kings as always of one family and by succession: here he does not know which king will choose what he himself prescribed, and where it has been chosen he credits necessity more than will.
 

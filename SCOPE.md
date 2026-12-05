@@ -255,7 +255,7 @@ v1.0 ships when every row below is done. The table is written by
 | Introduction (1,500–2,500 words, rewritten by David) | — | 2,433 words, status: draft |
 | PDF and EPUB | — | not built |
 | Zenodo DOI | — | none |
-| Bibliography, further reading, secondary literature | — | 74 entries, 74 not catalogue-checked |
+| Bibliography, further reading, secondary literature | — | 100 entries, 100 not catalogue-checked |
 <!-- /state:v1 -->
 
 1. All 39 pairs published.

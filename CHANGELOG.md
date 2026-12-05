@@ -137,6 +137,36 @@ dates. Per-unit text versions are in each unit's front matter.
   death (FG I.29), Guidobaldo's fortresses (FG II.24) and Venice's recovery
   after 1509 (Machiavelli I.6, FG II.19).
 
+### Secondary literature in the commentary: fifth pass (claude-opus-5-5, 2026-12-05)
+
+- Twenty-seven History notes in twenty-one pairs now cite 25 more
+  entries (a 26th is recorded as consulted and not cited), each read in
+  full online and checked by a separate reader (claude-opus-5-5): FG I.3,
+  I.4, I.10, I.16, I.39, III.19 and Machiavelli I.1, I.4, I.6, I.10, I.23, I.28,
+  I.29, I.30, I.49, I.58, II.proem, II.10, II.12, II.13, II.19, II.24, III.24.
+  Most are signed *Enciclopedia Italiana* articles (De Sanctis, Levi,
+  Momigliano, Costanzi, Arangio-Ruiz, Vitti) and *Dizionario di Storia*
+  entries, with one *Enciclopedia dell'Arte Antica* article, Najemy's
+  "Firenze" in the *Enciclopedia machiavelliana*, and a second Sodano
+  chapter in the *Storia della civiltà europea*. Gamberini 2000 and Ruggiero
+  2014 are cited for one more note each. Where an entry covers only part of
+  a sentence, the note says which part is the editor's.
+- The existing Sodano 2014 citation (Machiavelli II.19) is now Sodano 2014a.
+- Ruled by the editor before the pass: a modern BC date that only converts
+  the cited ancient author's own dating needs no modern source; the
+  classical citation is enough when the note says "traditional" or
+  "conventionally dated".
+- Entries that disagree with a note are recorded in the bibliography and
+  the notes are unchanged, pending rulings: Numa's choice by the senate
+  (FG I.10), Philip II's accession (Machiavelli II.13), the year of
+  Arausio (Machiavelli II.12) and the civil war of 88-87 (Machiavelli
+  III.24).
+- Not sourced: notes that report a textual
+  fact or supply nothing (FG I.39 .01, III.19 .02; Machiavelli I.39 .02,
+  I.40 .09 and others), and the Otto di Guardia (Machiavelli I.49 .05), for
+  which no reference entry was found.
+- Further reading: pre-checks added for Pocock 1975 and Phillips 1977.
+
 ### Secondary literature in the commentary: fourth pass (claude-opus-5-5, 2026-12-05)
 
 - Nineteen History notes in nine pairs (I.1, I.2, I.6, I.7, I.29, I.49,
