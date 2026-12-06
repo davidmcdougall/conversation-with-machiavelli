@@ -7,6 +7,9 @@ cold_review: "date not recorded, commentary reviewed by a separate reviewer (bac
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
 secondary_sources: "2026-12-05: sixth pass (claude-opus-5-5), Treccani citations (Dizionario di Storia); 2026-12-05: seventh pass (claude-opus-5-5), classical loci for claims marked as the editor's, cold-checked by a separate reader; see apparatus/bibliography.md"
 argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
+answers:  # D517: the Machiavelli paragraphs each paragraph answers, as the commentary argues; review pass 6, 2026-12-06, claude-opus-5-5
+  "01": ["01"]
+  "02": ["04"]
 ---
 
 ## FG-CONS.1.5.01

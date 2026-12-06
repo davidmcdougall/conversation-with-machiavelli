@@ -7,6 +7,12 @@ cold_review: "2026-10-11, commentary reviewed by a separate reviewer (backfilled
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
 secondary_sources: "claude-opus-5-5, 2026-12-01: Dizionario Biografico citations in History notes; 2026-12-05: fifth pass (claude-opus-5-5), Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); 2026-12-05: sixth pass (claude-opus-5-5), Treccani citations (Dizionario di Storia); 2026-12-05: seventh pass (claude-opus-5-5), classical loci for claims marked as the editor's, cold-checked by a separate reader; see apparatus/bibliography.md"
 argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
+answers:  # D517: the Machiavelli paragraphs each paragraph answers, as the commentary argues; review pass 6, 2026-12-06, claude-opus-5-5
+  "01": ["01", "02"]
+  "02": ["09"]
+  "03": ["03", "04", "08"]
+  "04": ["03", "04"]
+  "05": ["05", "07", "08"]
 ---
 
 ## FG-CONS.1.16.01

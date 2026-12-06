@@ -7,6 +7,13 @@ format: as annotations/NM-DISC.1.12.md
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
 secondary_sources: "claude-opus-5-5, 2026-12-04 (third pass): Dizionario Biografico, Enciclopedia machiavelliana and other Treccani citations in History notes; 2026-12-05: fourth pass, Treccani citations (Dizionario Biografico, Enciclopedia machiavelliana, Enciclopedia Italiana, Dizionario di Storia, Storia di Venezia, Storia della civiltà europea); 2026-12-05: sixth pass (claude-opus-5-5), Treccani citations (Enciclopedia Italiana); see apparatus/bibliography.md"
 argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
+cross_reference_added: "2026-12-06: review pass 6 (claude-opus-5-5), a Cross-reference note at .05, which had none"
+answers:  # D517: the Machiavelli paragraphs each paragraph answers, as the commentary argues; review pass 6, 2026-12-06, claude-opus-5-5
+  "01": ["05", "07"]
+  "02": ["08"]
+  "03": ["05"]
+  "04": ["05", "09"]
+  "05": ["06", "07"]
 ---
 
 ## FG-CONS.1.2.01
@@ -40,3 +47,5 @@ argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut t
 ## FG-CONS.1.2.05
 
 **Argument.** Held to what liberty needs, the people's share leaves the weight of the mixture with the senate, though Guicciardini presents it as the mixture Machiavelli described.
+
+**Cross-reference.** "The mixture of which mention is made in the Discourse" is Machiavelli's government that partakes of the principate, the optimates and the people [[NM-DISC.1.2.07]]. The ills Guicciardini finds in the people's government, instability and the appetite for new things, are close to the licence into which Machiavelli's popular state soon falls [[NM-DISC.1.2.06]].

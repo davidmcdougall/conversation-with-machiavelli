@@ -23,6 +23,9 @@ Four scripts.
   (5) every textual ruling has a footnote the reader sees (D230); (6) no
   process on reader pages: no pass, reader, collator, witness or record
   identifier, and every D- or O-number a link into `site/decisions.html`.
+  (7) each *Considerazioni* paragraph names, in `answers:` in its
+  annotation file, the *Discorsi* paragraphs it answers, and a note links
+  each pair of paragraphs (D517).
   Written from scratch, 2026-10-11; the predecessor's 1,155-line validator was
   not ported (SCOPE §6).
 - `checklinks` — every internal link and `#anchor` in `site/` resolves to a

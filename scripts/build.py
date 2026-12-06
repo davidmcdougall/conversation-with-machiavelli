@@ -203,7 +203,13 @@ def pair_sources(pair):
 # Front-matter fields that record provenance, not text. A commit whose changes to a
 # pair's files only add, remove or alter lines starting with these keys is not a
 # revision of anything a reader sees, and does not move the pair's "last revised" date.
-METADATA_KEYS = ("model:", "cold_review:")
+METADATA_KEYS = ("model:", "cold_review:", "answers:", "cross_reference_added:")
+# The entries of the `answers:` block (D517), which only restate the links the notes make.
+ANSWERS_ENTRY = re.compile(r'^  "[0-9a-z]+": \[')
+
+
+def _meta(line):
+    return line.startswith(METADATA_KEYS) or bool(ANSWERS_ENTRY.match(line))
 
 # Repository files that have moved. A commit that only rewrites references to an
 # old path as the new one is housekeeping, not a revision, and does not redate.
@@ -225,8 +231,8 @@ def last_text_revision(paths):
         diff = _git("show", "--format=", "--unified=0", sha, "--", *paths) or ""
         lines = [l for l in diff.splitlines()
                  if l[:1] in "+-" and not l.startswith(("+++ ", "--- "))]
-        removed = sorted(l[1:] for l in lines if l[0] == "-" and not l[1:].startswith(METADATA_KEYS))
-        added = sorted(l[1:] for l in lines if l[0] == "+" and not l[1:].startswith(METADATA_KEYS))
+        removed = sorted(l[1:] for l in lines if l[0] == "-" and not _meta(l[1:]))
+        added = sorted(l[1:] for l in lines if l[0] == "+" and not _meta(l[1:]))
         if not removed and not added:
             continue  # metadata only
         if removed == added:

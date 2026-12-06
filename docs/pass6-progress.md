@@ -23,8 +23,8 @@ in the Machiavelli paragraph's notes.
   whose Argument note names "the mixture Machiavelli described" without a
   link.
 - 17 of the 39 replies are a single paragraph, answering most or all of
-  the chapter (the notes link II.15 to all seven of Machiavelli's paragraphs, and II.proem to
-  all seven).
+  the chapter (the notes link II.15 and II.proem to all seven of
+  Machiavelli's paragraphs).
 - The mapping is many-to-many and does not keep Machiavelli's order: at
   I.16 the second paragraph answers Machiavelli's last, and the third to
   fifth go back to his third to eighth. Placing each reply paragraph in a
@@ -40,7 +40,7 @@ in the Machiavelli paragraph's notes.
 ## Batches
 
 - [x] 1. Pass 5 rulings recorded (review log, D516); this note.
-- [ ] 2. The mapping: an `answers:` block in the front matter of each
+- [x] 2. The mapping: an `answers:` block in the front matter of each
       Guicciardini annotation file; a Cross-reference note for I.2 .05;
       the rule as D517; validate check 7.
 - [ ] 3. The view: a side-by-side page for each pair, linked from the pair

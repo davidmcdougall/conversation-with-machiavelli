@@ -24,7 +24,9 @@ Each pairing rests on Guicciardini's own chapter heading. The heading
 establishes a chapter-level response relationship and nothing more: it does not
 assert agreement, textual dependency beyond the addressed chapter, or
 paragraph-level alignment. Paragraph alignment, where it is claimed at all,
-belongs to the annotation stage and must be argued per unit.
+belongs to the annotation stage and must be argued per unit. It is claimed in the
+`answers:` block of each Guicciardini annotation file, and only where the
+commentary links the two paragraphs (D517).
 
 The headings are attested in both witnesses. Canestrini 1857 (*Opere inedite*
 vol. 1, pp. 1–65) governs; Palmarocchi 1933, and the page-image-backed

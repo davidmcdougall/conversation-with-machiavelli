@@ -7,6 +7,8 @@ cold_review: "2026-11-25, commentary reviewed by a separate reviewer (D515)"
 model: {drafting: "claude-opus-5-5", cold_review: "claude-opus-5-5"}  # DEC-011
 secondary_sources: "2026-12-05: sixth pass (claude-opus-5-5), 'conventionally dated' wording under the DEC-013 ruling of 2026-12-05 and Treccani citations (Dizionario di Storia, Enciclopedia Italiana); see apparatus/bibliography.md"
 argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
+answers:  # D517: the Machiavelli paragraphs each paragraph answers, as the commentary argues; review pass 6, 2026-12-06, claude-opus-5-5
+  "01": ["01", "02", "04", "05", "06"]
 ---
 
 ## FG-CONS.3.24.01

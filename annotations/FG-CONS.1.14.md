@@ -6,6 +6,8 @@ kinds: argument · term · cross-reference
 format: as annotations/NM-DISC.1.12.md
 model: {drafting: "Claude Opus 5.5 (model of the session that first committed this file, 4f23a1b; drafting step not separately recorded)", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
 argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
+answers:  # D517: the Machiavelli paragraphs each paragraph answers, as the commentary argues; review pass 6, 2026-12-06, claude-opus-5-5
+  "01": ["02", "03", "05"]
 ---
 
 ## FG-CONS.1.14.01
