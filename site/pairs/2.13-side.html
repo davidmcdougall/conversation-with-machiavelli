@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>
+(function () {
+  var KEY = "cwm-lang", d = document.documentElement, v = "en";
+  try { v = localStorage.getItem(KEY) || "en"; } catch (e) {}
+  d.setAttribute("data-lang", v);
+  document.addEventListener("DOMContentLoaded", function () {
+    var bs = document.querySelectorAll("[data-set-lang]");
+    function sync() { bs.forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.setLang === d.getAttribute("data-lang"))); }); }
+    bs.forEach(function (b) { b.addEventListener("click", function () {
+      d.setAttribute("data-lang", b.dataset.setLang);
+      try { localStorage.setItem(KEY, b.dataset.setLang); } catch (e) {}
+      sync();
+    }); });
+    sync();
+  });
+})();
+</script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="That one comes from low to great fortune more with fraud than with force: Machiavelli&#x27;s chapter and Guicciardini&#x27;s reply, side by side.">
+<link rel="canonical" href="https://davidmcdougall.github.io/conversation-with-machiavelli/pairs/2.13-side.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='5' width='12' height='22' rx='1.5' fill='%233A5A6B'/%3E%3Crect x='17' y='5' width='12' height='22' rx='1.5' fill='%236E5A3C'/%3E%3C/svg%3E">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="A Conversation with Machiavelli">
+<meta property="og:title" content="That one comes from low to great fortune more with fraud than with force, side by side">
+<meta property="og:description" content="That one comes from low to great fortune more with fraud than with force: Machiavelli&#x27;s chapter and Guicciardini&#x27;s reply, side by side.">
+<meta property="og:url" content="https://davidmcdougall.github.io/conversation-with-machiavelli/pairs/2.13-side.html">
+<meta property="og:image" content="https://davidmcdougall.github.io/conversation-with-machiavelli/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A Conversation with Machiavelli: Guicciardini's Considerazioni on the Discorsi. Italian and English, facing.">
+<meta name="twitter:card" content="summary_large_image">
+<title>A Conversation with Machiavelli — That one comes from low to great fortune more with fraud than with force, side by side</title>
+<link rel="stylesheet" href="../fonts/fonts.css">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap">
+<div class="conv-page">
+
+  <header class="masthead">
+    <p class="eyebrow" data-pagefind-ignore><a href="../index.html">A Conversation with Machiavelli</a> · Pair 32 of 39 · Side by side</p>
+    <h1>That one comes from low to great fortune more with fraud than with force
+      <span class="sub">Discourses II.13, and Guicciardini&#x27;s reply</span></h1>
+    <p class="conv-lead">Machiavelli's chapter and Guicciardini's reply, each whole and in its own
+      order. Under each paragraph of the reply are the paragraphs of the chapter it answers: choose
+      one to bring it into view. On a wide screen the two stand side by side, and as you read down
+      the reply the chapter follows. The notes and the apparatus are on the
+      <a href="2.13.html">full page</a>, which each paragraph number opens.</p>
+    <nav data-pagefind-ignore class="pairnav"><a href="2.12-side.html">← Pair 2.12</a><a href="../index.html">All 39 pairs</a><a href="2.14-side.html">Pair 2.14 →</a></nav>
+  </header>
+
+  <div data-pagefind-ignore class="langbar" role="group" aria-label="Show which language">
+    <span class="lb-label">Show</span>
+    <button type="button" data-set-lang="en">English</button>
+    <button type="button" data-set-lang="it">Italian</button>
+    <button type="button" data-set-lang="both">Both</button>
+    <span class="tabs" role="group" aria-label="Show which text">
+      <button type="button" data-tab="nm">Machiavelli</button>
+      <button type="button" data-tab="fg">Guicciardini</button>
+    </span>
+    <a class="full" href="2.13.html">Full page with notes</a>
+  </div>
+
+  <div class="conv">
+    <section class="pane nm" aria-label="Machiavelli, the chapter">
+      <h2 class="pane-head">Machiavelli<span class="cite"><i>Discorsi</i> II.13</span></h2>
+        <article class="cp" id="c-NM-DISC.2.13.01" data-answered-by="FG-CONS.2.13.01">
+          <div class="cp-num"><a href="2.13.html#NM-DISC.2.13.01" title="This paragraph on the full page, with its notes">¶ 01</a></div>
+          <p class="it" lang="it">Io stimo essere cosa verissima che rado o non mai intervenga, che gli uomini di piccola fortuna vengano a gradi grandi, senza la forza e senza la fraude, purché quel grado, al quale altri è pervenuto, non ti sia o donato o lasciato per eredità. Né credo si trovi mai che la forza sola basti, ma si troverà bene che la fraude sola basterà; come chiaro vedrà colui che leggerà la vita di Filippo di Macedonia, quella di Agatocle siciliano, e di molti altri simili, che d&#x27;infima ovvero di bassa fortuna sono pervenuti o a Regno o ad Imperj grandissimi.</p>
+          <p class="en" lang="en">I esteem it to be a most true thing that it seldom or never befalls that men of small fortune come to great degrees without force and without fraud, provided that that degree at which one has arrived is not either donated or left to you by inheritance. Nor do I believe it is ever found that force alone is enough, but it will indeed be found that fraud alone will be enough; as he will clearly see who reads the life of Philip of Macedon, that of Agathocles the Sicilian, and of many others like them, who from lowest or else from low fortune have arrived either at <span class="supplied">[a]</span> kingdom or at most great empires.</p>
+          <p class="links">Answered by Guicciardini <a href="#c-FG-CONS.2.13.01" data-go>¶ 01</a></p>
+        </article>
+        <article class="cp" id="c-NM-DISC.2.13.02" data-answered-by="FG-CONS.2.13.01">
+          <div class="cp-num"><a href="2.13.html#NM-DISC.2.13.02" title="This paragraph on the full page, with its notes">¶ 02</a></div>
+          <p class="it" lang="it">Mostra Senofonte nella sua vita di Ciro questa necessità dello ingannare, considerato che la prima ispedizione che fa fare a Ciro contro il Re di Armenia è piena di fraude, e come con inganno e non con forza gli fa occupare il suo Regno. E non conchiude altro per tale azione, se non che ad un Principe che voglia fare gran cose, è necessario imparare a ingannare. Fagli oltra di questo ingannare Ciassare Re dei Medi, suo zio materno, in più modi, senza la quale fraude mostra che Ciro non poteva pervenire a quella grandezza che venne. Né credo che si trovi mai alcuno constituito in bassa fortuna, pervenuto a grande Imperio solo con la forza aperta e ingenuamente, ma sì bene solo con la fraude, come fece Giovanni Galeazzo per tor lo Stato e lo Imperio di Lombardia a messer Bernabò suo zio.</p>
+          <p class="en" lang="en">Xenophon in his life of Cyrus shows this necessity of deceiving, considering that the first expedition that he makes Cyrus make against the king of Armenia is full of fraud, and how with deceit and not with force he makes him occupy his kingdom. And he concludes nothing else from such a deed, except that for a prince who wishes to do great things it is necessary to learn to deceive. He makes him, beyond this, deceive Cyaxares, king of the Medes, his maternal uncle, in several ways, without which fraud he shows that Cyrus could not arrive at that greatness to which he came. Nor do I believe that anyone is ever found, constituted in low fortune, <span class="supplied">[who has]</span> arrived at great empire only with open force and ingenuously, but indeed only with fraud, as Giovanni Galeazzo did, to take away the state and the rule of Lombardy from messer Bernabò his uncle.</p>
+          <p class="links">Answered by Guicciardini <a href="#c-FG-CONS.2.13.01" data-go>¶ 01</a></p>
+        </article>
+        <article class="cp" id="c-NM-DISC.2.13.03" data-answered-by="FG-CONS.2.13.01">
+          <div class="cp-num"><a href="2.13.html#NM-DISC.2.13.03" title="This paragraph on the full page, with its notes">¶ 03</a></div>
+          <p class="it" lang="it">E quel che sono necessitati fare i Principi ne&#x27; principj degli augumenti loro, sono ancora necessitate a fare le Repubbliche, infino che le sieno diventate potenti, e che basti la forza sola. E perché Roma tenne in ogni parte, o per sorte o per elezione, tutt&#x27;i modi necessarj a venire a grandezza, non mancò ancora di questo. Né poté usare nel principio il maggior inganno, che pigliare il modo di sopra discorso da noi, di farsi compagni; perché sotto questo nome se gli fece servi, come furono i Latini, ed altri Popoli all&#x27;intorno. Perché prima si valse dell&#x27;armi loro in domare i Popoli convicini, e pigliare la riputazione dello Stato; dipoi domatili, venne in tanto augumento, che la poteva battere ciascuno. Ed i Latini non si avvidero mai di essere al tutto servi, se non poi che videro dare due rotte ai Sanniti, e costrettili ad accordo.</p>
+          <p class="en" lang="en">And what princes are necessitated to do in the beginnings of their augmentations, republics are also necessitated to do, until they have become powerful and force alone is enough. And because Rome held in every part, either by lot or by choice, all the ways necessary to come to greatness, it did not lack this either. Nor could it use in the beginning a greater deceit than to take the way discoursed of above by us, of making companions for itself; because under this name it made them its servants, as were the Latins, and other peoples round about. Because first it availed itself of their arms in subduing the neighbouring peoples, and taking the reputation of the state; afterwards, having subdued them, it came into such augmentation that it could beat each one. And the Latins never perceived that they were wholly servants, except after they saw two routs given to the Samnites, and them constrained to an accord.</p>
+          <p class="links">Answered by Guicciardini <a href="#c-FG-CONS.2.13.01" data-go>¶ 01</a></p>
+        </article>
+        <article class="cp" id="c-NM-DISC.2.13.04" data-answered-by="FG-CONS.2.13.01">
+          <div class="cp-num"><a href="2.13.html#NM-DISC.2.13.04" title="This paragraph on the full page, with its notes">¶ 04</a></div>
+          <p class="it" lang="it">La qual vittoria, come ella accrebbe gran riputazione ai Romani con i Principi longinqui, che mediante quella sentirono il nome romano e non l&#x27;armi, così generò invidia e sospetto in quelli che vedevano e sentivano l&#x27;armi, intra i quali furono i Latini. E tanto poté questa invidia e questo timore, che non solo i Latini, ma le colonie che essi avevano in Lazio, insieme con i Campani stati innanzi difesi, congiurarono contro al nome romano. E mossero questa guerra i Latini nel modo che si dice di sopra che si muovono la maggior parte delle guerre, assaltando non i Romani, ma difendendo i Sidicini contro ai Sanniti, a&#x27; quali i Sanniti facevano guerra con licenza de&#x27; Romani. E che sia vero che i Latini si movessero per avere conosciuto questo inganno, lo dimostra Tito Livio nella bocca di Annio Setino Pretore latino, il quale nel Consiglio loro disse queste parole: <i lang="la">Nam si etiam nunc sub umbra foederis aequi servitutem pati possumus, etc.</i></p>
+          <p class="en" lang="en">Which victory, as it increased great reputation for the Romans with the far-off princes, who by means of it felt the Roman name and not the arms, so generated envy and suspicion in those who saw and felt the arms, among whom were the Latins. And so much could this envy and this fear do, that not only the Latins, but the colonies which they had in Latium, together with the Campanians, before defended <span class="supplied">[by the Romans]</span>, conspired against the Roman name. And the Latins moved this war in the way that is said above that most wars are moved, assailing not the Romans, but defending the Sidicini against the Samnites, on whom the Samnites were making war with licence of the Romans. And that it is true that the Latins moved for having known this deceit, Livy demonstrates it in the mouth of Annius Setinus, Latin praetor, who in their council said these words: <i lang="la">Nam si etiam nunc sub umbra foederis aequi servitutem pati possumus, etc.</i></p>
+          <p class="links">Answered by Guicciardini <a href="#c-FG-CONS.2.13.01" data-go>¶ 01</a></p>
+        </article>
+        <article class="cp" id="c-NM-DISC.2.13.05" data-answered-by="FG-CONS.2.13.01">
+          <div class="cp-num"><a href="2.13.html#NM-DISC.2.13.05" title="This paragraph on the full page, with its notes">¶ 05</a></div>
+          <p class="it" lang="it">Vedesi pertanto i Romani nei primi augumenti loro non essere mancati etiam della fraude; la quale fu sempre necessaria ad usare a coloro che di piccoli principj vogliono a sublimi gradi salire, la quale è meno vituperevole quanto è più coperta, come fu questa de&#x27; Romani.</p>
+          <p class="en" lang="en">One sees, on that account, that the Romans in their first augmentations did not lack even fraud; which was always necessary to use for those who from small beginnings wish to climb to sublime degrees, which is the less vituperable the more it is covered, as was this of the Romans.</p>
+          <p class="links">Answered by Guicciardini <a href="#c-FG-CONS.2.13.01" data-go>¶ 01</a></p>
+        </article>
+    </section>
+    <section class="pane fg" aria-label="Guicciardini, the reply">
+      <h2 class="pane-head">Guicciardini<span class="cite"><i>Considerazioni</i> II.13</span></h2>
+        <article class="cp" id="c-FG-CONS.2.13.01" data-answers="NM-DISC.2.13.01 NM-DISC.2.13.02 NM-DISC.2.13.03 NM-DISC.2.13.04 NM-DISC.2.13.05">
+          <div class="cp-num"><a href="2.13.html#FG-CONS.2.13.01" title="This paragraph on the full page, with its notes">¶ 01</a></div>
+          <p class="it" lang="it">Se lo Scrittore chiama fraude ogni astuzia o dissimulazione che si usa e<span class="supplied">[ti]</span>am sanza dolo, può essere vera la conclusione sua, che la forza sola, non dico mai, che è vocabolo troppo resoluto, ma rarissime volte conduca gli uomini da bassa a grande fortuna. Ma se chiama fraude quella che è proprio fraude, cioè il mancamento di fede, o altro procedere doloso, credo si trovino molti ch<span class="supplied">[e]</span> hanno sanza fraude acquistato r<span class="supplied">[e]</span>gni e imperii grandissimi. Di questi fu Alessandro Magno, di questi Cesare, che di cittadino privato con altre arti che di fraude si condusse a tanta grandezza, scoprendo sempre la ambizione s<span class="supplied">[u]</span>a o lo appetito del dominare. Non ho ora fresca la memoria di Zenofonte, ma credo che instruisca Ciro di prudenza, d&#x27;industria, di simulazione o dissimulazione giuste, non di fraude. Né chiamo fraude se e&#x27; Romani fecion<span class="supplied">[o]</span> tali patti ai Latini ch<span class="supplied">[e]</span> potettono pazientemente tollerare lo imperio loro, il che non fu perché non si accorgessino insino dal principio, che, sotto ombra di confederazione, equale era servitù; ma il trovarsi impotenti, né essere trattati in modo che non avessino causa di desperarsi, gli fece aspettare insino a t<span class="supplied">[a]</span>nto, non dico che ebbono scoperto il fine de&#x27; Romani, il quale sarebbono stati bene grossi se non avessino cognosciuto da principio, ma che cresciuti di numero di uomini, e bene esperti di disciplina militare, ebbono speranza poter<span class="supplied">[e]</span> contendere del pari col populo romano. Fu anche prudenza quella de&#x27; Romani, non fraude, a trattare bene e&#x27; Latini; e credo sia verissimo che sanza simili industrie e prudenti modi di governarsi non solo rarissime volte si salga da bassa fortuna a alta, ma ancora difficilmente si conservi la grandezza. Ma, quanto alla fraude, può essere disputabile se sia sempre buono instrumento di pervenire alla grandezza; perché spesso con lo inganno si fanno di molti belli tratti, spesso anche l&#x27;avere nome di fraudolent<span class="supplied">[o]</span> toglie occasione di conseguire gli intenti suoi</p>
+          <p class="en" lang="en">If the Writer calls fraud every craft or dissimulation that is used even without guile, his conclusion can be true, that force alone, I do not say never, which is too resolute a word, but most rarely conducts men from low to great fortune. But if he calls fraud that which is properly fraud, that is, the failing of faith, or other guileful proceeding, I believe many are found who have without fraud acquired kingdoms and most great empires. Of these was Alexander the Great, of these Caesar, who from private citizen, with other arts than <span class="supplied">[those]</span> of fraud, conducted himself to such greatness, always uncovering his ambition or the appetite for dominating. I do not now have the memory of Xenophon fresh, but I believe that he instructs Cyrus in prudence, in industry, in just simulation or dissimulation, not in fraud. Nor do I call it fraud if the Romans made such pacts with the Latins that they could patiently tolerate their empire, which was not because they did not perceive from the very beginning that, under the shadow of confederation, <span class="supplied">[what was]</span> equal was servitude; but finding themselves impotent, and not being treated in such a way that they had cause to despair, made them wait until such time, I do not say that they had uncovered the end of the Romans, which they would have been very gross <span class="supplied">[men]</span> if they had not known from the beginning, but that, grown in number of men, and well expert in military discipline, they had hope to be able to contend on even <span class="supplied">[terms]</span> with the Roman people. It was also prudence, that of the Romans, not fraud, to treat the Latins well; and I believe it is most true that without like industries and prudent ways of governing oneself not only does one most rarely climb from low fortune to high, but also greatness is conserved with difficulty. But, as to fraud, it can be disputable whether it is always a good instrument for arriving at greatness; because often with deceit many fine strokes are made, often also having the name of <span class="supplied">[being]</span> fraudulent takes away the occasion of attaining his intents</p>
+          <p class="links">Answers Machiavelli <a href="#c-NM-DISC.2.13.01" data-go>¶ 01</a>, <a href="#c-NM-DISC.2.13.02" data-go>¶ 02</a>, <a href="#c-NM-DISC.2.13.03" data-go>¶ 03</a>, <a href="#c-NM-DISC.2.13.04" data-go>¶ 04</a>, <a href="#c-NM-DISC.2.13.05" data-go>¶ 05</a></p>
+        </article>
+    </section>
+  </div>
+
+    <nav data-pagefind-ignore class="pairnav pairnav-foot"><a href="2.12-side.html">← Pair 2.12</a><a href="../index.html">All 39 pairs</a><a href="2.14-side.html">Pair 2.14 →</a></nav>
+
+  <footer class="colophon" data-pagefind-ignore>
+
+    <div class="state">
+      <p><strong>Version 0.3 · 39 of 39 pairs published.</strong>
+        Which paragraphs of the chapter a reply paragraph answers is the editor's reading, argued in the
+        notes on the <a href="2.13.html">full page</a> (<a class="dref" href="../decisions.html#D517">D517</a>).</p>
+    </div>
+    <p class="licence-line">Italian text: <a rel="license" href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. English translation, notes and apparatus: <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, where rights subsist. Code: MIT.</p>
+    <p class="links"><a href="../introduction.html">Introduction</a><a href="../about.html">About this edition</a><a href="../glossary.html">Glossary</a><a href="../names.html">Names</a><a href="../latin.html">Latin words</a><a href="../decisions.html">Decision log</a><a href="../index.html#search">Search</a><a href="../about.html#licence">Licence</a><a href="https://github.com/davidmcdougall/conversation-with-machiavelli">Source and data on GitHub</a></p>
+  </footer>
+
+</div>
+<script>
+(function () {
+  var d = document.documentElement;
+  d.classList.add("js");
+  var conv = document.querySelector(".conv");
+  if (!conv) return;
+  var nmPane = conv.querySelector(".pane.nm"), fgPane = conv.querySelector(".pane.fg");
+  var narrow = window.matchMedia("(max-width: 760px)");
+  var smooth = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
+  var tabs = document.querySelectorAll("[data-tab]");
+  function setTab(t) {
+    conv.setAttribute("data-tab", t);
+    tabs.forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.tab === t)); });
+  }
+  setTab("nm");
+  tabs.forEach(function (b) { b.addEventListener("click", function () { setTab(b.dataset.tab); window.scrollTo(0, conv.offsetTop - 50); }); });
+  function ids(el, key) { return (el.getAttribute(key) || "").split(" ").filter(Boolean); }
+  function byId(id) { return document.getElementById("c-" + id); }
+  function select(fg) {
+    conv.querySelectorAll(".cp.sel, .cp.hl").forEach(function (e) { e.classList.remove("sel", "hl"); });
+    if (!fg) return;
+    fg.classList.add("sel");
+    ids(fg, "data-answers").forEach(function (id) { var e = byId(id); if (e) e.classList.add("hl"); });
+  }
+  function bring(el) {
+    var pane = el.closest(".pane");
+    if (narrow.matches) {
+      setTab(pane === fgPane ? "fg" : "nm");
+      el.scrollIntoView({ behavior: smooth, block: "start" });
+    } else {
+      pane.scrollTo({ top: el.offsetTop - 44, behavior: smooth });
+    }
+  }
+  conv.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("a[data-go]");
+    if (!a) return;
+    var el = document.getElementById(a.getAttribute("href").slice(1));
+    if (!el) return;
+    e.preventDefault();
+    lock = Date.now() + 1200;   // a chosen link wins over the follow below
+    var from = a.closest(".cp");
+    if (from.closest(".pane") === fgPane) select(from);
+    else if (el.closest(".pane") === fgPane) select(el);
+    bring(el);
+    history.replaceState(null, "", "#" + el.id);
+  });
+  // Reading the reply on a wide screen: when a new paragraph of it reaches the
+  // top of its pane, the chapter brings the first paragraph it answers into view.
+  var current = null, ticking = false, lock = 0;
+  fgPane.addEventListener("scroll", function () {
+    if (ticking || narrow.matches) return;
+    ticking = true;
+    requestAnimationFrame(function () {
+      ticking = false;
+      var top = fgPane.getBoundingClientRect().top + 60, pick = null;
+      fgPane.querySelectorAll(".cp").forEach(function (c) { if (!pick && c.getBoundingClientRect().bottom > top) pick = c; });
+      if (!pick || pick === current) return;
+      current = pick;
+      if (Date.now() < lock) return;
+      select(pick);
+      var first = byId(ids(pick, "data-answers")[0]);
+      if (first) nmPane.scrollTo({ top: first.offsetTop - 44, behavior: smooth });
+    });
+  }, { passive: true });
+  var start = location.hash && document.getElementById(location.hash.slice(1));
+  if (start && start.classList.contains("cp")) {
+    if (start.closest(".pane") === fgPane) { select(start); current = start; }
+    bring(start);
+    var first = start.closest(".pane") === fgPane && byId(ids(start, "data-answers")[0]);
+    if (first && !narrow.matches) nmPane.scrollTo({ top: first.offsetTop - 44 });
+  } else {
+    current = fgPane.querySelector(".cp");
+    select(current);
+  }
+})();
+</script>
+</div>
+</body>
+</html>

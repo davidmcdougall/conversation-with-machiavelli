@@ -1354,6 +1354,7 @@ a.aref { color: inherit; text-decoration: underline; text-decoration-color: var(
 .jump { font-family: var(--sans); font-size: 13px; margin: 16px 0 0; }
 .jump a { color: var(--ink); text-decoration-color: var(--ink-faint); text-underline-offset: 3px; }
 .work-head .jump { margin: 0 0 0 auto; align-self: center; }
+.jump .side { margin-left: 22px; }
 .work { scroll-margin-top: 12px; }
 
 /* ---- colophon ---- */
@@ -1476,6 +1477,67 @@ a.tag-theme:hover, a.tag-theme:focus { color: var(--ink); border-color: var(--in
   .toc-row .dated { text-align: left; }
   .app-variants, .app-notes { columns: 1; }
 }
+/* ---- side by side (review pass 6, D517): Machiavelli's chapter and
+   Guicciardini's reply in two panes, each whole and in its own order;
+   a reply paragraph brings the paragraphs it answers into view ---- */
+.conv-page .masthead { padding-block: 34px 18px; }
+.conv-page h1 { font-size: clamp(24px, 3.4vw, 32px); }
+.conv-lead { font-family: var(--sans); font-size: 14px; line-height: 1.55; color: var(--ink-muted);
+  max-width: 78ch; margin: 10px 0 0; }
+.conv-page .langbar {
+  display: flex; align-items: center; gap: 6px; flex-wrap: wrap; position: sticky; top: 0; z-index: 5;
+  margin: 0 -20px; padding: 9px 20px; background: var(--paper);
+  border-bottom: 1px solid var(--rule); font-family: var(--sans); font-size: 12.5px;
+}
+.conv-page .langbar .lb-label { color: var(--ink-faint); margin-right: 4px; font-size: 11px;
+  font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
+.conv-page .langbar button {
+  font: inherit; color: var(--ink-muted); background: transparent; cursor: pointer;
+  border: 1px solid var(--rule); border-radius: 2px; padding: 5px 11px;
+}
+.conv-page .langbar button[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.conv-page .langbar .tabs { display: none; margin-left: auto; gap: 6px; }
+.conv-page .langbar .full { margin-left: auto; color: var(--ink-muted); }
+.conv {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 0;
+  height: calc(100vh - 52px); height: calc(100dvh - 52px); min-height: 420px;
+  border-bottom: 1px solid var(--rule);
+}
+.pane { overflow-y: auto; overscroll-behavior: contain; position: relative; padding: 0 22px 40vh; }
+.pane.nm { border-right: 1px solid var(--rule); padding-left: 0; }
+.pane.fg { padding-right: 0; }
+.pane-head { position: sticky; top: 0; z-index: 2; background: var(--paper); margin: 0;
+  padding: 14px 0 9px; border-bottom: 1px solid var(--rule-faint);
+  font-family: var(--sans); font-size: 12px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
+.pane.nm .pane-head { color: var(--nm); }
+.pane.fg .pane-head { color: var(--fg); }
+.pane-head .cite { font-weight: 400; letter-spacing: 0; text-transform: none; color: var(--ink-faint); margin-left: 8px; font-size: 12.5px; }
+.cp { padding: 16px 12px 16px 14px; border-left: 3px solid transparent; scroll-margin-top: 48px;
+  transition: background-color .25s, border-color .25s; }
+.cp + .cp { border-top: 1px solid var(--rule-faint); }
+.cp .cp-num { font-family: var(--sans); font-size: 11.5px; font-weight: 600; margin-bottom: 6px; }
+.cp .cp-num a { color: var(--ink-faint); text-decoration: none; }
+.cp .cp-num a:hover, .cp .cp-num a:focus { color: var(--ink); text-decoration: underline; }
+.cp p { margin: 0; }
+html[data-lang="both"] .cp .it + .en { margin-top: 12px; padding-top: 12px; border-top: 1px dotted var(--rule); }
+html[data-lang="en"] .cp .it, html[data-lang="it"] .cp .en { display: none; }
+.cp .links { font-family: var(--sans); font-size: 13px; color: var(--ink-muted); margin-top: 10px; }
+.cp .links a { color: var(--ink); text-underline-offset: 2px; text-decoration-color: var(--ink-faint); }
+.pane.nm .cp.hl { background: var(--paper-sunk); border-left-color: var(--nm); }
+.pane.fg .cp.sel { background: var(--paper-sunk); border-left-color: var(--fg); }
+.cp:target { background: var(--paper-sunk); }
+@media (prefers-reduced-motion: reduce) { .cp { transition: none; } }
+@media (max-width: 760px) {
+  .conv { display: block; height: auto; min-height: 0; border-bottom: 0; }
+  .pane, .pane.nm, .pane.fg { overflow: visible; padding: 0 0 24px; border-right: 0; }
+  .conv-page .langbar { position: static; }
+  .conv-page .langbar .lb-label { display: none; }
+  .pane-head { position: static; }
+  .cp { padding-inline: 10px 4px; scroll-margin-top: 12px; }
+  html.js .conv-page .langbar .tabs { display: flex; }
+  html.js .conv-page .langbar .full { display: none; }
+  html.js .conv[data-tab="nm"] .pane.fg, html.js .conv[data-tab="fg"] .pane.nm { display: none; }
+}
 </style>'''
 
 # The edition's standing statement (what it is, the title, method, licence) is
@@ -1491,6 +1553,11 @@ ABOUT = '''    <h2>What this is</h2>
         <p>Machiavelli's chapters are given from the Milan edition of 1824 because a complete scan of it is
           freely available and legible. A future edition may rely on the first printing, Blado's (Rome, 1531).
           Guicciardini's replies are given from their first printing, Canestrini's of 1857.</p>
+        <p>Each pair can be read on one page, the chapter and then the reply, with the notes and the
+          apparatus; or side by side, the chapter and the reply in two columns, each whole and in its own
+          order. Side by side, each paragraph of the reply names the paragraphs of the chapter it answers.
+          That pairing is the editor's reading, argued in the notes, and is listed only where a note links
+          the two paragraphs (<a class="dref" href="decisions.html#D517">D517</a>).</p>
         <p>The <i>Considerazioni</i> are unrevised working notes, and they are unfinished. Guicciardini wrote
           thirty-nine replies. His autograph manuscript sets out twenty more chapter numbers, each followed
           by blank pages he never filled: Book I, 17, 18, 35 and 36; Book II, 2, 4, 16, 17, 18, 21 and 32;
@@ -1843,7 +1910,8 @@ def build_pair(pair, published):
       </div>
     </div>
 {pairnav_html(published, pair)}
-    <p class="jump"><a href="#reply">Go to Guicciardini's reply ↓</a></p>
+    <p class="jump"><a href="#reply">Go to Guicciardini's reply ↓</a>
+      <a class="side" href="{side_href(pair)}">Read the chapter and the reply side by side →</a></p>
   </header>
 
   <div class="langbar" role="group" aria-label="Show which language">
@@ -1934,6 +2002,225 @@ def build_pair(pair, published):
              jsonld=pair_jsonld(SITE_URL + f"pairs/{pair}.html", summary_plain(title), nm_id, fg_id)), encoding="utf-8")
     print(f"site/pairs/{pair}.html", (pairs_dir / f"{pair}.html").stat().st_size, "bytes")
     print("paragraphs:", len(nm_it), "NM /", len(fg_it), "FG — alignment check passed")
+
+
+# ---------------------------------------------------------------------------
+# Side by side (review pass 6, D517)
+# ---------------------------------------------------------------------------
+
+def answers_map(fg_id):
+    """{FG paragraph id: [NM paragraph ids]} from the `answers:` block of the
+    Guicciardini annotation file (D517); scripts/validate check 7 holds it to
+    the notes."""
+    import yaml
+    t = (ROOT / f"annotations/{fg_id}.md").read_text(encoding="utf-8")
+    m = re.match(r'^---\n(.*?)\n---\n', t, re.S)
+    raw = (yaml.safe_load(m.group(1)) or {}).get("answers") or {} if m else {}
+    pair = fg_id.split(".", 1)[1]
+    return {f"{fg_id}.{f}": [f"NM-DISC.{pair}.{n}" for n in ns] for f, ns in raw.items()}
+
+
+def side_href(pair):
+    return f"{pair}-side.html"
+
+
+def para_num(pid):
+    return "¶ " + pid.rsplit(".", 1)[1]
+
+
+def conv_links(label, targets, who):
+    if not targets:
+        return ""
+    links = ", ".join(f'<a href="#c-{t}" data-go>{para_num(t)}</a>' for t in targets)
+    return f'\n          <p class="links">{label} {who} {links}</p>'
+
+
+def conv_paras(unit_id, it, en, notes_raw, pair, links):
+    out = []
+    for i in para_order(it):
+        attr, label, targets, who = links(i)
+        out.append(
+            f'''        <article class="cp" id="c-{i}"{attr}>
+          <div class="cp-num"><a href="{pair}.html#{i}" title="This paragraph on the full page, with its notes">{para_num(i)}</a></div>
+          <p class="it" lang="it">{marked(it[i], [])}</p>
+          <p class="en" lang="en">{emphasized(en[i], notes_raw)}</p>{conv_links(label, targets, who)}
+        </article>''')
+    return "\n".join(out)
+
+
+CONV_SCRIPT = """<script>
+(function () {
+  var d = document.documentElement;
+  d.classList.add("js");
+  var conv = document.querySelector(".conv");
+  if (!conv) return;
+  var nmPane = conv.querySelector(".pane.nm"), fgPane = conv.querySelector(".pane.fg");
+  var narrow = window.matchMedia("(max-width: 760px)");
+  var smooth = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
+  var tabs = document.querySelectorAll("[data-tab]");
+  function setTab(t) {
+    conv.setAttribute("data-tab", t);
+    tabs.forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.tab === t)); });
+  }
+  setTab("nm");
+  tabs.forEach(function (b) { b.addEventListener("click", function () { setTab(b.dataset.tab); window.scrollTo(0, conv.offsetTop - 50); }); });
+  function ids(el, key) { return (el.getAttribute(key) || "").split(" ").filter(Boolean); }
+  function byId(id) { return document.getElementById("c-" + id); }
+  function select(fg) {
+    conv.querySelectorAll(".cp.sel, .cp.hl").forEach(function (e) { e.classList.remove("sel", "hl"); });
+    if (!fg) return;
+    fg.classList.add("sel");
+    ids(fg, "data-answers").forEach(function (id) { var e = byId(id); if (e) e.classList.add("hl"); });
+  }
+  function bring(el) {
+    var pane = el.closest(".pane");
+    if (narrow.matches) {
+      setTab(pane === fgPane ? "fg" : "nm");
+      el.scrollIntoView({ behavior: smooth, block: "start" });
+    } else {
+      pane.scrollTo({ top: el.offsetTop - 44, behavior: smooth });
+    }
+  }
+  conv.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("a[data-go]");
+    if (!a) return;
+    var el = document.getElementById(a.getAttribute("href").slice(1));
+    if (!el) return;
+    e.preventDefault();
+    lock = Date.now() + 1200;   // a chosen link wins over the follow below
+    var from = a.closest(".cp");
+    if (from.closest(".pane") === fgPane) select(from);
+    else if (el.closest(".pane") === fgPane) select(el);
+    bring(el);
+    history.replaceState(null, "", "#" + el.id);
+  });
+  // Reading the reply on a wide screen: when a new paragraph of it reaches the
+  // top of its pane, the chapter brings the first paragraph it answers into view.
+  var current = null, ticking = false, lock = 0;
+  fgPane.addEventListener("scroll", function () {
+    if (ticking || narrow.matches) return;
+    ticking = true;
+    requestAnimationFrame(function () {
+      ticking = false;
+      var top = fgPane.getBoundingClientRect().top + 60, pick = null;
+      fgPane.querySelectorAll(".cp").forEach(function (c) { if (!pick && c.getBoundingClientRect().bottom > top) pick = c; });
+      if (!pick || pick === current) return;
+      current = pick;
+      if (Date.now() < lock) return;
+      select(pick);
+      var first = byId(ids(pick, "data-answers")[0]);
+      if (first) nmPane.scrollTo({ top: first.offsetTop - 44, behavior: smooth });
+    });
+  }, { passive: true });
+  var start = location.hash && document.getElementById(location.hash.slice(1));
+  if (start && start.classList.contains("cp")) {
+    if (start.closest(".pane") === fgPane) { select(start); current = start; }
+    bring(start);
+    var first = start.closest(".pane") === fgPane && byId(ids(start, "data-answers")[0]);
+    if (first && !narrow.matches) nmPane.scrollTo({ top: first.offsetTop - 44 });
+  } else {
+    current = fgPane.querySelector(".cp");
+    select(current);
+  }
+})();
+</script>"""
+
+
+def sidenav_html(published, current_pair, index_href="../index.html"):
+    return (pairnav_html(published, current_pair, index_href)
+            .replace('.html">← Pair', '-side.html">← Pair').replace('.html">Pair ', '-side.html">Pair '))
+
+
+def build_side(pair, published):
+    """pairs/<pair>-side.html: Machiavelli's chapter and Guicciardini's reply in
+    two panes, each whole and in its own order. Each reply paragraph names the
+    paragraphs of the chapter it answers (D517) and brings them into view;
+    each chapter paragraph names the reply paragraphs that answer it. Notes
+    and apparatus stay on the full page, which every paragraph number opens."""
+    nm_id, fg_id = f"NM-DISC.{pair}", f"FG-CONS.{pair}"
+    nm_it_m, nm_it = parse_corpus(nm_id, "NM-DISC")
+    fg_it_m, fg_it = parse_corpus(fg_id, "FG-CONS")
+    nm_en_m, nm_en, nm_notes_raw = parse_translation(nm_id, "NM-DISC")
+    fg_en_m, fg_en, fg_notes_raw = parse_translation(fg_id, "FG-CONS")
+    answers = answers_map(fg_id)
+    assert set(answers) == set(fg_it), f"annotations/{fg_id}.md: answers: does not cover the unit's paragraphs"
+    answered_by = {}
+    for f in para_order(answers):
+        for n in answers[f]:
+            answered_by.setdefault(n, []).append(f)
+
+    rows = pairing_map()
+    row = next((r for r in rows if r["nm"] == nm_id), None)
+    eyebrow = f"Pair {row['n']} of {len(rows)}" if row else pair
+    title = page_title(nm_en_m, fg_en_m)
+    full = f"{pair}.html"
+
+    nm_html = conv_paras(nm_id, nm_it, nm_en, nm_notes_raw, pair, lambda i: (
+        f' data-answered-by="{" ".join(answered_by.get(i, []))}"' if i in answered_by else "",
+        "Answered by", answered_by.get(i, []), "Guicciardini"))
+    fg_html = conv_paras(fg_id, fg_it, fg_en, fg_notes_raw, pair, lambda i: (
+        f' data-answers="{" ".join(answers[i])}"', "Answers", answers[i], "Machiavelli"))
+
+    CONTENT = f'''<title>A Conversation with Machiavelli — {html.escape(summary_plain(title))}, side by side</title>
+{style("../")}
+
+<div class="wrap">
+<div class="conv-page">
+
+  <header class="masthead">
+    <p class="eyebrow"><a href="../index.html">A Conversation with Machiavelli</a> · {eyebrow} · Side by side</p>
+    <h1>{summary_html(title)}
+      <span class="sub">{html.escape(sub_label(pair))}</span></h1>
+    <p class="conv-lead">Machiavelli's chapter and Guicciardini's reply, each whole and in its own
+      order. Under each paragraph of the reply are the paragraphs of the chapter it answers: choose
+      one to bring it into view. On a wide screen the two stand side by side, and as you read down
+      the reply the chapter follows. The notes and the apparatus are on the
+      <a href="{full}">full page</a>, which each paragraph number opens.</p>
+{sidenav_html(published, pair)}
+  </header>
+
+  <div class="langbar" role="group" aria-label="Show which language">
+    <span class="lb-label">Show</span>
+    <button type="button" data-set-lang="en">English</button>
+    <button type="button" data-set-lang="it">Italian</button>
+    <button type="button" data-set-lang="both">Both</button>
+    <span class="tabs" role="group" aria-label="Show which text">
+      <button type="button" data-tab="nm">Machiavelli</button>
+      <button type="button" data-tab="fg">Guicciardini</button>
+    </span>
+    <a class="full" href="{full}">Full page with notes</a>
+  </div>
+
+  <div class="conv">
+    <section class="pane nm" aria-label="Machiavelli, the chapter">
+      <h2 class="pane-head">Machiavelli<span class="cite">{reader_ref(nm_id)}</span></h2>
+{nm_html}
+    </section>
+    <section class="pane fg" aria-label="Guicciardini, the reply">
+      <h2 class="pane-head">Guicciardini<span class="cite">{reader_ref(fg_id)}</span></h2>
+{fg_html}
+    </section>
+  </div>
+
+{sidenav_html(published, pair).replace('class="pairnav"', 'class="pairnav pairnav-foot"')}
+
+{COLOPHON.format(about="../about.html", dlog="../decisions.html", root="../", state=f"""
+    <div class="state">
+      <p><strong>Version {edition_version()} · {len(published)} of {len(rows)} pairs published.</strong>
+        Which paragraphs of the chapter a reply paragraph answers is the editor's reading, argued in the
+        notes on the <a href="{full}">full page</a> (<a class="dref" href="../decisions.html#D517">D517</a>).</p>
+    </div>""")}
+
+</div>
+{CONV_SCRIPT}
+</div>'''
+
+    pairs_dir = ROOT / "site/pairs"
+    path = pairs_dir / side_href(pair)
+    path.write_text(
+        wrap(CONTENT, f"{summary_plain(title)}: Machiavelli's chapter and Guicciardini's reply, side by side.",
+             f"pairs/{side_href(pair)}", summary_plain(title) + ", side by side", search=False),
+        encoding="utf-8")
 
 
 # ---------------------------------------------------------------------------
@@ -2129,6 +2416,10 @@ def build_data(published):
             assert set(it) == set(en), f"{unit}: paragraph ids differ"
             paras = [{"id": pid, "it": it[pid], "en": en[pid], "url": f"{url}#{pid}"}
                      for pid in para_order(it)]
+            if work == "FG-CONS":   # the chapter paragraphs each answers (D517)
+                amap = answers_map(unit)
+                for para in paras:
+                    para["answers"] = amap[para["id"]]
             u = {
                 "unit": unit,
                 "author": WORKS[work]["author"],
@@ -2162,8 +2453,9 @@ def build_data(published):
         },
         "conventions": ("Text keeps the edition's inline marks: *asterisks* for italics; "
                         "[square brackets] for words supplied by the editor (Italian) or the "
-                        "translator (English). Notes, variants and commentary are on the site and "
-                        "in the repository, not in this file."),
+                        "translator (English). Each Considerazioni paragraph lists under `answers` the "
+                        "Discorsi paragraphs it answers, as the commentary argues (D517). Notes, variants "
+                        "and commentary are on the site and in the repository, not in this file."),
         "pairs_published": len(published),
         "pairs_total": len(pairing_map()),
         "pairs": pairs_out,
@@ -2635,6 +2927,7 @@ def main():
     elif args.all:
         for row in published:
             build_pair(row["pair"], published)
+            build_side(row["pair"], published)
     elif args.pair:
         if args.pair not in [p["pair"] for p in published]:
             available = ", ".join(p["pair"] for p in published) or "none"
@@ -2644,11 +2937,13 @@ def main():
                 f"Published pairs: {available}"
             )
         build_pair(args.pair, published)
+        build_side(args.pair, published)
         import contextlib, io
         with contextlib.redirect_stdout(io.StringIO()):
             for row in published:
                 if row["pair"] != args.pair:
                     build_pair(row["pair"], published)
+                    build_side(row["pair"], published)
         print(f"refreshed the other {len(published) - 1} published pairs")
     else:
         ap.error('give a pair id (e.g. "1.12"), or --all')

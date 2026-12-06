@@ -239,6 +239,7 @@ a.aref { color: inherit; text-decoration: underline; text-decoration-color: var(
 .jump { font-family: var(--sans); font-size: 13px; margin: 16px 0 0; }
 .jump a { color: var(--ink); text-decoration-color: var(--ink-faint); text-underline-offset: 3px; }
 .work-head .jump { margin: 0 0 0 auto; align-self: center; }
+.jump .side { margin-left: 22px; }
 .work { scroll-margin-top: 12px; }
 
 /* ---- colophon ---- */
@@ -360,4 +361,65 @@ a.tag-theme:hover, a.tag-theme:focus { color: var(--ink); border-color: var(--in
   .toc-row { grid-template-columns: 1fr; gap: 4px; }
   .toc-row .dated { text-align: left; }
   .app-variants, .app-notes { columns: 1; }
+}
+/* ---- side by side (review pass 6, D517): Machiavelli's chapter and
+   Guicciardini's reply in two panes, each whole and in its own order;
+   a reply paragraph brings the paragraphs it answers into view ---- */
+.conv-page .masthead { padding-block: 34px 18px; }
+.conv-page h1 { font-size: clamp(24px, 3.4vw, 32px); }
+.conv-lead { font-family: var(--sans); font-size: 14px; line-height: 1.55; color: var(--ink-muted);
+  max-width: 78ch; margin: 10px 0 0; }
+.conv-page .langbar {
+  display: flex; align-items: center; gap: 6px; flex-wrap: wrap; position: sticky; top: 0; z-index: 5;
+  margin: 0 -20px; padding: 9px 20px; background: var(--paper);
+  border-bottom: 1px solid var(--rule); font-family: var(--sans); font-size: 12.5px;
+}
+.conv-page .langbar .lb-label { color: var(--ink-faint); margin-right: 4px; font-size: 11px;
+  font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
+.conv-page .langbar button {
+  font: inherit; color: var(--ink-muted); background: transparent; cursor: pointer;
+  border: 1px solid var(--rule); border-radius: 2px; padding: 5px 11px;
+}
+.conv-page .langbar button[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.conv-page .langbar .tabs { display: none; margin-left: auto; gap: 6px; }
+.conv-page .langbar .full { margin-left: auto; color: var(--ink-muted); }
+.conv {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 0;
+  height: calc(100vh - 52px); height: calc(100dvh - 52px); min-height: 420px;
+  border-bottom: 1px solid var(--rule);
+}
+.pane { overflow-y: auto; overscroll-behavior: contain; position: relative; padding: 0 22px 40vh; }
+.pane.nm { border-right: 1px solid var(--rule); padding-left: 0; }
+.pane.fg { padding-right: 0; }
+.pane-head { position: sticky; top: 0; z-index: 2; background: var(--paper); margin: 0;
+  padding: 14px 0 9px; border-bottom: 1px solid var(--rule-faint);
+  font-family: var(--sans); font-size: 12px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
+.pane.nm .pane-head { color: var(--nm); }
+.pane.fg .pane-head { color: var(--fg); }
+.pane-head .cite { font-weight: 400; letter-spacing: 0; text-transform: none; color: var(--ink-faint); margin-left: 8px; font-size: 12.5px; }
+.cp { padding: 16px 12px 16px 14px; border-left: 3px solid transparent; scroll-margin-top: 48px;
+  transition: background-color .25s, border-color .25s; }
+.cp + .cp { border-top: 1px solid var(--rule-faint); }
+.cp .cp-num { font-family: var(--sans); font-size: 11.5px; font-weight: 600; margin-bottom: 6px; }
+.cp .cp-num a { color: var(--ink-faint); text-decoration: none; }
+.cp .cp-num a:hover, .cp .cp-num a:focus { color: var(--ink); text-decoration: underline; }
+.cp p { margin: 0; }
+html[data-lang="both"] .cp .it + .en { margin-top: 12px; padding-top: 12px; border-top: 1px dotted var(--rule); }
+html[data-lang="en"] .cp .it, html[data-lang="it"] .cp .en { display: none; }
+.cp .links { font-family: var(--sans); font-size: 13px; color: var(--ink-muted); margin-top: 10px; }
+.cp .links a { color: var(--ink); text-underline-offset: 2px; text-decoration-color: var(--ink-faint); }
+.pane.nm .cp.hl { background: var(--paper-sunk); border-left-color: var(--nm); }
+.pane.fg .cp.sel { background: var(--paper-sunk); border-left-color: var(--fg); }
+.cp:target { background: var(--paper-sunk); }
+@media (prefers-reduced-motion: reduce) { .cp { transition: none; } }
+@media (max-width: 760px) {
+  .conv { display: block; height: auto; min-height: 0; border-bottom: 0; }
+  .pane, .pane.nm, .pane.fg { overflow: visible; padding: 0 0 24px; border-right: 0; }
+  .conv-page .langbar { position: static; }
+  .conv-page .langbar .lb-label { display: none; }
+  .pane-head { position: static; }
+  .cp { padding-inline: 10px 4px; scroll-margin-top: 12px; }
+  html.js .conv-page .langbar .tabs { display: flex; }
+  html.js .conv-page .langbar .full { display: none; }
+  html.js .conv[data-tab="nm"] .pane.fg, html.js .conv[data-tab="fg"] .pane.nm { display: none; }
 }

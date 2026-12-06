@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>
+(function () {
+  var KEY = "cwm-lang", d = document.documentElement, v = "en";
+  try { v = localStorage.getItem(KEY) || "en"; } catch (e) {}
+  d.setAttribute("data-lang", v);
+  document.addEventListener("DOMContentLoaded", function () {
+    var bs = document.querySelectorAll("[data-set-lang]");
+    function sync() { bs.forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.setLang === d.getAttribute("data-lang"))); }); }
+    bs.forEach(function (b) { b.addEventListener("click", function () {
+      d.setAttribute("data-lang", b.dataset.setLang);
+      try { localStorage.setItem(KEY, b.dataset.setLang); } catch (e) {}
+      sync();
+    }); });
+    sync();
+  });
+})();
+</script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Whoever wishes to reform an ancient state in a free city, let him retain at least the shadow of the ancient ways: Machiavelli&#x27;s chapter and Guicciardini&#x27;s reply, side by side.">
+<link rel="canonical" href="https://davidmcdougall.github.io/conversation-with-machiavelli/pairs/1.25-side.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='5' width='12' height='22' rx='1.5' fill='%233A5A6B'/%3E%3Crect x='17' y='5' width='12' height='22' rx='1.5' fill='%236E5A3C'/%3E%3C/svg%3E">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="A Conversation with Machiavelli">
+<meta property="og:title" content="Whoever wishes to reform an ancient state in a free city, let him retain at least the shadow of the ancient ways, side by side">
+<meta property="og:description" content="Whoever wishes to reform an ancient state in a free city, let him retain at least the shadow of the ancient ways: Machiavelli&#x27;s chapter and Guicciardini&#x27;s reply, side by side.">
+<meta property="og:url" content="https://davidmcdougall.github.io/conversation-with-machiavelli/pairs/1.25-side.html">
+<meta property="og:image" content="https://davidmcdougall.github.io/conversation-with-machiavelli/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A Conversation with Machiavelli: Guicciardini's Considerazioni on the Discorsi. Italian and English, facing.">
+<meta name="twitter:card" content="summary_large_image">
+<title>A Conversation with Machiavelli — Whoever wishes to reform an ancient state in a free city, let him retain at least the shadow of the ancient ways, side by side</title>
+<link rel="stylesheet" href="../fonts/fonts.css">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap">
+<div class="conv-page">
+
+  <header class="masthead">
+    <p class="eyebrow" data-pagefind-ignore><a href="../index.html">A Conversation with Machiavelli</a> · Pair 17 of 39 · Side by side</p>
+    <h1>Whoever wishes to reform an ancient state in a free city, let him retain at least the shadow of the ancient ways
+      <span class="sub">Discourses I.25, and Guicciardini&#x27;s reply</span></h1>
+    <p class="conv-lead">Machiavelli's chapter and Guicciardini's reply, each whole and in its own
+      order. Under each paragraph of the reply are the paragraphs of the chapter it answers: choose
+      one to bring it into view. On a wide screen the two stand side by side, and as you read down
+      the reply the chapter follows. The notes and the apparatus are on the
+      <a href="1.25.html">full page</a>, which each paragraph number opens.</p>
+    <nav data-pagefind-ignore class="pairnav"><a href="1.24-side.html">← Pair 1.24</a><a href="../index.html">All 39 pairs</a><a href="1.26-side.html">Pair 1.26 →</a></nav>
+  </header>
+
+  <div data-pagefind-ignore class="langbar" role="group" aria-label="Show which language">
+    <span class="lb-label">Show</span>
+    <button type="button" data-set-lang="en">English</button>
+    <button type="button" data-set-lang="it">Italian</button>
+    <button type="button" data-set-lang="both">Both</button>
+    <span class="tabs" role="group" aria-label="Show which text">
+      <button type="button" data-tab="nm">Machiavelli</button>
+      <button type="button" data-tab="fg">Guicciardini</button>
+    </span>
+    <a class="full" href="1.25.html">Full page with notes</a>
+  </div>
+
+  <div class="conv">
+    <section class="pane nm" aria-label="Machiavelli, the chapter">
+      <h2 class="pane-head">Machiavelli<span class="cite"><i>Discorsi</i> I.25</span></h2>
+        <article class="cp" id="c-NM-DISC.1.25.01" data-answered-by="FG-CONS.1.25.01">
+          <div class="cp-num"><a href="1.25.html#NM-DISC.1.25.01" title="This paragraph on the full page, with its notes">¶ 01</a></div>
+          <p class="it" lang="it">Colui che desidera o che vuole riformare uno stato d&#x27;una Città, a volere che sia accetto, e poterlo con satisfazione di ciascuno mantenere, è necessitato a ritenere l&#x27;ombra almanco de&#x27; modi antichi, acciò che ai Popoli non paja avere mutato ordine, ancora che in fatto gli ordini nuovi fussero al tutto alieni dai passati: perché l&#x27;universale degli uomini si pasce così di quel che pare, come di quello che è; anzi molte volte si muovono più per le cose che pajono, che per quelle che sono.</p>
+          <p class="en" lang="en">He who desires or who wishes to reform a state of a city, if he wishes it to be accepted, and to be able to maintain it with the satisfaction of each, is necessitated to retain at least the shadow of the ancient ways, so that it may not seem to the peoples to have changed order, even though in fact the new orders were altogether alien from the past ones: for the generality of men feeds itself as much on what seems as on what is; indeed many times they are moved more by the things that seem than by those that are.</p>
+          <p class="links">Answered by Guicciardini <a href="#c-FG-CONS.1.25.01" data-go>¶ 01</a></p>
+        </article>
+        <article class="cp" id="c-NM-DISC.1.25.02" data-answered-by="FG-CONS.1.25.01">
+          <div class="cp-num"><a href="1.25.html#NM-DISC.1.25.02" title="This paragraph on the full page, with its notes">¶ 02</a></div>
+          <p class="it" lang="it">Per questa cagione i Romani conoscendo nel principio del loro vivere libero questa necessità, avendo in cambio d&#x27;un Re creati i duoi Consoli, non vollono ch&#x27;egli avessero più che dodici Littori, per non passare il numero di quelli che ministravano ai Re. Oltra di questo facendosi in Roma uno sacrifizio anniversario, il quale non poteva essere fatto se non dalla persona del Re, e volendo i Romani che quel Popolo non avesse a desiderare per la assenza degli Re alcuna cosa dell&#x27;antiche, crearono un Capo di detto sacrifizio, il quale essi chiamarono Re sacrificolo, e lo sottomessono al sommo Sacerdote. Talmenteché quel Popolo per questa via venne a satisfarsi di quel sacrifizio, e non avere mai cagione per mancamento di esso di desiderare la tornata de&#x27; Re.</p>
+          <p class="en" lang="en">For this cause the Romans, knowing this necessity in the beginning of their free living, having created in place of one king the two consuls, did not wish them to have more than twelve lictors, so as not to pass the number of those who ministered to the kings. Besides this, there being made in Rome an anniversary sacrifice, which could not be made except by the person of the king, and the Romans wishing that that people should not have to desire, through the absence of the kings, any thing of the ancient ones, <span class="supplied">[they]</span> created a head of the said sacrifice, whom they called king <i lang="la">sacrificulus</i>, and subjected him to the supreme priest. So that that people by this path came to satisfy itself of that sacrifice, and never to have cause, through the failing of it, to desire the return of the kings.</p>
+          <p class="links">Answered by Guicciardini <a href="#c-FG-CONS.1.25.01" data-go>¶ 01</a></p>
+        </article>
+        <article class="cp" id="c-NM-DISC.1.25.03" data-answered-by="FG-CONS.1.25.01">
+          <div class="cp-num"><a href="1.25.html#NM-DISC.1.25.03" title="This paragraph on the full page, with its notes">¶ 03</a></div>
+          <p class="it" lang="it">E questo si debbe osservare da tutti coloro che vogliono scancellare uno antico vivere in una Città, e ridurla ad uno vivere nuovo e libero. Perché alterando le cose nuove le menti degli uomini, ti debbi ingegnare che quelle alterazioni ritengano più dell&#x27;antico sia possibile; e se i Magistrati variano e di numero e di autorità e di tempo dagli antichi, che almeno ritengano il nome. E questo, come ho detto, debbe osservare colui che vuole ordinare una potenza assoluta, o per via di Repubblica, o di Regno; ma quello che vuol fare una potestà assoluta, la quale dagli autori è chiamata Tirannide, debbe rinnovare ogni cosa, come nel seguente capitolo si dirà.</p>
+          <p class="en" lang="en">And this must be observed by all those who wish to cancel an ancient living in a city, and reduce it to a new and free living. For, new things altering the minds of men, you must contrive that those alterations retain as much of the ancient as is possible; and if the magistracies vary from the ancient ones both in number and in authority and in time, that at least they retain the name. And this, as I have said, he must observe who wishes to order an absolute power, either by the path of a republic or of a kingdom; but he who wishes to make an absolute power, which is called tyranny by the authors, must renew every thing, as will be said in the following chapter.</p>
+          <p class="links">Answered by Guicciardini <a href="#c-FG-CONS.1.25.01" data-go>¶ 01</a></p>
+        </article>
+    </section>
+    <section class="pane fg" aria-label="Guicciardini, the reply">
+      <h2 class="pane-head">Guicciardini<span class="cite"><i>Considerazioni</i> I.25</span></h2>
+        <article class="cp" id="c-FG-CONS.1.25.01" data-answers="NM-DISC.1.25.01 NM-DISC.1.25.02 NM-DISC.1.25.03">
+          <div class="cp-num"><a href="1.25.html#FG-CONS.1.25.01" title="This paragraph on the full page, with its notes">¶ 01</a></div>
+          <p class="it" lang="it">La c<span class="supplied">[o]</span>nclusione del Discorso è più necessaria a chi non muta spezie di governo, ma lo riforma, verbi gratia a chi vuole introdurre nuovi ordini in una città libera, che a chi muta spezie di governo, perché se di uno regno io introduco una libertà, come feciono e&#x27; Romani, essendo già nella opinione degli uomini che quello vivere non sia buono, non accade conservare sì esattamente gli ordini antichi. E lo esemplo de&#x27; littori e del re Sacrificulo non sono di molto momento, perché nell&#x27;uno s&#x27;ebbe rispetto alla superstizione che potevano avere gli uomini nella religione; nell&#x27;altro non sarebbe stato tollerabile che mutando la potestà regia come troppa, si armassino e&#x27; consuli con insegne di maggiore potestà.</p>
+          <p class="en" lang="en">The conclusion of the Discourse is more necessary to whoever does not change the species of government but reforms it, <i lang="la">verbi gratia</i> to whoever wishes to introduce new orders in a free city, than to whoever changes the species of government, because if out of a kingdom I introduce a liberty, as the Romans did, it being already in the opinion of men that that living is not good, there is no call to conserve the ancient orders so exactly. And the example of the lictors and of the king <i lang="la">sacrificulus</i> are not of much moment, because in the one respect was had to the superstition which men could have in religion; in the other it would not have been tolerable that, changing the royal power as too much, the consuls should be armed with insignia of greater power.</p>
+          <p class="links">Answers Machiavelli <a href="#c-NM-DISC.1.25.01" data-go>¶ 01</a>, <a href="#c-NM-DISC.1.25.02" data-go>¶ 02</a>, <a href="#c-NM-DISC.1.25.03" data-go>¶ 03</a></p>
+        </article>
+    </section>
+  </div>
+
+    <nav data-pagefind-ignore class="pairnav pairnav-foot"><a href="1.24-side.html">← Pair 1.24</a><a href="../index.html">All 39 pairs</a><a href="1.26-side.html">Pair 1.26 →</a></nav>
+
+  <footer class="colophon" data-pagefind-ignore>
+
+    <div class="state">
+      <p><strong>Version 0.3 · 39 of 39 pairs published.</strong>
+        Which paragraphs of the chapter a reply paragraph answers is the editor's reading, argued in the
+        notes on the <a href="1.25.html">full page</a> (<a class="dref" href="../decisions.html#D517">D517</a>).</p>
+    </div>
+    <p class="licence-line">Italian text: <a rel="license" href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. English translation, notes and apparatus: <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, where rights subsist. Code: MIT.</p>
+    <p class="links"><a href="../introduction.html">Introduction</a><a href="../about.html">About this edition</a><a href="../glossary.html">Glossary</a><a href="../names.html">Names</a><a href="../latin.html">Latin words</a><a href="../decisions.html">Decision log</a><a href="../index.html#search">Search</a><a href="../about.html#licence">Licence</a><a href="https://github.com/davidmcdougall/conversation-with-machiavelli">Source and data on GitHub</a></p>
+  </footer>
+
+</div>
+<script>
+(function () {
+  var d = document.documentElement;
+  d.classList.add("js");
+  var conv = document.querySelector(".conv");
+  if (!conv) return;
+  var nmPane = conv.querySelector(".pane.nm"), fgPane = conv.querySelector(".pane.fg");
+  var narrow = window.matchMedia("(max-width: 760px)");
+  var smooth = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
+  var tabs = document.querySelectorAll("[data-tab]");
+  function setTab(t) {
+    conv.setAttribute("data-tab", t);
+    tabs.forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.tab === t)); });
+  }
+  setTab("nm");
+  tabs.forEach(function (b) { b.addEventListener("click", function () { setTab(b.dataset.tab); window.scrollTo(0, conv.offsetTop - 50); }); });
+  function ids(el, key) { return (el.getAttribute(key) || "").split(" ").filter(Boolean); }
+  function byId(id) { return document.getElementById("c-" + id); }
+  function select(fg) {
+    conv.querySelectorAll(".cp.sel, .cp.hl").forEach(function (e) { e.classList.remove("sel", "hl"); });
+    if (!fg) return;
+    fg.classList.add("sel");
+    ids(fg, "data-answers").forEach(function (id) { var e = byId(id); if (e) e.classList.add("hl"); });
+  }
+  function bring(el) {
+    var pane = el.closest(".pane");
+    if (narrow.matches) {
+      setTab(pane === fgPane ? "fg" : "nm");
+      el.scrollIntoView({ behavior: smooth, block: "start" });
+    } else {
+      pane.scrollTo({ top: el.offsetTop - 44, behavior: smooth });
+    }
+  }
+  conv.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("a[data-go]");
+    if (!a) return;
+    var el = document.getElementById(a.getAttribute("href").slice(1));
+    if (!el) return;
+    e.preventDefault();
+    lock = Date.now() + 1200;   // a chosen link wins over the follow below
+    var from = a.closest(".cp");
+    if (from.closest(".pane") === fgPane) select(from);
+    else if (el.closest(".pane") === fgPane) select(el);
+    bring(el);
+    history.replaceState(null, "", "#" + el.id);
+  });
+  // Reading the reply on a wide screen: when a new paragraph of it reaches the
+  // top of its pane, the chapter brings the first paragraph it answers into view.
+  var current = null, ticking = false, lock = 0;
+  fgPane.addEventListener("scroll", function () {
+    if (ticking || narrow.matches) return;
+    ticking = true;
+    requestAnimationFrame(function () {
+      ticking = false;
+      var top = fgPane.getBoundingClientRect().top + 60, pick = null;
+      fgPane.querySelectorAll(".cp").forEach(function (c) { if (!pick && c.getBoundingClientRect().bottom > top) pick = c; });
+      if (!pick || pick === current) return;
+      current = pick;
+      if (Date.now() < lock) return;
+      select(pick);
+      var first = byId(ids(pick, "data-answers")[0]);
+      if (first) nmPane.scrollTo({ top: first.offsetTop - 44, behavior: smooth });
+    });
+  }, { passive: true });
+  var start = location.hash && document.getElementById(location.hash.slice(1));
+  if (start && start.classList.contains("cp")) {
+    if (start.closest(".pane") === fgPane) { select(start); current = start; }
+    bring(start);
+    var first = start.closest(".pane") === fgPane && byId(ids(start, "data-answers")[0]);
+    if (first && !narrow.matches) nmPane.scrollTo({ top: first.offsetTop - 44 });
+  } else {
+    current = fgPane.querySelector(".cp");
+    select(current);
+  }
+})();
+</script>
+</div>
+</body>
+</html>

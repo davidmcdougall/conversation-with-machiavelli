@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>
+(function () {
+  var KEY = "cwm-lang", d = document.documentElement, v = "en";
+  try { v = localStorage.getItem(KEY) || "en"; } catch (e) {}
+  d.setAttribute("data-lang", v);
+  document.addEventListener("DOMContentLoaded", function () {
+    var bs = document.querySelectorAll("[data-set-lang]");
+    function sync() { bs.forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.setLang === d.getAttribute("data-lang"))); }); }
+    bs.forEach(function (b) { b.addEventListener("click", function () {
+      d.setAttribute("data-lang", b.dataset.setLang);
+      try { localStorage.setItem(KEY, b.dataset.setLang); } catch (e) {}
+      sync();
+    }); });
+    sync();
+  });
+})();
+</script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="How the consulship and any other magistracy in Rome was given without respect of age: Machiavelli&#x27;s chapter and Guicciardini&#x27;s reply, side by side.">
+<link rel="canonical" href="https://davidmcdougall.github.io/conversation-with-machiavelli/pairs/1.60-side.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='5' width='12' height='22' rx='1.5' fill='%233A5A6B'/%3E%3Crect x='17' y='5' width='12' height='22' rx='1.5' fill='%236E5A3C'/%3E%3C/svg%3E">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="A Conversation with Machiavelli">
+<meta property="og:title" content="How the consulship and any other magistracy in Rome was given without respect of age, side by side">
+<meta property="og:description" content="How the consulship and any other magistracy in Rome was given without respect of age: Machiavelli&#x27;s chapter and Guicciardini&#x27;s reply, side by side.">
+<meta property="og:url" content="https://davidmcdougall.github.io/conversation-with-machiavelli/pairs/1.60-side.html">
+<meta property="og:image" content="https://davidmcdougall.github.io/conversation-with-machiavelli/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A Conversation with Machiavelli: Guicciardini's Considerazioni on the Discorsi. Italian and English, facing.">
+<meta name="twitter:card" content="summary_large_image">
+<title>A Conversation with Machiavelli — How the consulship and any other magistracy in Rome was given without respect of age, side by side</title>
+<link rel="stylesheet" href="../fonts/fonts.css">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap">
+<div class="conv-page">
+
+  <header class="masthead">
+    <p class="eyebrow" data-pagefind-ignore><a href="../index.html">A Conversation with Machiavelli</a> · Pair 28 of 39 · Side by side</p>
+    <h1>How the consulship and any other magistracy in Rome was given without respect of age
+      <span class="sub">Discourses I.60, and Guicciardini&#x27;s reply</span></h1>
+    <p class="conv-lead">Machiavelli's chapter and Guicciardini's reply, each whole and in its own
+      order. Under each paragraph of the reply are the paragraphs of the chapter it answers: choose
+      one to bring it into view. On a wide screen the two stand side by side, and as you read down
+      the reply the chapter follows. The notes and the apparatus are on the
+      <a href="1.60.html">full page</a>, which each paragraph number opens.</p>
+    <nav data-pagefind-ignore class="pairnav"><a href="1.58-side.html">← Pair 1.58</a><a href="../index.html">All 39 pairs</a><a href="2.proem-side.html">Pair 2.proem →</a></nav>
+  </header>
+
+  <div data-pagefind-ignore class="langbar" role="group" aria-label="Show which language">
+    <span class="lb-label">Show</span>
+    <button type="button" data-set-lang="en">English</button>
+    <button type="button" data-set-lang="it">Italian</button>
+    <button type="button" data-set-lang="both">Both</button>
+    <span class="tabs" role="group" aria-label="Show which text">
+      <button type="button" data-tab="nm">Machiavelli</button>
+      <button type="button" data-tab="fg">Guicciardini</button>
+    </span>
+    <a class="full" href="1.60.html">Full page with notes</a>
+  </div>
+
+  <div class="conv">
+    <section class="pane nm" aria-label="Machiavelli, the chapter">
+      <h2 class="pane-head">Machiavelli<span class="cite"><i>Discorsi</i> I.60</span></h2>
+        <article class="cp" id="c-NM-DISC.1.60.01" data-answered-by="FG-CONS.1.60.01">
+          <div class="cp-num"><a href="1.60.html#NM-DISC.1.60.01" title="This paragraph on the full page, with its notes">¶ 01</a></div>
+          <p class="it" lang="it">E&#x27; si vede per l&#x27;ordine della istoria, come la Repubblica romana, poiché il Consolato venne nella Plebe, concesse quello ai suoi cittadini senza rispetto di età o di sangue; ancora che il rispetto della età mai non fusse in Roma, ma sempre si andò a trovare la virtù, o in giovane o in vecchio che la fusse. Il che si vede per il testimone di Valerio Corvino, che fu fatto Consolo nelli ventitré anni; e Valerio detto parlando ai suoi soldati disse, come il Consolato <i lang="it">erat praemium virtutis non sanguinis</i>. La qual cosa se fu bene considerata, o no, sarebbe da disputare assai.</p>
+          <p class="en" lang="en">It is seen by the order of the history that the Roman republic, after the consulship came into the plebs, granted it to its citizens without respect of age or of blood; even though respect of age never was in Rome, but one always went to find <i lang="it">virtù</i>, whether it were in <span class="supplied">[a]</span> young <span class="supplied">[man]</span> or in <span class="supplied">[an]</span> old <span class="supplied">[one]</span>. Which is seen by the witness of Valerius Corvinus, who was made consul at twenty-three years; and the said Valerius, speaking to his soldiers, said that the consulship <i lang="it">erat praemium virtutis non sanguinis</i>. Which thing, whether it was well considered or not, would be <span class="supplied">[matter]</span> for much disputing.</p>
+          <p class="links">Answered by Guicciardini <a href="#c-FG-CONS.1.60.01" data-go>¶ 01</a></p>
+        </article>
+        <article class="cp" id="c-NM-DISC.1.60.02">
+          <div class="cp-num"><a href="1.60.html#NM-DISC.1.60.02" title="This paragraph on the full page, with its notes">¶ 02</a></div>
+          <p class="it" lang="it">E quanto al sangue, fu concesso questo per necessità, e quella necessità che fu in Roma, sarebbe in ogni Città che volesse fare gli effetti che fece Roma, come altra volta si è detto; perché e&#x27; non si può dare agli uomini disagio senza premio, né si può torre la speranza di conseguire il premio senza pericolo. E però a buona ora convenne che la Plebe avesse speranza di avere il Consolato, e di questa speranza si nutrì un tempo senza averlo. Dipoi non bastò la speranza, che e&#x27; convenne che si venisse allo effetto. Ma la Città che non adopera la sua Plebe ad alcuna cosa gloriosa, la può trattare a suo modo, come altrove si disputò; ma quella che vuol fare quel che fece Roma, non ha a fare questa distinzione.</p>
+          <p class="en" lang="en">And as to blood, this was granted by necessity, and that necessity which was in Rome would be in every city that wished to make the effects that Rome made, as has been said another time; because one cannot give men hardship without reward, nor can one take away the hope of attaining the reward without danger. And therefore early it was fitting that the plebs should have hope of having the consulship, and on this hope it nourished itself <span class="supplied">[for]</span> a time without having it. Afterwards the hope was not enough, so that it was fitting that one should come to the effect. But the city that does not employ its plebs in any glorious thing can treat it after its own way, as was disputed elsewhere; but that <span class="supplied">[city]</span> which wishes to make what Rome made must not make this distinction.</p>
+        </article>
+        <article class="cp" id="c-NM-DISC.1.60.03" data-answered-by="FG-CONS.1.60.01">
+          <div class="cp-num"><a href="1.60.html#NM-DISC.1.60.03" title="This paragraph on the full page, with its notes">¶ 03</a></div>
+          <p class="it" lang="it">E dato che così sia, quella del tempo non ha replica, anzi è necessaria; perché nello eleggere un giovane in un grado che abbia bisogno d&#x27;una prudenza di vecchio, conviene, avendolo ad eleggere la moltitudine, che a quel grado lo faccia pervenire qualche sua nobilissima azione. E quando un giovane è di tanta virtù, che si sia fatto in qualche cosa notabile conoscere, sarebbe cosa dannosissima che la Città non se ne potesse valere allora, e che l&#x27;avesse ad aspettare che fusse invecchiato con lui quel vigore dell&#x27;animo, e quella prontezza, della quale in quella età la patria sua si poteva valere; come si valse Roma di Valerio Corvino, di Scipione, di Pompeo, e di molti altri che trionfarono giovanissimi.</p>
+          <p class="en" lang="en">And granted that it be so, that of time has no reply, but rather is necessary; because in choosing a young man to a degree that has need of a prudence of <span class="supplied">[an]</span> old <span class="supplied">[man]</span>, it is fitting, the multitude having to choose him, that some most noble deed of his make him arrive at that degree. And when a young man is of so much <i lang="it">virtù</i> that he has made himself known in some notable thing, it would be a most damaging thing that the city could not avail itself of him then, and that it should have to wait until there had grown old with him that vigour of spirit and that promptness of which at that age his fatherland could avail itself; as Rome availed itself of Valerius Corvinus, of Scipio, of Pompey, and of many others who triumphed most young.</p>
+          <p class="links">Answered by Guicciardini <a href="#c-FG-CONS.1.60.01" data-go>¶ 01</a></p>
+        </article>
+    </section>
+    <section class="pane fg" aria-label="Guicciardini, the reply">
+      <h2 class="pane-head">Guicciardini<span class="cite"><i>Considerazioni</i> I.60</span></h2>
+        <article class="cp" id="c-FG-CONS.1.60.01" data-answers="NM-DISC.1.60.01 NM-DISC.1.60.03">
+          <div class="cp-num"><a href="1.60.html#FG-CONS.1.60.01" title="This paragraph on the full page, with its notes">¶ 01</a></div>
+          <p class="it" lang="it">Non si ricorda il Discorso, che Scipione Africano minore non potette essere fatto consule se per legge particulare non gli fu prima levato il divieto della età; non che Cicerone nel . . . dice, che a chi è di età di trentatré anni manca il tempo di dieci anni a essere consule; e se in Valerio Corvino fu altrimenti, bisogna dire, e così con verità, che altri furono gli ordini nel principio della republica, altri nacquono in progresso di tempo. Come ancora fu del tempo de&#x27; magistrati, perché ne&#x27; principii non vi era proibizione che non si potessi continuare il consulato; e almanco chi era consule ora, poteva fra poco tempo essere di nuovo eletto consule, ma di poi fu fatta una legge che tra l&#x27;uno consulato e l&#x27;altro dovessi essere almanco intervallo di dieci anni. Le quali due leggi, cioè del divieto della età e del tempo, se sono utili alle republiche o no, si tratterà in altro luogo, perché in questo non è nostra considerazione, non essendo trattate nel Discorso</p>
+          <p class="en" lang="en">The Discourse does not remember that Scipio Africanus the younger could not be made consul if by a particular law the ban of age was not first removed from him; nor that Cicero in the . . . says that to one who is of the age of thirty-three years there lacks the time of ten years to be consul; and if in Valerius Corvinus it was otherwise, it is required to say, and so with truth, that other were the orders in the beginning of the republic, others arose in progress of time. As it was too with the time of the magistracies, because in the beginnings there was no prohibition that the consulship could not be continued; and at least he who was consul now could within a little time be chosen consul anew, but afterwards a law was made that between one consulship and the other there should be at least an interval of ten years. Which two laws, that is, of the ban of age and of time, whether they are useful to republics or not, it will be treated in another place, because in this <span class="supplied">[place]</span> it is not our consideration, they not being treated in the Discourse</p>
+          <p class="links">Answers Machiavelli <a href="#c-NM-DISC.1.60.01" data-go>¶ 01</a>, <a href="#c-NM-DISC.1.60.03" data-go>¶ 03</a></p>
+        </article>
+    </section>
+  </div>
+
+    <nav data-pagefind-ignore class="pairnav pairnav-foot"><a href="1.58-side.html">← Pair 1.58</a><a href="../index.html">All 39 pairs</a><a href="2.proem-side.html">Pair 2.proem →</a></nav>
+
+  <footer class="colophon" data-pagefind-ignore>
+
+    <div class="state">
+      <p><strong>Version 0.3 · 39 of 39 pairs published.</strong>
+        Which paragraphs of the chapter a reply paragraph answers is the editor's reading, argued in the
+        notes on the <a href="1.60.html">full page</a> (<a class="dref" href="../decisions.html#D517">D517</a>).</p>
+    </div>
+    <p class="licence-line">Italian text: <a rel="license" href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. English translation, notes and apparatus: <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, where rights subsist. Code: MIT.</p>
+    <p class="links"><a href="../introduction.html">Introduction</a><a href="../about.html">About this edition</a><a href="../glossary.html">Glossary</a><a href="../names.html">Names</a><a href="../latin.html">Latin words</a><a href="../decisions.html">Decision log</a><a href="../index.html#search">Search</a><a href="../about.html#licence">Licence</a><a href="https://github.com/davidmcdougall/conversation-with-machiavelli">Source and data on GitHub</a></p>
+  </footer>
+
+</div>
+<script>
+(function () {
+  var d = document.documentElement;
+  d.classList.add("js");
+  var conv = document.querySelector(".conv");
+  if (!conv) return;
+  var nmPane = conv.querySelector(".pane.nm"), fgPane = conv.querySelector(".pane.fg");
+  var narrow = window.matchMedia("(max-width: 760px)");
+  var smooth = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
+  var tabs = document.querySelectorAll("[data-tab]");
+  function setTab(t) {
+    conv.setAttribute("data-tab", t);
+    tabs.forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.tab === t)); });
+  }
+  setTab("nm");
+  tabs.forEach(function (b) { b.addEventListener("click", function () { setTab(b.dataset.tab); window.scrollTo(0, conv.offsetTop - 50); }); });
+  function ids(el, key) { return (el.getAttribute(key) || "").split(" ").filter(Boolean); }
+  function byId(id) { return document.getElementById("c-" + id); }
+  function select(fg) {
+    conv.querySelectorAll(".cp.sel, .cp.hl").forEach(function (e) { e.classList.remove("sel", "hl"); });
+    if (!fg) return;
+    fg.classList.add("sel");
+    ids(fg, "data-answers").forEach(function (id) { var e = byId(id); if (e) e.classList.add("hl"); });
+  }
+  function bring(el) {
+    var pane = el.closest(".pane");
+    if (narrow.matches) {
+      setTab(pane === fgPane ? "fg" : "nm");
+      el.scrollIntoView({ behavior: smooth, block: "start" });
+    } else {
+      pane.scrollTo({ top: el.offsetTop - 44, behavior: smooth });
+    }
+  }
+  conv.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("a[data-go]");
+    if (!a) return;
+    var el = document.getElementById(a.getAttribute("href").slice(1));
+    if (!el) return;
+    e.preventDefault();
+    lock = Date.now() + 1200;   // a chosen link wins over the follow below
+    var from = a.closest(".cp");
+    if (from.closest(".pane") === fgPane) select(from);
+    else if (el.closest(".pane") === fgPane) select(el);
+    bring(el);
+    history.replaceState(null, "", "#" + el.id);
+  });
+  // Reading the reply on a wide screen: when a new paragraph of it reaches the
+  // top of its pane, the chapter brings the first paragraph it answers into view.
+  var current = null, ticking = false, lock = 0;
+  fgPane.addEventListener("scroll", function () {
+    if (ticking || narrow.matches) return;
+    ticking = true;
+    requestAnimationFrame(function () {
+      ticking = false;
+      var top = fgPane.getBoundingClientRect().top + 60, pick = null;
+      fgPane.querySelectorAll(".cp").forEach(function (c) { if (!pick && c.getBoundingClientRect().bottom > top) pick = c; });
+      if (!pick || pick === current) return;
+      current = pick;
+      if (Date.now() < lock) return;
+      select(pick);
+      var first = byId(ids(pick, "data-answers")[0]);
+      if (first) nmPane.scrollTo({ top: first.offsetTop - 44, behavior: smooth });
+    });
+  }, { passive: true });
+  var start = location.hash && document.getElementById(location.hash.slice(1));
+  if (start && start.classList.contains("cp")) {
+    if (start.closest(".pane") === fgPane) { select(start); current = start; }
+    bring(start);
+    var first = start.closest(".pane") === fgPane && byId(ids(start, "data-answers")[0]);
+    if (first && !narrow.matches) nmPane.scrollTo({ top: first.offsetTop - 44 });
+  } else {
+    current = fgPane.querySelector(".cp");
+    select(current);
+  }
+})();
+</script>
+</div>
+</body>
+</html>

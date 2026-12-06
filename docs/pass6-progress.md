@@ -43,7 +43,20 @@ in the Machiavelli paragraph's notes.
 - [x] 2. The mapping: an `answers:` block in the front matter of each
       Guicciardini annotation file; a Cross-reference note for I.2 .05;
       the rule as D517; validate check 7.
-- [ ] 3. The view: a side-by-side page for each pair, linked from the pair
-      page.
+- [x] 3. The view: `pairs/<pair>-side.html` for each pair, linked from the
+      pair page and the About page. The chapter and the reply in two
+      panes, each whole and in its own order (a row-by-row layout would
+      have reordered Guicciardini, see the audit). Each reply paragraph
+      lists "Answers Machiavelli ¶…" and each chapter paragraph "Answered by
+      Guicciardini ¶…"; a link brings its paragraph into view in the other
+      pane and marks what the reply paragraph answers. On a wide screen,
+      reading down the reply brings the chapter along. On a phone the two
+      are tabs, and the links switch between them. Each paragraph number
+      opens the full page, where the notes are. Without JavaScript the
+      links are plain anchors and both texts show. The pages are not in the
+      search index or the sitemap, so search finds each pair once. The
+      mapping is also in `site/data/edition.json` (`answers`). Checked in
+      headless Chrome: wide and phone, light and dark, a link, the follow,
+      a URL pointing at a reply paragraph; no console errors.
 - [ ] Cold check by separate subagents.
 - [ ] CHANGELOG entry; full diff to `Claude outputs/pass6.diff`.
