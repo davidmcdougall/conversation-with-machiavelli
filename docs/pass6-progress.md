@@ -1,0 +1,49 @@
+# Review pass 6 (Conversation view): progress note
+
+<!-- SPDX-License-Identifier: CC0-1.0 -->
+
+Resume from here. Prompt: David's "Yes" of 2026-12-06 to starting review
+pass 6 (row 6 of the plan in `docs/review-2026-11-25.md`).
+Started 2026-12-06 from 4634f64 (tree clean, pushed). Model: claude-opus-5-5.
+
+Per batch: edit, `build.py --all`, `validate`, `state --check`,
+`checklinks`, commit, update this note.
+
+## Audit (done 2026-12-06)
+
+The plan asks first which paragraphs lack a mapping. The pairing map
+claims only chapter-level responses and says that paragraph alignment
+"must be argued per unit" in the annotations. The audit therefore counts,
+for each of Guicciardini's 77 paragraphs, the Machiavelli paragraphs of the
+same chapter that the commentary links to it, in either direction: a
+`[[NM-DISC…]]` in the Guicciardini paragraph's notes, or a `[[FG-CONS…]]`
+in the Machiavelli paragraph's notes.
+
+- 76 of 77 paragraphs have at least one link. The one without is I.2 .05,
+  whose Argument note names "the mixture Machiavelli described" without a
+  link.
+- 17 of the 39 replies are a single paragraph, answering most or all of
+  the chapter (the notes link II.15 to all seven of Machiavelli's paragraphs, and II.proem to
+  all seven).
+- The mapping is many-to-many and does not keep Machiavelli's order: at
+  I.16 the second paragraph answers Machiavelli's last, and the third to
+  fifth go back to his third to eighth. Placing each reply paragraph in a
+  row beside "its" Machiavelli paragraph would put Guicciardini's text out
+  of his order, or leave most of it beside the wrong paragraph.
+- Not every link is an answer. The notes say plainly where Guicciardini
+  does not take a passage up ("passes over … in silence", "says nothing
+  of Appius", "does not take up this limit"). 12 such links, in 10 pairs,
+  are left out of the mapping. Where a note says a passage is not taken up
+  but another note says the reply answers it in part (II.10 .06, III.17
+  .03, I.32 .01), the link is kept.
+
+## Batches
+
+- [x] 1. Pass 5 rulings recorded (review log, D516); this note.
+- [ ] 2. The mapping: an `answers:` block in the front matter of each
+      Guicciardini annotation file; a Cross-reference note for I.2 .05;
+      the rule as D517; validate check 7.
+- [ ] 3. The view: a side-by-side page for each pair, linked from the pair
+      page.
+- [ ] Cold check by separate subagents.
+- [ ] CHANGELOG entry; full diff to `Claude outputs/pass6.diff`.
