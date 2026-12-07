@@ -154,6 +154,8 @@ dates. Per-unit text versions are in each unit's front matter.
   bringing into view the chapter paragraphs it answers, the chapter
   following the reader down the reply on a wide screen, tabs on a phone.
   The pages are not in the search index or the sitemap.
+- Each row of the contents page links to the full page and, in a second
+  small link, to the side-by-side page (David, 2026-12-07).
 - Cold check: four separate reviewers (claude-opus-5-5). Three read the
   mapping against the Italian (40 findings: 22 listings removed, 13 added
   with new Cross-reference sentences, the chief paragraph moved on 20);

@@ -1409,6 +1409,9 @@ a { color: inherit; }
 .toc-row .dated { color: var(--ink-faint); font-size: 12px; text-align: right; }
 .toc-row .gist { font-family: var(--serif); font-style: italic; font-size: 16px; color: var(--ink-muted); margin-top: 3px; }
 .toc-row .move { color: var(--ink-muted); }
+.toc-row a.side { font-family: var(--sans); font-size: 12px; color: var(--ink-muted);
+  text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 2px; }
+.toc-row a.side:hover, .toc-row a.side:focus { color: var(--ink); }
 .toc-row .tags { margin-top: 6px; display: flex; flex-wrap: wrap; gap: 4px 6px; }
 .toc-row:target { background: var(--paper-sunk); }
 a.tag-theme { font-family: var(--sans); font-size: 11.5px; color: var(--ink-muted); text-decoration: none;
@@ -2344,7 +2347,8 @@ def build_index(published):
         <div class="n">{r['n']:02d}</div>
         <div><a href="pairs/{pub['pair']}.html">{summary_html(m["title"])}</a>
           {gist}
-          <div class="ids">{reader_ref(r['nm'])} · {reader_ref(r['fg'])}{" · " + move if move else ""}</div>
+          <div class="ids">{reader_ref(r['nm'])} · {reader_ref(r['fg'])}{" · " + move if move else ""}
+            · <a class="side" href="pairs/{side_href(pub['pair'])}" aria-label="Pair {r['n']}, side by side">Side by side</a></div>
           <div class="tags">{tags}</div></div>
       </div>''')
         else:
