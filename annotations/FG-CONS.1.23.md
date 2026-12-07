@@ -7,11 +7,12 @@ cold_review: "2026-10-16, commentary reviewed by a separate reviewer (backfilled
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
 secondary_sources: "2026-12-05: sixth pass (claude-opus-5-5), 'conventionally dated' wording under the DEC-013 ruling of 2026-12-05 and Treccani citations (Enciclopedia machiavelliana, Dizionario Biografico); see apparatus/bibliography.md"
 argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
+cross_reference_added: "2026-12-07: review pass 6 (claude-opus-5-5), after a cold check by separate reviewers (claude-opus-5-5): Cross-reference sentences grounding the side-by-side mapping at .04"
 answers:  # D517: the Machiavelli paragraphs each paragraph answers, as the commentary argues; review pass 6, 2026-12-06, claude-opus-5-5
   "01": ["01"]
   "02": ["02", "03", "04", "05"]
   "03": ["03", "04"]
-  "04": ["03"]
+  "04": ["04", "03"]
 ---
 
 ## FG-CONS.1.23.01
@@ -38,4 +39,4 @@ answers:  # D517: the Machiavelli paragraphs each paragraph answers, as the comm
 
 ## FG-CONS.1.23.04
 
-**Cross-reference.** The words reverse Machiavelli's: "all your fortune with part of your forces" [[NM-DISC.1.23.03]] becomes "part of the forces with all the fortune", and the course his .01 says was never judged wise becomes, under conditions, something not to be fled. The cause he refuses is one Machiavelli's .04 does not quite give: Machiavelli's own reasons there, supply and paths that cannot all be closed, are reasons of difficulty, so the reply ends nearer the chapter it answers than its opening suggests.
+**Cross-reference.** The words reverse Machiavelli's: "all your fortune with part of your forces" [[NM-DISC.1.23.03]] becomes "part of the forces with all the fortune", and the course his .01 says was never judged wise becomes, under conditions, something not to be fled. The cause he refuses is one Machiavelli's .04 does not quite give: Machiavelli's own reasons there, supply and paths that cannot all be closed, are reasons of difficulty, so the reply ends nearer the chapter it answers than its opening suggests. "It is not the reason that few captains have set themselves to forbid the passes" answers Machiavelli's `pochissimi virtuosi Capitani` [[NM-DISC.1.23.04]].

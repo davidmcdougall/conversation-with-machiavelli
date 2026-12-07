@@ -58,5 +58,39 @@ in the Machiavelli paragraph's notes.
       mapping is also in `site/data/edition.json` (`answers`). Checked in
       headless Chrome: wide and phone, light and dark, a link, the follow,
       a URL pointing at a reply paragraph; no console errors.
-- [ ] Cold check by separate subagents.
+- [x] Cold check by separate subagents (claude-opus-5-5), none of which
+      had seen the work: three read the 77 mappings against the Italian,
+      the English and the notes (40 findings), one read and tested the
+      side-by-side pages as a first-time reader, wide and phone, light and
+      dark, with and without JavaScript (9 findings). See below.
 - [ ] CHANGELOG entry; full diff to `Claude outputs/pass6.diff`.
+
+## Cold check (done 2026-12-07)
+
+Mapping. As with the hedges in passes 4 and 5, the commonest finding was
+a link the notes themselves qualify: "does not take up this premise",
+"the word, not the thing", "an editorial observation". My first pass
+caught such phrases only in the sentence that carried the link, and
+missed them where the qualification stood in a neighbouring sentence. 22
+listings were removed (among them I.39, I.40 .10, I.47 .03–.05, I.60 .03,
+II.14 .01, II.24 .13, III.19 .01). 13 were added, each with a new
+Cross-reference sentence quoting the Italian that shows the answer (I.1
+.05, .07, .08; I.2 .04; I.3 .02; I.7 .06; I.8 .05; I.12 .05; I.16 .06;
+I.23 .04; I.29 .07; I.58 .02; III.24 .03). The order of the list now
+matters: the first paragraph is the one the reply chiefly answers, which
+the page brings into view first (20 reply paragraphs changed their first
+listing). The new note at I.2 .05 was hedged and re-grounded on duration.
+Rejected: III.17 .03 stays, because the Machiavelli note says the reply
+answers that paragraph's precept and example; II.10 .06 stays.
+
+Pages. Fixed: the follow never reached a short last paragraph (the
+reading line is now 30% down the pane, and the end of the pane picks the
+last paragraph); the panes could not be scrolled from the keyboard (now
+focusable, with a visible outline); a wheel over a pane did not bring the
+panes up to fill the window (it now does); the follow overrode a reader
+who had moved the chapter by hand (it now waits two paragraphs); the
+phone tabs lost the reader's place; `#c-…` links landed badly; without
+JavaScript the two languages ran together and the language buttons did
+nothing; on opening, the chapter did not show what the first reply
+paragraph answers. Focus now moves to the paragraph a link brings into
+view, and the links name their paragraph for screen readers.

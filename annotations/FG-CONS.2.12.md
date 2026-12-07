@@ -9,7 +9,7 @@ secondary_sources: "claude-opus-5-5, 2026-12-04 (third pass): Dizionario Biograf
 argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
 answers:  # D517: the Machiavelli paragraphs each paragraph answers, as the commentary argues; review pass 6, 2026-12-06, claude-opus-5-5
   "01": ["01", "02", "03", "05", "07"]
-  "02": ["03", "04", "06", "07"]
+  "02": ["04", "03", "06", "07"]
 ---
 
 ## FG-CONS.2.12.01

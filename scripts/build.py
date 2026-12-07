@@ -1526,6 +1526,12 @@ html[data-lang="en"] .cp .it, html[data-lang="it"] .cp .en { display: none; }
 .pane.nm .cp.hl { background: var(--paper-sunk); border-left-color: var(--nm); }
 .pane.fg .cp.sel { background: var(--paper-sunk); border-left-color: var(--fg); }
 .cp:target { background: var(--paper-sunk); }
+.pane:focus { outline: none; }
+.pane:focus-visible { outline: 2px solid var(--nm); outline-offset: -2px; }
+.cp:focus { outline: none; }
+html:not(.js) .cp .it + .en { margin-top: 12px; padding-top: 12px; border-top: 1px dotted var(--rule); }
+html:not(.js) .conv-page [data-set-lang], html:not(.js) .conv-page .langbar .lb-label { display: none; }
+html:not(.js) .cp .it, html:not(.js) .cp .en { display: block; }
 @media (prefers-reduced-motion: reduce) { .cp { transition: none; } }
 @media (max-width: 760px) {
   .conv { display: block; height: auto; min-height: 0; border-bottom: 0; }
@@ -1554,8 +1560,8 @@ ABOUT = '''    <h2>What this is</h2>
           freely available and legible. A future edition may rely on the first printing, Blado's (Rome, 1531).
           Guicciardini's replies are given from their first printing, Canestrini's of 1857.</p>
         <p>Each pair can be read on one page, the chapter and then the reply, with the notes and the
-          apparatus; or side by side, the chapter and the reply in two columns, each whole and in its own
-          order. Side by side, each paragraph of the reply names the paragraphs of the chapter it answers.
+          apparatus; or side by side, the chapter and the reply each whole and in its own order, in two
+          columns on a wide screen and as two texts to switch between on a phone. Side by side, each paragraph of the reply names the paragraphs of the chapter it answers.
           That pairing is the editor's reading, argued in the notes, and is listed only where a note links
           the two paragraphs (<a class="dref" href="decisions.html#D517">D517</a>).</p>
         <p>The <i>Considerazioni</i> are unrevised working notes, and they are unfinished. Guicciardini wrote
@@ -2031,7 +2037,8 @@ def para_num(pid):
 def conv_links(label, targets, who):
     if not targets:
         return ""
-    links = ", ".join(f'<a href="#c-{t}" data-go>{para_num(t)}</a>' for t in targets)
+    links = ", ".join(f'<a href="#c-{t}" data-go aria-label="{who}, paragraph {int(t.rsplit(".", 1)[1])}">'
+                      f'{para_num(t)}</a>' for t in targets)
     return f'\n          <p class="links">{label} {who} {links}</p>'
 
 
@@ -2040,8 +2047,8 @@ def conv_paras(unit_id, it, en, notes_raw, pair, links):
     for i in para_order(it):
         attr, label, targets, who = links(i)
         out.append(
-            f'''        <article class="cp" id="c-{i}"{attr}>
-          <div class="cp-num"><a href="{pair}.html#{i}" title="This paragraph on the full page, with its notes">{para_num(i)}</a></div>
+            f'''        <article class="cp" id="c-{i}" tabindex="-1"{attr}>
+          <div class="cp-num"><a href="{pair}.html#{i}" title="This paragraph on the full page, with its notes" aria-label="Paragraph {int(i.rsplit('.', 1)[1])} on the full page, with its notes">{para_num(i)}</a></div>
           <p class="it" lang="it">{marked(it[i], [])}</p>
           <p class="en" lang="en">{emphasized(en[i], notes_raw)}</p>{conv_links(label, targets, who)}
         </article>''')
@@ -2055,15 +2062,19 @@ CONV_SCRIPT = """<script>
   var conv = document.querySelector(".conv");
   if (!conv) return;
   var nmPane = conv.querySelector(".pane.nm"), fgPane = conv.querySelector(".pane.fg");
+  var bar = document.querySelector(".conv-page .langbar");
   var narrow = window.matchMedia("(max-width: 760px)");
   var smooth = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
-  var tabs = document.querySelectorAll("[data-tab]");
-  function setTab(t) {
+  var tabs = document.querySelectorAll("[data-tab]"), tabY = {};
+  function setTab(t, keep) {
+    var was = conv.getAttribute("data-tab");
+    if (was && was !== t) tabY[was] = window.scrollY;
     conv.setAttribute("data-tab", t);
     tabs.forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.tab === t)); });
+    if (!keep && was !== t) window.scrollTo(0, tabY[t] != null ? tabY[t] : conv.offsetTop - 8);
   }
-  setTab("nm");
-  tabs.forEach(function (b) { b.addEventListener("click", function () { setTab(b.dataset.tab); window.scrollTo(0, conv.offsetTop - 50); }); });
+  setTab("nm", true);
+  tabs.forEach(function (b) { b.addEventListener("click", function () { setTab(b.dataset.tab); }); });
   function ids(el, key) { return (el.getAttribute(key) || "").split(" ").filter(Boolean); }
   function byId(id) { return document.getElementById("c-" + id); }
   function select(fg) {
@@ -2072,56 +2083,83 @@ CONV_SCRIPT = """<script>
     fg.classList.add("sel");
     ids(fg, "data-answers").forEach(function (id) { var e = byId(id); if (e) e.classList.add("hl"); });
   }
-  function bring(el) {
+  function settle() {   // wide: the panes fill the window under the language bar
+    if (narrow.matches) return;
+    var top = conv.getBoundingClientRect().top + window.scrollY - bar.offsetHeight;
+    if (Math.abs(window.scrollY - top) > 2) window.scrollTo({ top: top, behavior: arguments[0] || smooth });
+  }
+  function paneTo(pane, el, how) { pane.scrollTo({ top: el.offsetTop - 44, behavior: how || smooth }); }
+  function bring(el, how) {
     var pane = el.closest(".pane");
     if (narrow.matches) {
-      setTab(pane === fgPane ? "fg" : "nm");
-      el.scrollIntoView({ behavior: smooth, block: "start" });
+      setTab(pane === fgPane ? "fg" : "nm", true);
+      el.scrollIntoView({ behavior: how || smooth, block: "start" });
     } else {
-      pane.scrollTo({ top: el.offsetTop - 44, behavior: smooth });
+      settle(how);
+      paneTo(pane, el, how);
     }
+    el.focus({ preventScroll: true });
   }
+  // Reading the reply on a wide screen: when a new paragraph of it reaches the
+  // reading line, the chapter brings the paragraph it chiefly answers into view,
+  // unless the reader has moved the chapter by hand since.
+  var current = null, ticking = false, lock = 0, own = false, moved = 0;
   conv.addEventListener("click", function (e) {
     var a = e.target.closest && e.target.closest("a[data-go]");
     if (!a) return;
     var el = document.getElementById(a.getAttribute("href").slice(1));
     if (!el) return;
     e.preventDefault();
-    lock = Date.now() + 1200;   // a chosen link wins over the follow below
+    lock = Date.now() + 1200; own = false;
     var from = a.closest(".cp");
-    if (from.closest(".pane") === fgPane) select(from);
-    else if (el.closest(".pane") === fgPane) select(el);
+    if (from.closest(".pane") === fgPane) { select(from); current = from; }
+    else if (el.closest(".pane") === fgPane) { select(el); current = el; }
     bring(el);
     history.replaceState(null, "", "#" + el.id);
   });
-  // Reading the reply on a wide screen: when a new paragraph of it reaches the
-  // top of its pane, the chapter brings the first paragraph it answers into view.
-  var current = null, ticking = false, lock = 0;
+  ["wheel", "touchstart", "keydown"].forEach(function (ev) {
+    nmPane.addEventListener(ev, function () { own = true; moved = 0; }, { passive: true });
+    [nmPane, fgPane].forEach(function (p) { p.addEventListener(ev, function () { if (ev !== "keydown") settle(); }, { passive: true }); });
+  });
   fgPane.addEventListener("scroll", function () {
     if (ticking || narrow.matches) return;
     ticking = true;
     requestAnimationFrame(function () {
       ticking = false;
-      var top = fgPane.getBoundingClientRect().top + 60, pick = null;
-      fgPane.querySelectorAll(".cp").forEach(function (c) { if (!pick && c.getBoundingClientRect().bottom > top) pick = c; });
+      var cps = fgPane.querySelectorAll(".cp"), pick = null;
+      var line = fgPane.getBoundingClientRect().top + fgPane.clientHeight * 0.3;
+      if (fgPane.scrollTop >= fgPane.scrollHeight - fgPane.clientHeight - 2) pick = cps[cps.length - 1];
+      else cps.forEach(function (c) { if (!pick && c.getBoundingClientRect().bottom > line) pick = c; });
       if (!pick || pick === current) return;
       current = pick;
-      if (Date.now() < lock) return;
       select(pick);
+      if (Date.now() < lock) return;
+      if (own && ++moved < 2) return;
+      own = false;
       var first = byId(ids(pick, "data-answers")[0]);
-      if (first) nmPane.scrollTo({ top: first.offsetTop - 44, behavior: smooth });
+      if (first) paneTo(nmPane, first);
     });
   }, { passive: true });
-  var start = location.hash && document.getElementById(location.hash.slice(1));
-  if (start && start.classList.contains("cp")) {
-    if (start.closest(".pane") === fgPane) { select(start); current = start; }
-    bring(start);
-    var first = start.closest(".pane") === fgPane && byId(ids(start, "data-answers")[0]);
-    if (first && !narrow.matches) nmPane.scrollTo({ top: first.offsetTop - 44 });
-  } else {
-    current = fgPane.querySelector(".cp");
-    select(current);
+  function start() {
+    var el = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (el && el.classList.contains("cp")) {
+      var fg = el.closest(".pane") === fgPane ? el : byId(ids(el, "data-answered-by")[0]);
+      if (fg) { select(fg); current = fg; }
+      bring(el, "auto");
+      if (!narrow.matches && fg) {
+        if (fg === el) { var first = byId(ids(fg, "data-answers")[0]); if (first) paneTo(nmPane, first, "auto"); }
+        else paneTo(fgPane, fg, "auto");
+      }
+    } else if (!narrow.matches) {
+      current = fgPane.querySelector(".cp");
+      select(current);
+      var f = byId(ids(current, "data-answers")[0]);
+      if (f) paneTo(nmPane, f, "auto");
+    }
   }
+  start();
+  if (location.hash && document.fonts) document.fonts.ready.then(start);
+  window.addEventListener("hashchange", start);
 })();
 </script>"""
 
@@ -2173,8 +2211,9 @@ def build_side(pair, published):
       <span class="sub">{html.escape(sub_label(pair))}</span></h1>
     <p class="conv-lead">Machiavelli's chapter and Guicciardini's reply, each whole and in its own
       order. Under each paragraph of the reply are the paragraphs of the chapter it answers: choose
-      one to bring it into view. On a wide screen the two stand side by side, and as you read down
-      the reply the chapter follows. The notes and the apparatus are on the
+      one to bring it into view; under each paragraph of the chapter, the replies to it. On a wide
+      screen the two stand side by side, and as you read down the reply the chapter follows; on a
+      phone, switch between them with the Machiavelli and Guicciardini buttons. The notes and the apparatus are on the
       <a href="{full}">full page</a>, which each paragraph number opens.</p>
 {sidenav_html(published, pair)}
   </header>
@@ -2192,11 +2231,11 @@ def build_side(pair, published):
   </div>
 
   <div class="conv">
-    <section class="pane nm" aria-label="Machiavelli, the chapter">
+    <section class="pane nm" tabindex="0" aria-label="Machiavelli, the chapter">
       <h2 class="pane-head">Machiavelli<span class="cite">{reader_ref(nm_id)}</span></h2>
 {nm_html}
     </section>
-    <section class="pane fg" aria-label="Guicciardini, the reply">
+    <section class="pane fg" tabindex="0" aria-label="Guicciardini, the reply">
       <h2 class="pane-head">Guicciardini<span class="cite">{reader_ref(fg_id)}</span></h2>
 {fg_html}
     </section>

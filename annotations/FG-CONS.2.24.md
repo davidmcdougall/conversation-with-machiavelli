@@ -8,8 +8,8 @@ model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026
 secondary_sources: "claude-opus-5-5, 2026-12-04 (third pass): Dizionario Biografico, Enciclopedia machiavelliana and other Treccani citations in History notes; 2026-12-05: fourth pass, Treccani citations (Dizionario Biografico, Enciclopedia machiavelliana, Enciclopedia Italiana, Dizionario di Storia, Storia di Venezia, Storia della civiltà europea); see apparatus/bibliography.md"
 argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
 answers:  # D517: the Machiavelli paragraphs each paragraph answers, as the commentary argues; review pass 6, 2026-12-06, claude-opus-5-5
-  "01": ["01", "02", "03", "04", "10", "13"]
-  "02": ["01", "02", "04", "05", "06", "07", "09", "11", "12", "13", "14"]
+  "01": ["01", "02", "03", "04", "10"]
+  "02": ["04", "02", "05", "06", "07", "09", "11", "12", "14"]
   "03": ["01", "05", "07", "08", "09", "10", "11", "14"]
 ---
 

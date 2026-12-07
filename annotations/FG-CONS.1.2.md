@@ -7,20 +7,20 @@ format: as annotations/NM-DISC.1.12.md
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
 secondary_sources: "claude-opus-5-5, 2026-12-04 (third pass): Dizionario Biografico, Enciclopedia machiavelliana and other Treccani citations in History notes; 2026-12-05: fourth pass, Treccani citations (Dizionario Biografico, Enciclopedia machiavelliana, Enciclopedia Italiana, Dizionario di Storia, Storia di Venezia, Storia della civiltà europea); 2026-12-05: sixth pass (claude-opus-5-5), Treccani citations (Enciclopedia Italiana); see apparatus/bibliography.md"
 argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
-cross_reference_added: "2026-12-06: review pass 6 (claude-opus-5-5), a Cross-reference note at .05, which had none"
+cross_reference_added: "2026-12-06/07: review pass 6 (claude-opus-5-5): a Cross-reference note at .05, which had none, hedged after a cold check by a separate reviewer (claude-opus-5-5); a sentence at .01 grounding the side-by-side mapping"
 answers:  # D517: the Machiavelli paragraphs each paragraph answers, as the commentary argues; review pass 6, 2026-12-06, claude-opus-5-5
-  "01": ["05", "07"]
+  "01": ["04", "05", "07"]
   "02": ["08"]
   "03": ["05"]
   "04": ["05", "09"]
-  "05": ["06", "07"]
+  "05": ["07", "06"]
 ---
 
 ## FG-CONS.1.2.01
 
 **Argument.** Even election, the remedy Machiavelli's cycle implies, gives "not entire security": choosers are deceived and power changes the man, so the design must limit the office as well as fill it differently.
 
-**Cross-reference.** The mixed government in Machiavelli [[NM-DISC.1.2.07]]; the corruption of princes by inheritance [[NM-DISC.1.2.05]].
+**Cross-reference.** The mixed government in Machiavelli [[NM-DISC.1.2.07]]; the corruption of princes by inheritance [[NM-DISC.1.2.05]]. Against Machiavelli's first princes, chosen as `più prudente e più giusto` [[NM-DISC.1.2.04]], he holds that whoever elects "can many times deceive himself".
 
 ## FG-CONS.1.2.02
 
@@ -48,4 +48,4 @@ answers:  # D517: the Machiavelli paragraphs each paragraph answers, as the comm
 
 **Argument.** Held to what liberty needs, the people's share leaves the weight of the mixture with the senate, though Guicciardini presents it as the mixture Machiavelli described.
 
-**Cross-reference.** "The mixture of which mention is made in the Discourse" is Machiavelli's government that partakes of the principate, the optimates and the people [[NM-DISC.1.2.07]]. The ills Guicciardini finds in the people's government, instability and the appetite for new things, are close to the licence into which Machiavelli's popular state soon falls [[NM-DISC.1.2.06]].
+**Cross-reference.** "The mixture of which mention is made in the Discourse" is most likely Machiavelli's government that partakes of the principate, the optimates and the people [[NM-DISC.1.2.07]], though his Rome, which "remaining mixed" became a perfect republic (.09), would also fit. The goods Guicciardini grants the people's government, no tyranny "while it lasts" and laws that "can do more than men", set duration against Machiavelli's popular state, kept "a little, but not much" before it fell into licence [[NM-DISC.1.2.06]]; the laws that rule there are the opposite of that licence.

@@ -7,10 +7,11 @@ cold_review: "date not recorded, commentary reviewed by a separate reviewer (bac
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
 secondary_sources: "2026-12-05: sixth pass (claude-opus-5-5), 'conventionally dated' wording under the DEC-013 ruling of 2026-12-05 and Treccani citations (Dizionario di Storia, Dizionario Biografico); 2026-12-05: seventh pass (claude-opus-5-5), classical loci for claims marked as the editor's, cold-checked by a separate reader; see apparatus/bibliography.md"
 argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
+cross_reference_added: "2026-12-07: review pass 6 (claude-opus-5-5), after a cold check by separate reviewers (claude-opus-5-5): Cross-reference sentences grounding the side-by-side mapping at .03"
 answers:  # D517: the Machiavelli paragraphs each paragraph answers, as the commentary argues; review pass 6, 2026-12-06, claude-opus-5-5
   "01": ["01", "02", "03", "07"]
   "02": ["01", "06"]
-  "03": ["01"]
+  "03": ["06", "01"]
 ---
 
 ## FG-CONS.1.7.01
@@ -33,4 +34,4 @@ answers:  # D517: the Machiavelli paragraphs each paragraph answers, as the comm
 
 **Argument.** As in his reply to I.2, he answers a principle with an ordering, and the ordering seeks the mean.
 
-**Cross-reference.** The humours are I.4's, the dispositions of a city's orders; Machiavelli's I.7 had used the word for ill will against one citizen [[NM-DISC.1.7.01]]; "a tempering" is the word he used of the tribunes in his reply to I.3, where they tempered the nobles' power but not the licence of the plebs.
+**Cross-reference.** The humours are I.4's, the dispositions of a city's orders; Machiavelli's I.7 had used the word for ill will against one citizen [[NM-DISC.1.7.01]]; "a tempering" is the word he used of the tribunes in his reply to I.3, where they tempered the nobles' power but not the licence of the plebs. His courts "not restricted to a small number" are his way of ordering Machiavelli's closing remedy, `ordinarvi le accuse agli assai giudici` [[NM-DISC.1.7.06]].

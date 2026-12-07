@@ -7,12 +7,13 @@ cold_review: "2026-10-11, commentary reviewed by a separate reviewer (backfilled
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
 secondary_sources: "claude-opus-5-5, 2026-12-01: Dizionario Biografico citations in History notes; 2026-12-05: fifth pass (claude-opus-5-5), Treccani citations (Enciclopedia Italiana, Dizionario di Storia, Enciclopedia machiavelliana, Enciclopedia dell'Arte Antica, Dizionario Biografico, Storia della civiltà europea); 2026-12-05: sixth pass (claude-opus-5-5), Treccani citations (Dizionario di Storia); 2026-12-05: seventh pass (claude-opus-5-5), classical loci for claims marked as the editor's, cold-checked by a separate reader; see apparatus/bibliography.md"
 argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
+cross_reference_added: "2026-12-07: review pass 6 (claude-opus-5-5), after a cold check by separate reviewers (claude-opus-5-5): Cross-reference sentences grounding the side-by-side mapping at .05"
 answers:  # D517: the Machiavelli paragraphs each paragraph answers, as the commentary argues; review pass 6, 2026-12-06, claude-opus-5-5
   "01": ["01", "02"]
   "02": ["09"]
-  "03": ["03", "04", "08"]
+  "03": ["03", "04"]
   "04": ["03", "04"]
-  "05": ["05", "07", "08"]
+  "05": ["06", "05", "07", "08"]
 ---
 
 ## FG-CONS.1.16.01
@@ -49,4 +50,4 @@ answers:  # D517: the Machiavelli paragraphs each paragraph answers, as the comm
 
 **Argument.** Where the root is the desire of liberty, the remedy he states without comment is harsher than Machiavelli's: partisans to oppress the people, or a people beaten down and replaced.
 
-**Cross-reference.** Machiavelli divided the people's desire for liberty between the few who want to command and the many who want security, and thought the many could be satisfied by laws [[NM-DISC.1.16.08]]; Guicciardini's Florence wants liberty for what Machiavelli gave the few, honours and a hand in government. Machiavelli's Clearchus resolved to free himself from the vexation of the great and gain the people, and so satisfied the people's longing for vengeance [[NM-DISC.1.16.07]]; Guicciardini's suspicion is near the first motive, and what he calls puerile is the belief that the killing was done for the people. Where the enmity comes from oppression, he agrees that just and humane government provides for it. Where its root is the desire of liberty, the case Machiavelli says can be met only in part, the remedy Machiavelli sought, to make the people a friend [[NM-DISC.1.16.05]], becomes partisans made to oppress it, in the same reflexive verb (`farsi`).
+**Cross-reference.** Machiavelli divided the people's desire for liberty between the few who want to command and the many who want security, and thought the many could be satisfied by laws [[NM-DISC.1.16.08]]; Guicciardini's Florence wants liberty for what Machiavelli gave the few, honours and a hand in government. Machiavelli's Clearchus resolved to free himself from the vexation of the great and gain the people, and so satisfied the people's longing for vengeance [[NM-DISC.1.16.07]]; Guicciardini's suspicion is near the first motive, and what he calls puerile is the belief that the killing was done for the people. Where the enmity comes from oppression, he agrees that just and humane government provides for it. Where its root is the desire of liberty, the case Machiavelli says can be met only in part, the remedy Machiavelli sought, to make the people a friend [[NM-DISC.1.16.05]], becomes partisans made to oppress it, in the same reflexive verb (`farsi`). His turn to the prince whose people is hostile, "poi che questo anche è tocco nel Discorso", takes up the digression Machiavelli opens on a prince who would win over a people that is his enemy [[NM-DISC.1.16.06]].

@@ -411,6 +411,12 @@ html[data-lang="en"] .cp .it, html[data-lang="it"] .cp .en { display: none; }
 .pane.nm .cp.hl { background: var(--paper-sunk); border-left-color: var(--nm); }
 .pane.fg .cp.sel { background: var(--paper-sunk); border-left-color: var(--fg); }
 .cp:target { background: var(--paper-sunk); }
+.pane:focus { outline: none; }
+.pane:focus-visible { outline: 2px solid var(--nm); outline-offset: -2px; }
+.cp:focus { outline: none; }
+html:not(.js) .cp .it + .en { margin-top: 12px; padding-top: 12px; border-top: 1px dotted var(--rule); }
+html:not(.js) .conv-page [data-set-lang], html:not(.js) .conv-page .langbar .lb-label { display: none; }
+html:not(.js) .cp .it, html:not(.js) .cp .en { display: block; }
 @media (prefers-reduced-motion: reduce) { .cp { transition: none; } }
 @media (max-width: 760px) {
   .conv { display: block; height: auto; min-height: 0; border-bottom: 0; }

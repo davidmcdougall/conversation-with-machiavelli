@@ -6,9 +6,10 @@ format: as annotations/NM-DISC.1.12.md
 cold_review: "2026-11-12, commentary reviewed by a separate reviewer (backfilled 2026-11-24 from apparatus/decision-log.md D405, SCOPE §5 actuals)"
 model: {drafting: "unknown", cold_review: "unknown"}  # DEC-011; backfilled 2026-11-24 from git history
 argument_cut: "2026-12-05: review pass 4 (claude-opus-5-5), Argument notes cut to interpretation or deleted where they restated the text; cold-checked against the Italian and English by separate reviewers (claude-opus-5-5) and corrected"
+cross_reference_added: "2026-12-07: review pass 6 (claude-opus-5-5), after a cold check by separate reviewers (claude-opus-5-5): Cross-reference sentences grounding the side-by-side mapping at .02"
 answers:  # D517: the Machiavelli paragraphs each paragraph answers, as the commentary argues; review pass 6, 2026-12-06, claude-opus-5-5
   "01": ["01", "05", "07"]
-  "02": ["05", "08", "12"]
+  "02": ["02", "05", "08", "12"]
   "03": ["02", "08", "10"]
 ---
 
@@ -22,7 +23,7 @@ answers:  # D517: the Machiavelli paragraphs each paragraph answers, as the comm
 
 **Argument.** Asking who deliberated takes Rome out of Machiavelli's evidence: its prudence was the senate's and the magistrates', not the multitude's.
 
-**Cross-reference.** Machiavelli's claim was that a people that commands and is well ordered is stable, prudent and grateful no otherwise than a prince, or better [[NM-DISC.1.58.05]]. Machiavelli names magistrates in the people's choices of them and in Rome's orders [[NM-DISC.1.58.08]], but does not ask who deliberated; Guicciardini's reply turns on that question.
+**Cross-reference.** Machiavelli's claim was that a people that commands and is well ordered is stable, prudent and grateful no otherwise than a prince, or better [[NM-DISC.1.58.05]]. Machiavelli names magistrates in the people's choices of them and in Rome's orders [[NM-DISC.1.58.08]], but does not ask who deliberated; Guicciardini's reply turns on that question. A people `regolato dalle leggi` set against a prince `regolato dalle leggi`, with the Roman people as the example, is Machiavelli's comparison [[NM-DISC.1.58.02]], which he finds not to the point.
 
 ## FG-CONS.1.58.03
 
