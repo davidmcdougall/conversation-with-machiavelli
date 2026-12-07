@@ -63,7 +63,7 @@ in the Machiavelli paragraph's notes.
       the English and the notes (40 findings), one read and tested the
       side-by-side pages as a first-time reader, wide and phone, light and
       dark, with and without JavaScript (9 findings). See below.
-- [ ] CHANGELOG entry; full diff to `Claude outputs/pass6.diff`.
+- [x] CHANGELOG entry; full diff to `Claude outputs/pass6.diff`.
 
 ## Cold check (done 2026-12-07)
 

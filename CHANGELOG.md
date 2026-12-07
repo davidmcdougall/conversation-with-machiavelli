@@ -135,6 +135,31 @@ dates. Per-unit text versions are in each unit's front matter.
   phone, light and dark (10 findings). All are fixed or listed as open in
   `docs/pass5-progress.md`.
 
+### Review pass 6: conversation view (claude-opus-5-5, 2026-12-06/07)
+
+- Pass 5's two questions are ruled: "three lines" stands as three
+  sentences of at most 75 words (D516 confirmed), and "rejects as
+  impertinent" stays in the move list though unused.
+- Audit: 76 of Guicciardini's 77 paragraphs were linked by the commentary
+  to a paragraph of the chapter they answer; I.2 .05 was not, and gains a
+  Cross-reference note. The links are many-to-many and do not follow
+  Machiavelli's order.
+- Each Guicciardini annotation file lists, in `answers:`, the Machiavelli
+  paragraphs each paragraph answers, the chief one first (D517). A pairing
+  is listed only where a note argues it; `scripts/validate` check 7 holds
+  the list to the notes. The mapping is also in `site/data/edition.json`.
+- Every pair has a side-by-side page (`pairs/<pair>-side.html`), linked
+  from the pair page and described on the About page: the chapter and the
+  reply each whole and in its own order, each reply paragraph naming and
+  bringing into view the chapter paragraphs it answers, the chapter
+  following the reader down the reply on a wide screen, tabs on a phone.
+  The pages are not in the search index or the sitemap.
+- Cold check: four separate reviewers (claude-opus-5-5). Three read the
+  mapping against the Italian (40 findings: 22 listings removed, 13 added
+  with new Cross-reference sentences, the chief paragraph moved on 20);
+  one tested the pages (9 findings, all fixed). See
+  `docs/pass6-progress.md`.
+
 ### Introduction: the 2026-11-29 critique (claude-opus-5-5)
 
 - The introduction is cut and corrected in one pass against three readings
